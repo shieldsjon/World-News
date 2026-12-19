@@ -1,5 +1,45 @@
 [
   {
+    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
+      "Reporting Desk: NPR US News",
+      "Source Stamp: Sat, 19 Dec 2026 05:00:00 -0500"
+    ],
+    "sources": [
+      {
+        "name": "NPR US News",
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-1"
+  },
+  {
+    "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023, according to memo obtained by The Associated Press.",
+      "Reporting Desk: NPR US News",
+      "Source Stamp: Sat, 19 Dec 2026 02:29:05 -0500"
+    ],
+    "sources": [
+      {
+        "name": "NPR US News",
+        "url": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-2"
+  },
+  {
     "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
     "category": "U.S.",
     "country": "United States",
@@ -17,7 +57,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-1"
+    "id": "story-3"
   },
   {
     "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
@@ -37,7 +77,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-2"
+    "id": "story-4"
   },
   {
     "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
@@ -57,7 +97,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-3"
+    "id": "story-5"
   },
   {
     "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
@@ -77,7 +117,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-4"
+    "id": "story-6"
   },
   {
     "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
@@ -97,7 +137,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-5"
+    "id": "story-7"
   },
   {
     "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
@@ -117,7 +157,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-6"
+    "id": "story-8"
   },
   {
     "title": "Remembering artist, writer and filmmaker Frank Miller",
@@ -137,7 +177,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-7"
+    "id": "story-9"
   },
   {
     "title": "The organization Charlie Kirk founded looks to a post-Trump future",
@@ -154,46 +194,6 @@
       {
         "name": "NPR US News",
         "url": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-8"
-  },
-  {
-    "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson.",
-      "Reporting Desk: NPR US News",
-      "Source Stamp: Fri, 18 Dec 2026 07:24:39 -0500"
-    ],
-    "sources": [
-      {
-        "name": "NPR US News",
-        "url": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-9"
-  },
-  {
-    "title": "How does parental leave affect consumption habits?",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.",
-      "Reporting Desk: NPR US News",
-      "Source Stamp: Fri, 18 Dec 2026 07:00:00 -0500"
-    ],
-    "sources": [
-      {
-        "name": "NPR US News",
-        "url": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
         "bias": "CENTER"
       }
     ],
@@ -640,84 +640,24 @@
     "id": "story-32"
   },
   {
-    "title": "How low-propensity voters and Trump voters turned out for Democrats in deep red states",
+    "title": "How Trump voters and low-propensity voters turned out for Democrats in deep red states",
     "category": "U.S.",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Syracuse University’s Margaret Talev presents midterm election focus groups of Trump voters in Kansas who voted for Democratic Senator-elect Adam Hamilton, and irregular voters who cast their ballots for Democratic Senator-elect Annie Andrews in Sout...",
+      "Syracuse University’s Margaret Talev talks with Moderator of Meet the Press Kristen Welker about midterm election focus groups of Trump voters in Kansas who voted for Democratic Senator-elect Adam Hamilton, and irregular voters who cast their ballots...",
       "Reporting Desk: NBC News Top Stories",
-      "Source Stamp: Fri, 18 Dec 2026 21:55:06 GMT"
+      "Source Stamp: Sat, 19 Dec 2026 05:11:39 GMT"
     ],
     "sources": [
       {
         "name": "NBC News Top Stories",
-        "url": "https://www.nbcnews.com/meet-the-press/video/how-low-propensity-voters-and-trump-voters-turned-out-for-democrats-in-deep-red-states-275545157804",
+        "url": "https://www.nbcnews.com/meet-the-press/video/how-trump-voters-and-low-propensity-voters-turned-out-for-democrats-in-deep-red-states-275586629554",
         "bias": "CENTER"
       }
     ],
     "id": "story-33"
-  },
-  {
-    "title": "Soldier who bet on Maduro raid guilty of wire fraud, acquitted of other charges",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "In a federal courthouse in Manhattan, Gannon Van Dyke was convicted of wire fraud after earning $400,000 on bets about the raid of Venezuelan leader Nicolas Maduro. But the special forces soldier was acquitted on four of the five charges.",
-      "Reporting Desk: NBC News Top Stories",
-      "Source Stamp: Fri, 18 Dec 2026 23:42:52 GMT"
-    ],
-    "sources": [
-      {
-        "name": "NBC News Top Stories",
-        "url": "https://www.nbcnews.com/nightly-news/video/soldier-who-bet-on-maduro-raid-guilty-of-wire-fraud-acquitted-of-other-charges-275555397721",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-34"
-  },
-  {
-    "title": "Mayor Mamdani and Gov. Hochul pay tribute to Liang 'Jacky' Jie Cai",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "New York Mayor Zohran Mamdani and Gov. Kathy Hochul spoke in honor of Liang 'Jacky' Jie Cai outside of his funeral, offering their sympathies to his family and community. The Chinese immigrant chef was fatally beaten on a subway platform around the T...",
-      "Reporting Desk: NBC News Top Stories",
-      "Source Stamp: Fri, 18 Dec 2026 16:48:30 GMT"
-    ],
-    "sources": [
-      {
-        "name": "NBC News Top Stories",
-        "url": "https://www.nbcnews.com/video/mayor-mamdani-and-gov-hochul-pay-tribute-to-liang-jacky-jie-cai-275527237619",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-35"
-  },
-  {
-    "title": "A rare inside look at Wisconsin Amish Country’s massive measles outbreak",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Wisconsin is in the middle of the nation’s worst measles outbreak in more than three decades. Nonstop house calls from nurses are helping to keep some of the sickest measles patients out of the hospital. NBC News' Erika Edwards reports.",
-      "Reporting Desk: NBC News Top Stories",
-      "Source Stamp: Tue, 15 Dec 2026 20:02:28 GMT"
-    ],
-    "sources": [
-      {
-        "name": "NBC News Top Stories",
-        "url": "https://www.nbcnews.com/now/video/a-rare-inside-look-at-wisconsin-amish-country-s-massive-measles-outbreak-275323461564",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-36"
   },
   {
     "title": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
@@ -737,7 +677,87 @@
         "bias": "CENTER"
       }
     ],
+    "id": "story-34"
+  },
+  {
+    "title": "A massive rebuke to Trump, and MacKenzie Scott’s mega donation: The news quiz",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Oklahoma officers resign en masse, Britain’s prime minister announces a radical plan, and runners compete in an unusual marathon.",
+      "Reporting Desk: NBC News Top Stories",
+      "Source Stamp: Sat, 19 Dec 2026 10:15:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "NBC News Top Stories",
+        "url": "https://www.nbcnews.com/news/news-quiz/epstein-files-news-quiz-rcna615228",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-35"
+  },
+  {
+    "title": "Mayor Mamdani and Gov. Hochul pay tribute to Liang 'Jacky' Jie Cai",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "New York Mayor Zohran Mamdani and Gov. Kathy Hochul spoke in honor of Liang 'Jacky' Jie Cai outside of his funeral, offering their sympathies to his family and community. The Chinese immigrant chef was fatally beaten on a subway platform around the T...",
+      "Reporting Desk: NBC News Top Stories",
+      "Source Stamp: Fri, 18 Dec 2026 16:48:30 GMT"
+    ],
+    "sources": [
+      {
+        "name": "NBC News Top Stories",
+        "url": "https://www.nbcnews.com/video/mayor-mamdani-and-gov-hochul-pay-tribute-to-liang-jacky-jie-cai-275527237619",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-36"
+  },
+  {
+    "title": "A rare inside look at Wisconsin Amish Country’s massive measles outbreak",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Wisconsin is in the middle of the nation’s worst measles outbreak in more than three decades. Nonstop house calls from nurses are helping to keep some of the sickest measles patients out of the hospital. NBC News' Erika Edwards reports.",
+      "Reporting Desk: NBC News Top Stories",
+      "Source Stamp: Tue, 15 Dec 2026 20:02:28 GMT"
+    ],
+    "sources": [
+      {
+        "name": "NBC News Top Stories",
+        "url": "https://www.nbcnews.com/now/video/a-rare-inside-look-at-wisconsin-amish-country-s-massive-measles-outbreak-275323461564",
+        "bias": "CENTER"
+      }
+    ],
     "id": "story-37"
+  },
+  {
+    "title": "Soldier who bet on Maduro raid guilty of wire fraud, acquitted of other charges",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "In a federal courthouse in Manhattan, Gannon Van Dyke was convicted of wire fraud after earning $400,000 on bets about the raid of Venezuelan leader Nicolas Maduro. But the special forces soldier was acquitted on four of the five charges.",
+      "Reporting Desk: NBC News Top Stories",
+      "Source Stamp: Fri, 18 Dec 2026 23:42:52 GMT"
+    ],
+    "sources": [
+      {
+        "name": "NBC News Top Stories",
+        "url": "https://www.nbcnews.com/nightly-news/video/soldier-who-bet-on-maduro-raid-guilty-of-wire-fraud-acquitted-of-other-charges-275555397721",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-38"
   },
   {
     "title": "Are Christmas Lights on Cars Cheerful or Hazardous?",
@@ -757,7 +777,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-38"
+    "id": "story-39"
   },
   {
     "title": "US soldier who bet $400K on Maduro’s capture found guilty of wire fraud",
@@ -777,7 +797,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-39"
+    "id": "story-40"
   },
   {
     "title": "Commerce Department blacklists dozens of foreign firms, including Megaspeed unit",
@@ -797,7 +817,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-40"
+    "id": "story-41"
   },
   {
     "title": "‘Skinny NDAA’ gains traction, but key senators demand vote on full $1.15T defense bill",
@@ -817,7 +837,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-41"
+    "id": "story-42"
   },
   {
     "title": "DEA judge rejects recommendation to reclassify marijuana to Schedule 3",
@@ -837,7 +857,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-42"
+    "id": "story-43"
   },
   {
     "title": "Hegseth pushes ‘Bibles, babies, borders and bullets’ in Turning Point USA speech",
@@ -857,7 +877,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-43"
+    "id": "story-44"
   },
   {
     "title": "Oklahoma attorney general sues Blanche over Epstein files’ release",
@@ -877,7 +897,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-44"
+    "id": "story-45"
   },
   {
     "title": "Hassan eyes investigation into Burgum over data centers on public lands",
@@ -897,7 +917,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-45"
+    "id": "story-46"
   },
   {
     "title": "Rand Paul blocks bipartisan effort to cap insulin at $35",
@@ -917,7 +937,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-46"
+    "id": "story-47"
   },
   {
     "title": "DOD walks back advancement of some wind projects and keeps freezing others, renewables groups allege",
@@ -937,7 +957,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-47"
+    "id": "story-48"
   },
   {
     "title": "Judge bristles at DOJ explanation for Comey grand jury ‘irregularities’",
@@ -957,7 +977,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-48"
+    "id": "story-49"
   },
   {
     "title": "Trump's veto of latest Epstein transparency law failed. Now comes the legal war",
@@ -977,7 +997,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-49"
+    "id": "story-50"
   },
   {
     "title": "Under Trump, some DACA recipients are leaving U.S. for Europe",
@@ -997,7 +1017,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-50"
+    "id": "story-51"
   },
   {
     "title": "Port of Los Angeles terminal operator pitches $1-billion expansion that could create 11,000 jobs",
@@ -1017,7 +1037,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-51"
+    "id": "story-52"
   },
   {
     "title": "California sues Trump administration for billions in Medicaid payments withheld over fraud claims",
@@ -1037,7 +1057,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-52"
+    "id": "story-53"
   },
   {
     "title": "'Smuggling happens, OK?' Lutnick faces intense grilling over Nvidia scandal",
@@ -1057,7 +1077,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-53"
+    "id": "story-54"
   },
   {
     "title": "In a 'historic shift,' U.S. population growth slows dramatically, census finds",
@@ -1077,7 +1097,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-54"
+    "id": "story-55"
   },
   {
     "title": "Congress overrides Trump's veto of bill to release more Epstein files",
@@ -1097,7 +1117,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-55"
+    "id": "story-56"
   },
   {
     "title": "Commentary: Viral videos at G-20 expose world leaders in way the public rarely gets to see",
@@ -1117,7 +1137,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-56"
+    "id": "story-57"
   },
   {
     "title": "Lopez: Kill the gas tax and charge drivers by the mile? Here's why I've got problems with that",
@@ -1137,7 +1157,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-57"
+    "id": "story-58"
   },
   {
     "title": "More U.S. states sue AI companies, citing 'threat to humanity' from 'high-risk' technology",
@@ -1157,67 +1177,27 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-58"
-  },
-  {
-    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing of health care CEO",
-    "category": "World",
-    "country": "Canada",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "The 28-year-old tells judge that he has no one to blame but himself in the shooting of Brian Thompson",
-      "Reporting Desk: Globe and Mail",
-      "Source Stamp: Fri, 18 Dec 2026 11:46:22 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Globe and Mail",
-        "url": "https://www.theglobeandmail.com/world/article-luigi-mangione-sentencing-federal-charges-killing-unitedhealthcare-ceo/",
-        "bias": "CENTER"
-      }
-    ],
     "id": "story-59"
   },
   {
-    "title": "British PM Burnham’s plan to scrap House of Lords prompts rare intervention by King",
+    "title": "The only real winner of the war in Ukraine? North Korea",
     "category": "World",
     "country": "Canada",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Prime Minister said he wanted to scrap the House of Lords, the unelected upper chamber which dates back to the Middle Ages, and replace it with elected Senate",
+      "Pyongyang has gone on a building spree, flush with money and oil from Russia",
       "Reporting Desk: Globe and Mail",
-      "Source Stamp: Fri, 18 Dec 2026 12:04:02 +0000"
+      "Source Stamp: Sat, 19 Dec 2026 10:30:00 +0000"
     ],
     "sources": [
       {
         "name": "Globe and Mail",
-        "url": "https://www.theglobeandmail.com/world/article-uk-burnham-house-of-lords-senate-king-concerns/",
+        "url": "https://www.theglobeandmail.com/world/article-the-only-real-winner-of-the-war-in-ukraine-north-korea/",
         "bias": "CENTER"
       }
     ],
     "id": "story-60"
-  },
-  {
-    "title": "U.S. soldier convicted of wire fraud over Polymarket bets on Maduro’s ouster",
-    "category": "World",
-    "country": "Canada",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Gannon Van Dyke, who admitted to winning $400,000, acquitted of four other charges at his insider trading trial",
-      "Reporting Desk: Globe and Mail",
-      "Source Stamp: Sat, 19 Dec 2026 01:14:50 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Globe and Mail",
-        "url": "https://www.theglobeandmail.com/world/article-us-soldier-convicted-of-wire-fraud-over-polymarket-bets-on-maduros/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-61"
   },
   {
     "title": "UN Security Council agrees on temporary caretaker after failure to pick new secretary-general",
@@ -1237,7 +1217,67 @@
         "bias": "CENTER"
       }
     ],
+    "id": "story-61"
+  },
+  {
+    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing of health care CEO",
+    "category": "World",
+    "country": "Canada",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "The 28-year-old tells judge that he has no one to blame but himself in the shooting of Brian Thompson",
+      "Reporting Desk: Globe and Mail",
+      "Source Stamp: Fri, 18 Dec 2026 11:46:22 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Globe and Mail",
+        "url": "https://www.theglobeandmail.com/world/article-luigi-mangione-sentencing-federal-charges-killing-unitedhealthcare-ceo/",
+        "bias": "CENTER"
+      }
+    ],
     "id": "story-62"
+  },
+  {
+    "title": "British PM Burnham’s plan to scrap House of Lords prompts rare intervention by King",
+    "category": "World",
+    "country": "Canada",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Prime Minister said he wanted to scrap the House of Lords, the unelected upper chamber which dates back to the Middle Ages, and replace it with elected Senate",
+      "Reporting Desk: Globe and Mail",
+      "Source Stamp: Fri, 18 Dec 2026 12:04:02 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Globe and Mail",
+        "url": "https://www.theglobeandmail.com/world/article-uk-burnham-house-of-lords-senate-king-concerns/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-63"
+  },
+  {
+    "title": "U.S. soldier convicted of wire fraud over Polymarket bets on Maduro’s ouster",
+    "category": "World",
+    "country": "Canada",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Gannon Van Dyke, who admitted to winning $400,000, acquitted of four other charges at his insider trading trial",
+      "Reporting Desk: Globe and Mail",
+      "Source Stamp: Sat, 19 Dec 2026 01:14:50 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Globe and Mail",
+        "url": "https://www.theglobeandmail.com/world/article-us-soldier-convicted-of-wire-fraud-over-polymarket-bets-on-maduros/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-64"
   },
   {
     "title": "U.S. House Democratic Leader Hakeem Jeffries unveils agenda for first 100 hours of new Congress",
@@ -1257,7 +1297,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-63"
+    "id": "story-65"
   },
   {
     "title": "Canada declines France’s extradition request for Hassan Diab over 1980 Paris synagogue bombing",
@@ -1277,7 +1317,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-64"
+    "id": "story-66"
   },
   {
     "title": "This Ukrainian shelter was the pulse of the community. Then a Russian strike killed 72",
@@ -1297,7 +1337,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-65"
+    "id": "story-67"
   },
   {
     "title": "Israel’s new government has yet to ease restrictions on Gaza aid, groups say",
@@ -1317,7 +1357,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-66"
+    "id": "story-68"
   },
   {
     "title": "Theranos founder Elizabeth Holmes seeks prison release by alleging jury didn’t see everything",
@@ -1337,27 +1377,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-67"
-  },
-  {
-    "title": "Ukraine hits Russian bridge to Crimea again, a week before U.S.-negotiated holiday ceasefire",
-    "category": "World",
-    "country": "Canada",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Putin has responded to earlier strikes on the bridge with threats to hit back hard",
-      "Reporting Desk: Globe and Mail",
-      "Source Stamp: Fri, 18 Dec 2026 12:36:45 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Globe and Mail",
-        "url": "https://www.theglobeandmail.com/world/article-ukraine-strikes-kerch-bridge-crimea/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-68"
+    "id": "story-69"
   },
   {
     "title": "Kelowna RCMP leadership change raises questions about transparency",
@@ -1377,7 +1397,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-69"
+    "id": "story-70"
   },
   {
     "title": "Quickley leads depleted Raptors past Warriors",
@@ -1397,7 +1417,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-70"
+    "id": "story-71"
   },
   {
     "title": "Winnipeg Blue Bombers sign Dorian Singer to contract extension after breakout rookie season",
@@ -1417,7 +1437,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-71"
+    "id": "story-72"
   },
   {
     "title": "Vancouver police seek serial break-and-enter suspect ‘Blue Glove Man’",
@@ -1437,7 +1457,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-72"
+    "id": "story-73"
   },
   {
     "title": "White Rock woman leads class action over alleged illegal cellphone fees",
@@ -1457,7 +1477,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-73"
+    "id": "story-74"
   },
   {
     "title": "Raptors all-star Barnes has hyperextended knee",
@@ -1477,7 +1497,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-74"
+    "id": "story-75"
   },
   {
     "title": "First Nations file Natural Resources Transfer Acts lawsuit against Alberta, Canada",
@@ -1497,7 +1517,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-75"
+    "id": "story-76"
   },
   {
     "title": "Esther Jones’ family delivers victim impact statements, calls for maximum sentence",
@@ -1517,7 +1537,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-76"
+    "id": "story-77"
   },
   {
     "title": "Winnipeg couple hurt in Dominican bus crash say insurance claims remain unresolved",
@@ -1537,7 +1557,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-77"
+    "id": "story-78"
   },
   {
     "title": "Long ER waits driving more Nova Scotians to leave without care: report",
@@ -1557,207 +1577,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-78"
-  },
-  {
-    "title": "Second Google engineer resigns publicly amid AI concerns",
-    "category": "U.S.",
-    "country": "Canada",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "The Google employee said on social media Friday that he doesn't think the field is on track to solve AI safety.",
-      "Reporting Desk: Toronto Star",
-      "Source Stamp: Fri, 18 Dec 2026 20:57:00 -0500"
-    ],
-    "sources": [
-      {
-        "name": "Toronto Star",
-        "url": "https://www.thestar.com/news/world/united-states/second-google-engineer-resigns-publicly-amid-ai-concerns/article_1167ca9f-35fd-5535-aa32-3544f2c8429c.html",
-        "bias": "LEFT"
-      }
-    ],
     "id": "story-79"
-  },
-  {
-    "title": "UN extends peacekeeping mission in Congo for a year",
-    "category": "U.S.",
-    "country": "Canada",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "UNITED NATIONS (AP) — The Security Council voted unanimously Friday to extend the United Nations peacekeeping mission in Congo for a year, stressing that its top priorities must be to protect civilians caught in fighting in the volatile east and…",
-      "Reporting Desk: Toronto Star",
-      "Source Stamp: Fri, 18 Dec 2026 20:36:44 -0500"
-    ],
-    "sources": [
-      {
-        "name": "Toronto Star",
-        "url": "https://www.thestar.com/news/world/un-extends-peacekeeping-mission-in-congo-for-a-year/article_8140211d-abed-5252-8dc1-a59e203bdc54.html",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-80"
-  },
-  {
-    "title": "Ottawa extends deadline again for Ontario to create child-care spaces",
-    "category": "U.S.",
-    "country": "Canada",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "TORONTO - The federal government has agreed to give Ontario extra time to create thousands of new child-care spaces, saving projects that some operators and advocates said had been jeopardized by the old deadlines.",
-      "Reporting Desk: Toronto Star",
-      "Source Stamp: Fri, 18 Dec 2026 20:16:46 -0500"
-    ],
-    "sources": [
-      {
-        "name": "Toronto Star",
-        "url": "https://www.thestar.com/news/ontario/ottawa-extends-deadline-again-for-ontario-to-create-child-care-spaces/article_bf7428ea-4864-5baa-818a-1320d5ad1548.html",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-81"
-  },
-  {
-    "title": "Hundreds in Gambia mark International Migrants Day, honoring Africans who died at sea",
-    "category": "U.S.",
-    "country": "Canada",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "KOTU, Gambia (AP) — Hundreds gathered at a ceremonial event in Gambia on Friday in commemoration of International Migrants Day, paying tribute to African migrants who have died attempting the perilous journey by sea to seek better opportunities in Eu...",
-      "Reporting Desk: Toronto Star",
-      "Source Stamp: Fri, 18 Dec 2026 19:45:51 -0500"
-    ],
-    "sources": [
-      {
-        "name": "Toronto Star",
-        "url": "https://www.thestar.com/news/world/africa/hundreds-in-gambia-mark-international-migrants-day-honoring-africans-who-died-at-sea/article_5d5af54b-4b1d-5169-81a8-2d338b7efe0a.html",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-82"
-  },
-  {
-    "title": "B.C. lifts student loan freeze for 185 post-secondary institutions",
-    "category": "U.S.",
-    "country": "Canada",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "The B.C. government says it has lifted the suspension on loan payments for students at 185 private post-secondary institutions that have had payments cut off since last month amid misappropriation concerns.",
-      "Reporting Desk: Toronto Star",
-      "Source Stamp: Fri, 18 Dec 2026 19:10:01 -0500"
-    ],
-    "sources": [
-      {
-        "name": "Toronto Star",
-        "url": "https://www.thestar.com/news/canada/british-columbia/cp-newsalert-b-c-lifts-student-loan-freeze-for-185-institutions/article_2476a4d3-7827-58ca-bc6c-ba4877f40d12.html",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-83"
-  },
-  {
-    "title": "Rubio determines Somali refugees without permanent residence can be deported",
-    "category": "U.S.",
-    "country": "Canada",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "WASHINGTON (AP) — Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported.",
-      "Reporting Desk: Toronto Star",
-      "Source Stamp: Fri, 18 Dec 2026 19:12:43 -0500"
-    ],
-    "sources": [
-      {
-        "name": "Toronto Star",
-        "url": "https://www.thestar.com/news/world/united-states/rubio-determines-somali-refugees-without-permanent-residence-can-be-deported/article_99dcd008-fb45-542b-b057-aafa26790f8c.html",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-84"
-  },
-  {
-    "title": "TheraTears Lubricant Eye Drops recalled over infection risk",
-    "category": "U.S.",
-    "country": "Canada",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "Health Canada says a brand of eye drops is being recalled over the potential risk of infection.",
-      "Reporting Desk: Toronto Star",
-      "Source Stamp: Fri, 18 Dec 2026 19:04:02 -0500"
-    ],
-    "sources": [
-      {
-        "name": "Toronto Star",
-        "url": "https://www.thestar.com/news/theratears-lubricant-eye-drops-recalled-over-infection-risk/article_edee2d49-04d6-5765-bc24-9e42b9500799.html",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-85"
-  },
-  {
-    "title": "Judge dubious of timing of Dec. 31 commission hearing on Trump's DC projects",
-    "category": "U.S.",
-    "country": "Canada",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "WASHINGTON (AP) — A federal judge pressed a Trump administration lawyer Friday over a meeting of a key panel set to approve several of the president's projects in Washington, D.C., expressing skepticism over the administration and the panel's insiste...",
-      "Reporting Desk: Toronto Star",
-      "Source Stamp: Fri, 18 Dec 2026 18:54:51 -0500"
-    ],
-    "sources": [
-      {
-        "name": "Toronto Star",
-        "url": "https://www.thestar.com/news/world/united-states/judge-dubious-of-timing-of-dec-31-commission-hearing-on-trump-s-dc-projects/article_cfcf466f-951a-5347-957f-5270958e058b.html",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-86"
-  },
-  {
-    "title": "Who is Fort Monaco, the man picked to 'right the ship' at the TTC?",
-    "category": "U.S.",
-    "country": "Canada",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "Fort Monaco has been named interim CEO of the TTC, after Mandeep Lali was fired as head of the organization Friday.",
-      "Reporting Desk: Toronto Star",
-      "Source Stamp: Fri, 18 Dec 2026 18:44:00 -0500"
-    ],
-    "sources": [
-      {
-        "name": "Toronto Star",
-        "url": "https://www.thestar.com/news/gta/who-is-fort-monaco-the-man-picked-to-right-the-ship-at-the-ttc/article_256f5598-b943-4f24-9d96-31876f602a5d.html",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-87"
-  },
-  {
-    "title": "2 Michigan deputies shot, critically wounded while making welfare check at home",
-    "category": "U.S.",
-    "country": "Canada",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "PORTSMOUTH TOWNSHIP, Mich. (AP) — Two sheriff's deputies were shot Friday while making a welfare check at a home in Michigan, authorities said.",
-      "Reporting Desk: Toronto Star",
-      "Source Stamp: Fri, 18 Dec 2026 18:33:33 -0500"
-    ],
-    "sources": [
-      {
-        "name": "Toronto Star",
-        "url": "https://www.thestar.com/news/world/united-states/2-michigan-deputies-shot-critically-wounded-while-making-welfare-check-at-home/article_5324398e-3338-5c87-9c1c-a720cf0bbeaa.html",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-88"
   },
   {
     "title": "Afternoon front page: Report blames unsafe feelings on colonialism; auto tariff threats; more",
@@ -1777,7 +1597,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-89"
+    "id": "story-80"
   },
   {
     "title": "Lutnick being turfed would be ‘great Christmas present for Canadians,’ trade analysts say",
@@ -1797,7 +1617,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-90"
+    "id": "story-81"
   },
   {
     "title": "Canadian man pleads for return of wife detained in China",
@@ -1817,7 +1637,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-91"
+    "id": "story-82"
   },
   {
     "title": "Santa Claus’ busy time of year",
@@ -1837,7 +1657,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-92"
+    "id": "story-83"
   },
   {
     "title": "Becoming the caregiver: A conversation Canadian families need to have",
@@ -1857,7 +1677,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-93"
+    "id": "story-84"
   },
   {
     "title": "Yuan Yi Zhu: Andy Burnham’s attack on the House of Lords is constitutional sabotage",
@@ -1877,7 +1697,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-94"
+    "id": "story-85"
   },
   {
     "title": "Carney asked if he ‘stole a towel’ from Trump hotel during G20 after joking he couldn’t remember who owned it",
@@ -1897,7 +1717,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-95"
+    "id": "story-86"
   },
   {
     "title": "Roughly two thirds of faculty at Canadian, U.S. universities have reported antisemitism: study",
@@ -1917,7 +1737,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-96"
+    "id": "story-87"
   },
   {
     "title": "Hosting for the holidays? Get tech essentials from Best Buy delivered on Uber Eats",
@@ -1937,7 +1757,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-97"
+    "id": "story-88"
   },
   {
     "title": "Your holiday travelling experience just got merrier",
@@ -1957,7 +1777,27 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-98"
+    "id": "story-89"
+  },
+  {
+    "title": "How does parental leave affect consumption habits?",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.",
+      "Reporting Desk: NPR Business",
+      "Source Stamp: Fri, 18 Dec 2026 07:00:00 -0500"
+    ],
+    "sources": [
+      {
+        "name": "NPR Business",
+        "url": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-90"
   },
   {
     "title": "How is Russia punching above its economic weight?",
@@ -1977,7 +1817,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-99"
+    "id": "story-91"
   },
   {
     "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
@@ -1997,7 +1837,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-100"
+    "id": "story-92"
   },
   {
     "title": "Despite near-record taxpayer subsidies, farmers scrape by",
@@ -2017,7 +1857,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-101"
+    "id": "story-93"
   },
   {
     "title": "Crypto and private equity could come to your 401(k) under new Labor Department rule",
@@ -2037,7 +1877,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-102"
+    "id": "story-94"
   },
   {
     "title": "Will this law lower your electricity bill?",
@@ -2057,7 +1897,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-103"
+    "id": "story-95"
   },
   {
     "title": "Economist discusses latest Consumer Price Index report",
@@ -2077,7 +1917,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-104"
+    "id": "story-96"
   },
   {
     "title": "Can the lessons of 1929 help us avert another economic crisis?",
@@ -2097,7 +1937,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-105"
+    "id": "story-97"
   },
   {
     "title": "Inflation stays high at 3.7% in November even as gas prices fall",
@@ -2117,7 +1957,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-106"
+    "id": "story-98"
   },
   {
     "title": "Labor Department releases cost-of-living report",
@@ -2137,7 +1977,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-107"
+    "id": "story-99"
   },
   {
     "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -2157,7 +1997,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-108"
+    "id": "story-100"
   },
   {
     "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
@@ -2177,7 +2017,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-109"
+    "id": "story-101"
   },
   {
     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -2197,7 +2037,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-110"
+    "id": "story-102"
   },
   {
     "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
@@ -2217,7 +2057,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-111"
+    "id": "story-103"
   },
   {
     "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
@@ -2237,7 +2077,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-112"
+    "id": "story-104"
   },
   {
     "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
@@ -2257,7 +2097,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-113"
+    "id": "story-105"
   },
   {
     "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
@@ -2277,7 +2117,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-114"
+    "id": "story-106"
   },
   {
     "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
@@ -2297,7 +2137,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-115"
+    "id": "story-107"
   },
   {
     "title": "Warren Buffett’s will is full of information — but is it too much information?",
@@ -2317,7 +2157,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-116"
+    "id": "story-108"
   },
   {
     "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
@@ -2337,7 +2177,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-117"
+    "id": "story-109"
   },
   {
     "title": "Nvidia’s Madison Huang Turns on Charm to Rebuild Father’s Status - Bloomberg",
@@ -2357,7 +2197,27 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-118"
+    "id": "story-110"
+  },
+  {
+    "title": "Trump Threatens to Withdraw Troops From Korea Over Trade Deficit - Bloomberg",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Trump Threatens to Withdraw Troops From Korea Over Trade Deficit&nbsp;&nbsp;Bloomberg",
+      "Reporting Desk: Bloomberg Markets",
+      "Source Stamp: Fri, 18 Dec 2026 22:57:06 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Bloomberg Markets",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVVI0blNCLWxkcFRQOFZtNjRpdmx5emFMci0xYnpaSEhmQ3hUN3E5dU5DWGF3bWFfQzNkZjNvNi1meTNnVzB6aVpzcmMxOU1HalBkTTNKa3NhdE1RMW5nOExxTXVHRVkyRHlnV2pMTG9VUFdockQ1ZGkxcjJneUFsZTVNa0YyUXZJaEpRUUZhbTVUU2M1aFJmZXBRalViSGF2M3Y2Rk5KNDdFeXlmdG9Udkpac1gxUQ?oc=5",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-111"
   },
   {
     "title": "Trump Refers to China as Top Chipmaker in Slight to Taiwan - Bloomberg",
@@ -2368,7 +2228,7 @@
     "keyFacts": [
       "Trump Refers to China as Top Chipmaker in Slight to Taiwan&nbsp;&nbsp;Bloomberg",
       "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Fri, 18 Dec 2026 22:19:43 GMT"
+      "Source Stamp: Sat, 19 Dec 2026 05:58:00 GMT"
     ],
     "sources": [
       {
@@ -2377,47 +2237,27 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-119"
+    "id": "story-112"
   },
   {
-    "title": "Bessent Spoke to Nvidia Board on Security, Company Tells Senator - Bloomberg",
+    "title": "China Summons Harbin Leadership Over Sick-Pig Meat Scandal - Bloomberg",
     "category": "Economy",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Bessent Spoke to Nvidia Board on Security, Company Tells Senator&nbsp;&nbsp;Bloomberg",
+      "China Summons Harbin Leadership Over Sick-Pig Meat Scandal&nbsp;&nbsp;Bloomberg",
       "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Fri, 18 Dec 2026 21:49:01 GMT"
+      "Source Stamp: Sat, 19 Dec 2026 06:20:00 GMT"
     ],
     "sources": [
       {
         "name": "Bloomberg Markets",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeFlUSkQwWlVOaTZ2NnJDbnlpV0xOd1M2YUdpZXp0UDJKTXh3MXJIdFk4SEJCbGx6M2o2UFduVHZOd2s3cjY4RG1oSzQ0SGFtd0NpajJoZ1l0OXJsTzByeVYyUFZ6TmNsM1RCRlBkaVBNVnNsNjZZdVgyLW1RZFBMU2lPczQ3YmctTnhCYU1lRUZmcnZHUk1RX1dLck5pRlRiVk5CcVRKZVlpMi1paFAwSjE0R0c?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZmM4NjVnWDJTbTBQbVZQZHB6WWZ0ZXlMeTdkOHlXYlk3bmJkODZwSEIwT1Q2SnZoM2JkTU5mT1RqOGd6WFYyTDdfV2tUTTBRUXlnUGo0UG44cUk0QmxTOWVmZUl6OV8yaUVXUEphYjBNLVM4UVpTUW1NSnAzSi1OQTFGcS1BMmVMMVNhQmJSejhyWjY4alJDb1dPUVo3TEhoYzZCVW9DY2xqV1hqZkE?oc=5",
         "bias": "CENTER"
       }
     ],
-    "id": "story-120"
-  },
-  {
-    "title": "Amazon Plans to Back Vistra Nuclear Project in Pennsylvania - Bloomberg",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Amazon Plans to Back Vistra Nuclear Project in Pennsylvania&nbsp;&nbsp;Bloomberg",
-      "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Sat, 19 Dec 2026 02:29:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Bloomberg Markets",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON1M1SXYwQkx3RmlhY3gwYXMzY2g0ZXR2TjRhbWxxVkpnSlZpUW5LTlhBSjc3UmRwSEZCc1VtQVRZeFQxSGh0VC11Z05rNmNtRjM5b05fTzFRZHBCM0ZCY3o1RG1iTkZjS2JDdUtsSG96cl9FNnZUal9VT1dZcXZxck1zd0JGcGhBc3E3UW5GZ0o1emRoNGR6QmI5bWtnQWR4LXFUaDkwa2hnM2Y4UXpB?oc=5",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-121"
+    "id": "story-113"
   },
   {
     "title": "Wall Street Regulator Scraps Equities Trade-Through Rule - Bloomberg",
@@ -2437,7 +2277,47 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-122"
+    "id": "story-114"
+  },
+  {
+    "title": "Bessent Spoke to Nvidia Board on Security, Company Tells Senator - Bloomberg",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Bessent Spoke to Nvidia Board on Security, Company Tells Senator&nbsp;&nbsp;Bloomberg",
+      "Reporting Desk: Bloomberg Markets",
+      "Source Stamp: Fri, 18 Dec 2026 21:49:01 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Bloomberg Markets",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeFlUSkQwWlVOaTZ2NnJDbnlpV0xOd1M2YUdpZXp0UDJKTXh3MXJIdFk4SEJCbGx6M2o2UFduVHZOd2s3cjY4RG1oSzQ0SGFtd0NpajJoZ1l0OXJsTzByeVYyUFZ6TmNsM1RCRlBkaVBNVnNsNjZZdVgyLW1RZFBMU2lPczQ3YmctTnhCYU1lRUZmcnZHUk1RX1dLck5pRlRiVk5CcVRKZVlpMi1paFAwSjE0R0c?oc=5",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-115"
+  },
+  {
+    "title": "Trump Brings Bessent, Lutnick In for ‘Unity’ Meeting Amid Feud - Bloomberg",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Trump Brings Bessent, Lutnick In for ‘Unity’ Meeting Amid Feud&nbsp;&nbsp;Bloomberg",
+      "Reporting Desk: Bloomberg Markets",
+      "Source Stamp: Fri, 18 Dec 2026 22:16:54 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Bloomberg Markets",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSHVjY0FWQkpzeHhYT1pxcmstWXpqaUZ1Y0RiZy16RDg0elVXMHBYeU9sN1l2NW5VSVZzUU12a2dBUVd6RWRSQ1Vpb0tHNzJMR3VaSW5XS0RTSVdIWm15b3VZYkdYRUtxcEY3ZXpneG0tY3l1Z2Q3aWhLSVJlMEtuSEJXQ3BWUTJSVWVWZWRKUF9ZVnFZTEExM3ByUnhsWmF1VF82ZmZvcm80d2YyaUNN?oc=5",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-116"
   },
   {
     "title": "Wall Street Playbooks Unravel in Year of Reversals, Rotations - Bloomberg",
@@ -2457,47 +2337,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-123"
-  },
-  {
-    "title": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months - Bloomberg",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months&nbsp;&nbsp;Bloomberg",
-      "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Fri, 18 Dec 2026 23:05:53 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Bloomberg Markets",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbmFMcmVweWR6aEtuRjdCZ1B2ZU1oUnoweTZoeG0yR2g0bFhOYXQwLWsxcFZ0RndiVHl6b3ZTa3hmNWQwYTkteG9XTm9BNkc0NndiMDZqQklQbkw1Q0R5WU0yamZHUjRCb3AyYUxyUVlta3VOSDZCUFpqMHQxX3lnbVU0Nk41VkRRX1lyWVE2TGM0dUcyRHFaT1F1Q1pWZzlDa3o5a3JRU08ySzJETjVQNUVLRU8?oc=5",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-124"
-  },
-  {
-    "title": "Trump Renews Wish to Fire Fed’s Lisa Cook With Report Due Soon - Bloomberg",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Trump Renews Wish to Fire Fed’s Lisa Cook With Report Due Soon&nbsp;&nbsp;Bloomberg",
-      "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Fri, 18 Dec 2026 23:25:07 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Bloomberg Markets",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZzdBUW56bWtPNktqdzFBSkx4cWRicFRUNG4wOUxvRFQtalNVWGJ4bVBVa3JZS1Zpdk1QQWt3UFRVa1JzZHdhSDdVNXZUbVRTVzlxSGU2RVFsZW1CbE5oOFRhTGNyZFNTUWM4WHRhNW01NEdpSHB4VTJXRnl1Q0hOd3BrSU11dnROMXBfZ1pFWlZEakZJVEJiV29LUlNLWXpmUFczVkhpQk5BMEE3OVB2SnNhVQ?oc=5",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-125"
+    "id": "story-117"
   },
   {
     "title": "Canada’s Largest University Tells Staff to Plan to Work Offline if Cyberattack Hits - Bloomberg",
@@ -2517,7 +2357,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-126"
+    "id": "story-118"
   },
   {
     "title": "Canada, US ‘Almost There’ on Tariff Deal, Carney Tells CBC - Bloomberg",
@@ -2537,7 +2377,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-127"
+    "id": "story-119"
   },
   {
     "title": "Cyberattacks Are Suddenly Everywhere—and CEOs Are Freaking Out - WSJ",
@@ -2557,87 +2397,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-128"
-  },
-  {
-    "title": "Trump Foe Thomas Massie Gets His Hollywood Ending in Epstein Vote - WSJ",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "RIGHT",
-    "feelGood": false,
-    "keyFacts": [
-      "Trump Foe Thomas Massie Gets His Hollywood Ending in Epstein Vote&nbsp;&nbsp;WSJ",
-      "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Fri, 18 Dec 2026 22:15:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQmNJQUJ2UWwtaXg2TWY1aHluSVliOEFZMlhHd2o3WHlVbTJZaDlFNlRDZ1ItWU9HMC1QOFV4RWtlTmI3Q2JyMnB3UU5fNXllejcwc3RDeDJnSUtMSHZrdURDMG5XSV9nX1VXT1g5N2FvbHpYa1RJVWxfTmlBMnQ5Zi00TE5aR2I3RGxDcE1JWDREREd5ZFItbkJ6S21zZENGU3BBZTBpSmx2ZGk0ZjVJ?oc=5",
-        "bias": "RIGHT"
-      }
-    ],
-    "id": "story-129"
-  },
-  {
-    "title": "Commerce Adds Chip, Cloud Firms to Blacklist After Howard Lutnick Testimony - WSJ",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "RIGHT",
-    "feelGood": false,
-    "keyFacts": [
-      "Commerce Adds Chip, Cloud Firms to Blacklist After Howard Lutnick Testimony&nbsp;&nbsp;WSJ",
-      "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Fri, 18 Dec 2026 21:41:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaVpRbFJaOHpZdHpTeUdTc0Z3X0JQRWJ3U0x1Q3d5NE1kbHJtLVV3RHgtbjgzMEJ6UGZDQlU0QmVZUVV3NHZXVS1xdEl1RmRmS1ZjQ1VyaGp4N0NJX3IwOTNSMndZYjhVSmpuNTNuU0tJTUVoY3c0Umt2dmJQNG0tM2FNX25rNjNKdk5tLWdjZWdpTmQ5c2swMHlYWUhKV21GMTFwN0hYaHo?oc=5",
-        "bias": "RIGHT"
-      }
-    ],
-    "id": "story-130"
-  },
-  {
-    "title": "Exclusive | Kroger Hires Former Walmart Executive to Pick Products and Set Prices - WSJ",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "RIGHT",
-    "feelGood": false,
-    "keyFacts": [
-      "Exclusive | Kroger Hires Former Walmart Executive to Pick Products and Set Prices&nbsp;&nbsp;WSJ",
-      "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Fri, 18 Dec 2026 23:27:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQkpjS1k3QS14dXdwdnVUVWwzaDNQSldHTUV6VC1lVWd4M2RVUHNPMWVDUk9OdTZVT0xKMEI0aHNJMGV2RU43eEpja0x3MW04dnVadVBISmN2ZFlnT28ydGx4eDBWTi1XTXhQQU0yUjlDUG9fc1ZEVG9DdS1GWlA3OFJFaFduR2xra05ENlF4LTVnR0NhTVJtZWFuYzhMTDlmVlJOTXJwaFA4VUVTcXAtR3VlOGM?oc=5",
-        "bias": "RIGHT"
-      }
-    ],
-    "id": "story-131"
-  },
-  {
-    "title": "Exclusive | OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes - WSJ",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "RIGHT",
-    "feelGood": false,
-    "keyFacts": [
-      "Exclusive | OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes&nbsp;&nbsp;WSJ",
-      "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Fri, 18 Dec 2026 21:31:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN0l4NzhiY3BabEJHTnpjM3lnWGFZOGpIeHNxTFp3a2RNMm4wX3FScjVLMTktQ2VNb0M1UVNUM1VJXzNwdVd3UG9UOG0wdGh3d2x2dG1pTDZFdG9YUlZYaFp1RDBrUGQwREY2RExLc0l0UmxZNWswaFQ5T3dJcEk5QzA0enZIR1FnZ0pRd0psaEUybjIyS3lhR29nM0RkaG03aEE?oc=5",
-        "bias": "RIGHT"
-      }
-    ],
-    "id": "story-132"
+    "id": "story-120"
   },
   {
     "title": "The Latest Privacy Nightmare: AI Can Read Shredded Files and Your Phone Passcode - WSJ",
@@ -2657,27 +2417,107 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-133"
+    "id": "story-121"
   },
   {
-    "title": "How Two Citigroup Employees Pushed the Bank Into a $1 Billion Russian Scheme - WSJ",
+    "title": "U.S. Sending Marines to Guantanamo Bay as Trump Hangs Military Threat Over Havana - WSJ",
     "category": "Economy",
     "country": "United States",
     "leaning": "RIGHT",
     "feelGood": false,
     "keyFacts": [
-      "How Two Citigroup Employees Pushed the Bank Into a $1 Billion Russian Scheme&nbsp;&nbsp;WSJ",
+      "U.S. Sending Marines to Guantanamo Bay as Trump Hangs Military Threat Over Havana&nbsp;&nbsp;WSJ",
       "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Fri, 18 Dec 2026 21:32:00 GMT"
+      "Source Stamp: Sat, 19 Dec 2026 01:00:00 GMT"
     ],
     "sources": [
       {
         "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWVkZ1doTXpPN0VHdGdncWI5LVZ5anFzdzcyQk05bWRfWWFRd3U3TmExR1FmcHlpYnJyYng2UnVTaVNfWnplYzA3X3RfdWRScUxvTzg3UlZ0djdwOHdUWEZ4bnpNcXg0cXcwM2lIV3hVTE9pVWZQMWVBekdxMkExd04zNjhoUDJwX2h3ellWMVpZNmVYNzJBb3Y3QVdGZkt0c0FDclJlTGdlMjF4SDZQV0h1Vi1pb0JiN2doYg?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOXp2R2RqTEh4dld4MEhxUnVGX3p6Z0RDOEt4T3d6QVlmRlJJTnBacThfMFQ2RC1Vc3FiVWZRQlpQeEJoU3VsTjFXRHpURW0yc3hDQTZhRTAzVlppdzlnT3hidl9nei0xTnRaZmFqVURrMmRtRWQ0OTN3d0RUaGlKNFd5d24ycG9KVTJOVDdB?oc=5",
         "bias": "RIGHT"
       }
     ],
-    "id": "story-134"
+    "id": "story-122"
+  },
+  {
+    "title": "DEA Judge Rejects White House Push to Ease Marijuana Restrictions, Shares Drop - WSJ",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "RIGHT",
+    "feelGood": false,
+    "keyFacts": [
+      "DEA Judge Rejects White House Push to Ease Marijuana Restrictions, Shares Drop&nbsp;&nbsp;WSJ",
+      "Reporting Desk: Wall Street Journal",
+      "Source Stamp: Fri, 18 Dec 2026 22:29:51 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Wall Street Journal",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZDlIQUE5Qzd4RjJNSVV3TUdnU0ltbXBBdUdfRmtIY3FYSnNQSkxJelZ3cndMaHBSMUNBQVlqM2lKRUpnREFxdmRqVFhKMUQ0NWdvQWQtYm5NSzNQYzJUcjZBY3FOQ2ZkLTdYNjd4X2MzSW5xak9RZV9UclNsOTYwemdXMlFEcTd0bGFINXpBVkJtRnBuMURkYjdUYXdEdjE3amlvRkVDcjRFd05iWjF5WWFmelY?oc=5",
+        "bias": "RIGHT"
+      }
+    ],
+    "id": "story-123"
+  },
+  {
+    "title": "Trump Foe Thomas Massie Gets His Hollywood Ending in Epstein Vote - WSJ",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "RIGHT",
+    "feelGood": false,
+    "keyFacts": [
+      "Trump Foe Thomas Massie Gets His Hollywood Ending in Epstein Vote&nbsp;&nbsp;WSJ",
+      "Reporting Desk: Wall Street Journal",
+      "Source Stamp: Fri, 18 Dec 2026 22:15:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Wall Street Journal",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQmNJQUJ2UWwtaXg2TWY1aHluSVliOEFZMlhHd2o3WHlVbTJZaDlFNlRDZ1ItWU9HMC1QOFV4RWtlTmI3Q2JyMnB3UU5fNXllejcwc3RDeDJnSUtMSHZrdURDMG5XSV9nX1VXT1g5N2FvbHpYa1RJVWxfTmlBMnQ5Zi00TE5aR2I3RGxDcE1JWDREREd5ZFItbkJ6S21zZENGU3BBZTBpSmx2ZGk0ZjVJ?oc=5",
+        "bias": "RIGHT"
+      }
+    ],
+    "id": "story-124"
+  },
+  {
+    "title": "Commerce Adds Chip, Cloud Firms to Blacklist After Howard Lutnick Testimony - WSJ",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "RIGHT",
+    "feelGood": false,
+    "keyFacts": [
+      "Commerce Adds Chip, Cloud Firms to Blacklist After Howard Lutnick Testimony&nbsp;&nbsp;WSJ",
+      "Reporting Desk: Wall Street Journal",
+      "Source Stamp: Fri, 18 Dec 2026 21:41:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Wall Street Journal",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaVpRbFJaOHpZdHpTeUdTc0Z3X0JQRWJ3U0x1Q3d5NE1kbHJtLVV3RHgtbjgzMEJ6UGZDQlU0QmVZUVV3NHZXVS1xdEl1RmRmS1ZjQ1VyaGp4N0NJX3IwOTNSMndZYjhVSmpuNTNuU0tJTUVoY3c0Umt2dmJQNG0tM2FNX25rNjNKdk5tLWdjZWdpTmQ5c2swMHlYWUhKV21GMTFwN0hYaHo?oc=5",
+        "bias": "RIGHT"
+      }
+    ],
+    "id": "story-125"
+  },
+  {
+    "title": "Exclusive | Kroger Hires Former Walmart Executive to Pick Products and Set Prices - WSJ",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "RIGHT",
+    "feelGood": false,
+    "keyFacts": [
+      "Exclusive | Kroger Hires Former Walmart Executive to Pick Products and Set Prices&nbsp;&nbsp;WSJ",
+      "Reporting Desk: Wall Street Journal",
+      "Source Stamp: Fri, 18 Dec 2026 23:27:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Wall Street Journal",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQkpjS1k3QS14dXdwdnVUVWwzaDNQSldHTUV6VC1lVWd4M2RVUHNPMWVDUk9OdTZVT0xKMEI0aHNJMGV2RU43eEpja0x3MW04dnVadVBISmN2ZFlnT28ydGx4eDBWTi1XTXhQQU0yUjlDUG9fc1ZEVG9DdS1GWlA3OFJFaFduR2xra05ENlF4LTVnR0NhTVJtZWFuYzhMTDlmVlJOTXJwaFA4VUVTcXAtR3VlOGM?oc=5",
+        "bias": "RIGHT"
+      }
+    ],
+    "id": "story-126"
   },
   {
     "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ - WSJ",
@@ -2697,7 +2537,27 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-135"
+    "id": "story-127"
+  },
+  {
+    "title": "Exclusive | OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes - WSJ",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "RIGHT",
+    "feelGood": false,
+    "keyFacts": [
+      "Exclusive | OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes&nbsp;&nbsp;WSJ",
+      "Reporting Desk: Wall Street Journal",
+      "Source Stamp: Fri, 18 Dec 2026 21:31:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Wall Street Journal",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN0l4NzhiY3BabEJHTnpjM3lnWGFZOGpIeHNxTFp3a2RNMm4wX3FScjVLMTktQ2VNb0M1UVNUM1VJXzNwdVd3UG9UOG0wdGh3d2x2dG1pTDZFdG9YUlZYaFp1RDBrUGQwREY2RExLc0l0UmxZNWswaFQ5T3dJcEk5QzA0enZIR1FnZ0pRd0psaEUybjIyS3lhR29nM0RkaG03aEE?oc=5",
+        "bias": "RIGHT"
+      }
+    ],
+    "id": "story-128"
   },
   {
     "title": "Why the Hottest Market for Home Sellers Right Now Is Chicago - WSJ",
@@ -2717,47 +2577,47 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-136"
+    "id": "story-129"
   },
   {
-    "title": "U.S. Growth Forecast Looks Rosier, CBO Says - WSJ",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "RIGHT",
-    "feelGood": false,
-    "keyFacts": [
-      "U.S. Growth Forecast Looks Rosier, CBO Says&nbsp;&nbsp;WSJ",
-      "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Fri, 18 Dec 2026 17:49:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX1VEbnlzYWVCSl9ncjlXUi1IeV9Jam9BOXBGb3FpdnE2eTJmaW42ekl4MUVRbl9DTzRHSzBFT3ZFaWRqVDJkeFJ6RDQ4OXV1UDlLenoxaEZKTWlCVXZtZkVQWFdTaHpzS2dCSUM0alJ4NmY4eW1UbWNwYWRmQ3NQTWE5MGk?oc=5",
-        "bias": "RIGHT"
-      }
-    ],
-    "id": "story-137"
-  },
-  {
-    "title": "A day later, England show glimpses of new era",
+    "title": "New Zealand lead despite another Head century",
     "category": "Sports",
     "country": "United Kingdom",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.",
+      "Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.",
       "Reporting Desk: BBC Sports Desk",
-      "Source Stamp: Fri, 18 Dec 2026 19:41:25 GMT"
+      "Source Stamp: Sat, 19 Dec 2026 10:21:17 GMT"
     ],
     "sources": [
       {
         "name": "BBC Sports Desk",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss",
         "bias": "CENTER"
       }
     ],
-    "id": "story-138"
+    "id": "story-130"
+  },
+  {
+    "title": "Muller helps Vancouver Whitecaps win first MLS Cup",
+    "category": "Sports",
+    "country": "United Kingdom",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
+      "Reporting Desk: BBC Sports Desk",
+      "Source Stamp: Sat, 19 Dec 2026 07:34:41 GMT"
+    ],
+    "sources": [
+      {
+        "name": "BBC Sports Desk",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-131"
   },
   {
     "title": "Russell leads Bath to record away win at Newcastle",
@@ -2777,27 +2637,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-139"
-  },
-  {
-    "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
-    "category": "Sports",
-    "country": "United Kingdom",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
-      "Reporting Desk: BBC Sports Desk",
-      "Source Stamp: Fri, 18 Dec 2026 17:19:03 GMT"
-    ],
-    "sources": [
-      {
-        "name": "BBC Sports Desk",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-140"
+    "id": "story-132"
   },
   {
     "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
@@ -2817,7 +2657,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-141"
+    "id": "story-133"
   },
   {
     "title": "Van Gerwen through and Coates beats Wright",
@@ -2837,47 +2677,27 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-142"
+    "id": "story-134"
   },
   {
-    "title": "Why Arsenal spent £850k to make Cushing head coach",
+    "title": "Fernandez v Cherki - Man City's revolving door at number 10",
     "category": "Sports",
     "country": "United Kingdom",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.",
+      "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
       "Reporting Desk: BBC Sports Desk",
-      "Source Stamp: Fri, 18 Dec 2026 17:00:07 GMT"
+      "Source Stamp: Sat, 19 Dec 2026 07:39:44 GMT"
     ],
     "sources": [
       {
         "name": "BBC Sports Desk",
-        "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss",
         "bias": "CENTER"
       }
     ],
-    "id": "story-143"
-  },
-  {
-    "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
-    "category": "Sports",
-    "country": "United Kingdom",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and Bruno Fernandes is wanted by European trio.",
-      "Reporting Desk: BBC Sports Desk",
-      "Source Stamp: Fri, 18 Dec 2026 20:53:24 GMT"
-    ],
-    "sources": [
-      {
-        "name": "BBC Sports Desk",
-        "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-144"
+    "id": "story-135"
   },
   {
     "title": "Dujardin secures double triumph in London",
@@ -2897,47 +2717,67 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-145"
+    "id": "story-136"
   },
   {
-    "title": "Frank 'irritated and angry' as Palace face 14 matches in 45 days",
+    "title": "How swimming is trying to catch the eye beyond the Olympics",
     "category": "Sports",
     "country": "United Kingdom",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Thomas Frank says he is \"irritated and angry\" about Crystal Palace's upcoming schedule as the manager arrives at Friday's news conference armed with sheets of A4 paper to highlight player welfare issues.",
+      "BBC Sport looks at the two competitions trying to help swimming outside of its Olympic \"mountain\".",
       "Reporting Desk: BBC Sports Desk",
-      "Source Stamp: Fri, 18 Dec 2026 16:30:08 GMT"
+      "Source Stamp: Sat, 19 Dec 2026 06:26:40 GMT"
     ],
     "sources": [
       {
         "name": "BBC Sports Desk",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=RSS&at_campaign=rss",
+        "url": "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo?at_medium=RSS&at_campaign=rss",
         "bias": "CENTER"
       }
     ],
-    "id": "story-146"
+    "id": "story-137"
   },
   {
-    "title": "Pochettino happy with Rashford talks over nightclub appearance",
+    "title": "Do Celtic face goalkeeping conundrum for critical spell?",
     "category": "Sports",
     "country": "United Kingdom",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+      "With a potentially season-defining period approaching, BBC Scotland examines the uncertainty surrounding Celtic's goalkeeping situation.",
       "Reporting Desk: BBC Sports Desk",
-      "Source Stamp: Fri, 18 Dec 2026 11:52:33 GMT"
+      "Source Stamp: Sat, 19 Dec 2026 09:40:07 GMT"
     ],
     "sources": [
       {
         "name": "BBC Sports Desk",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo?at_medium=RSS&at_campaign=rss",
         "bias": "CENTER"
       }
     ],
-    "id": "story-147"
+    "id": "story-138"
+  },
+  {
+    "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
+    "category": "Sports",
+    "country": "United Kingdom",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and Bruno Fernandes is wanted by European trio.",
+      "Reporting Desk: BBC Sports Desk",
+      "Source Stamp: Fri, 18 Dec 2026 20:53:24 GMT"
+    ],
+    "sources": [
+      {
+        "name": "BBC Sports Desk",
+        "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-139"
   },
   {
     "title": "Schools are rethinking use of technology in schools, limiting screen time",
@@ -2957,7 +2797,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-148"
+    "id": "story-140"
   },
   {
     "title": "EU fines TikTok $2 billion for 'addictive' design",
@@ -2977,7 +2817,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-149"
+    "id": "story-141"
   },
   {
     "title": "A gunman's mosque attack video went viral on X. Experts say years ago, it wouldn't have",
@@ -2997,7 +2837,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-150"
+    "id": "story-142"
   },
   {
     "title": "The EU fines TikTok $2 billion over its 'addictive' design",
@@ -3017,7 +2857,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-151"
+    "id": "story-143"
   },
   {
     "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
@@ -3037,7 +2877,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-152"
+    "id": "story-144"
   },
   {
     "title": "Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
@@ -3057,7 +2897,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-153"
+    "id": "story-145"
   },
   {
     "title": "Four states are suing AI giants. New Mexico's attorney general explains why",
@@ -3077,7 +2917,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-154"
+    "id": "story-146"
   },
   {
     "title": "Former U.S. trade official discusses Lutnick's role in Nvidia and export controls",
@@ -3097,27 +2937,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-155"
-  },
-  {
-    "title": "Google will let parents, schools turn off AI in Search as part of $1 billion FTC deal",
-    "category": "Tech",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Google makes a deal with the FTC for a record-breaking $1 billion to settle charges on violating children's privacy law.",
-      "Reporting Desk: NPR Tech",
-      "Source Stamp: Wed, 16 Dec 2026 18:19:17 -0500"
-    ],
-    "sources": [
-      {
-        "name": "NPR Tech",
-        "url": "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-156"
+    "id": "story-147"
   },
   {
     "title": "Science has debunked the so-called 'curse of the drummer'",
@@ -3137,7 +2957,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-157"
+    "id": "story-148"
   },
   {
     "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
@@ -3157,7 +2977,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-158"
+    "id": "story-149"
   },
   {
     "title": "Snails are selective with their shell adornments",
@@ -3177,7 +2997,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-159"
+    "id": "story-150"
   },
   {
     "title": "A North Carolina county uses a dog to smell for water pollution",
@@ -3197,7 +3017,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-160"
+    "id": "story-151"
   },
   {
     "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
@@ -3217,7 +3037,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-161"
+    "id": "story-152"
   },
   {
     "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
@@ -3237,7 +3057,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-162"
+    "id": "story-153"
   },
   {
     "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
@@ -3257,7 +3077,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-163"
+    "id": "story-154"
   },
   {
     "title": "Inside one company's plans to mass-produce nuclear power",
@@ -3277,7 +3097,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-164"
+    "id": "story-155"
   },
   {
     "title": "Scientists install sensors in Lake Superior to spot and study 'ghost particles'",
@@ -3297,7 +3117,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-165"
+    "id": "story-156"
   },
   {
     "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
@@ -3317,7 +3137,87 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-166"
+    "id": "story-157"
+  },
+  {
+    "title": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
+    "category": "Tech",
+    "country": "United States",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "The results don’t fit with a long-standing central theory of cosmology. “It’s certainly enough to make you either uncomfortable or excited,” one expert said.",
+      "Reporting Desk: Wired Tech",
+      "Source Stamp: Sat, 19 Dec 2026 10:00:00 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Wired Tech",
+        "url": "https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-158"
+  },
+  {
+    "title": "I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like",
+    "category": "Tech",
+    "country": "United States",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "I turned down a review unit at CES. Three months later, a broken leg gave me a crash course in smart wheelchairs—and accessibility.",
+      "Reporting Desk: Wired Tech",
+      "Source Stamp: Sat, 19 Dec 2026 10:00:00 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Wired Tech",
+        "url": "https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like/",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-159"
+  },
+  {
+    "title": "Vevor Coupon Codes & Discounts for January 2027",
+    "category": "Tech",
+    "country": "United States",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "Learn how to maximize your savings on machinery, home tools, and heavy-duty equipment using verified Vevor promo codes and checkout strategies.",
+      "Reporting Desk: Wired Tech",
+      "Source Stamp: Sat, 19 Dec 2026 06:00:00 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Wired Tech",
+        "url": "https://www.wired.com/story/vevor-promo-code/",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-160"
+  },
+  {
+    "title": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
+    "category": "Tech",
+    "country": "United States",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "Streaming live boxing, MMA, and global sports is more affordable when you use a DAZN promo code or leverage the latest Pay-Per-View free trial offers.",
+      "Reporting Desk: Wired Tech",
+      "Source Stamp: Sat, 19 Dec 2026 06:00:00 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Wired Tech",
+        "url": "https://www.wired.com/story/dazn-promo-code/",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-161"
   },
   {
     "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
@@ -3337,7 +3237,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-167"
+    "id": "story-162"
   },
   {
     "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
@@ -3357,7 +3257,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-168"
+    "id": "story-163"
   },
   {
     "title": "A Kill Switch for AI Chips Is a Security Nightmare",
@@ -3377,7 +3277,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-169"
+    "id": "story-164"
   },
   {
     "title": "My Favorite Stick Vac, the Levoit VortexIQ Pro, Is 50% Off",
@@ -3397,7 +3297,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-170"
+    "id": "story-165"
   },
   {
     "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
@@ -3417,7 +3317,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-171"
+    "id": "story-166"
   },
   {
     "title": "The Best Internet and Cell Phone Bundles (2026)",
@@ -3437,87 +3337,27 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-172"
+    "id": "story-167"
   },
   {
-    "title": "The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert",
+    "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
     "category": "Tech",
     "country": "United States",
-    "leaning": "LEFT",
+    "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Sand and water have more in common than you may think.",
-      "Reporting Desk: Wired Tech",
-      "Source Stamp: Fri, 18 Dec 2026 11:30:00 +0000"
+      "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating univer...",
+      "Reporting Desk: NASA Science",
+      "Source Stamp: Sat, 19 Dec 2026 05:05:00 +0000"
     ],
     "sources": [
       {
-        "name": "Wired Tech",
-        "url": "https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis/",
-        "bias": "LEFT"
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+        "bias": "CENTER"
       }
     ],
-    "id": "story-173"
-  },
-  {
-    "title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-    "category": "Tech",
-    "country": "United States",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
-      "Reporting Desk: Wired Tech",
-      "Source Stamp: Fri, 18 Dec 2026 11:00:00 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Wired Tech",
-        "url": "https://www.wired.com/story/the-20-most-wired-tv-shows-of-all-time/",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-174"
-  },
-  {
-    "title": "The Best Gifts Under $25 for Everyone on Your List (2026)",
-    "category": "Tech",
-    "country": "United States",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "We found genuinely good presents for home cooks, teens, coffee lovers, and the person who already has everything.",
-      "Reporting Desk: Wired Tech",
-      "Source Stamp: Fri, 18 Dec 2026 11:00:00 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Wired Tech",
-        "url": "https://www.wired.com/story/best-gifts-under-25-2026/",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-175"
-  },
-  {
-    "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-    "category": "Tech",
-    "country": "United States",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
-      "Reporting Desk: Wired Tech",
-      "Source Stamp: Fri, 18 Dec 2026 11:00:00 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Wired Tech",
-        "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-176"
+    "id": "story-168"
   },
   {
     "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
@@ -3537,7 +3377,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-177"
+    "id": "story-169"
   },
   {
     "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
@@ -3557,7 +3397,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-178"
+    "id": "story-170"
   },
   {
     "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
@@ -3577,7 +3417,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-179"
+    "id": "story-171"
   },
   {
     "title": "NASA Takes Quantum Communications to Skies",
@@ -3597,7 +3437,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-180"
+    "id": "story-172"
   },
   {
     "title": "Space Station Festivities",
@@ -3617,7 +3457,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-181"
+    "id": "story-173"
   },
   {
     "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
@@ -3637,7 +3477,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-182"
+    "id": "story-174"
   },
   {
     "title": "EIC: Earth Science Technology Office",
@@ -3657,7 +3497,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-183"
+    "id": "story-175"
   },
   {
     "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
@@ -3677,7 +3517,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-184"
+    "id": "story-176"
   },
   {
     "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
@@ -3697,27 +3537,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-185"
-  },
-  {
-    "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
-    "category": "Tech",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is al...",
-      "Reporting Desk: NASA Science",
-      "Source Stamp: Fri, 18 Dec 2026 15:26:35 +0000"
-    ],
-    "sources": [
-      {
-        "name": "NASA Science",
-        "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-186"
+    "id": "story-177"
   },
   {
     "title": "Cybersecurity leaders are not alright",
@@ -3737,7 +3557,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-187"
+    "id": "story-178"
   },
   {
     "title": "What Colossal didn’t say about its dire wolves",
@@ -3757,7 +3577,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-188"
+    "id": "story-179"
   },
   {
     "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -3777,7 +3597,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-189"
+    "id": "story-180"
   },
   {
     "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
@@ -3797,7 +3617,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-190"
+    "id": "story-181"
   },
   {
     "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
@@ -3817,7 +3637,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-191"
+    "id": "story-182"
   },
   {
     "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
@@ -3837,7 +3657,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-192"
+    "id": "story-183"
   },
   {
     "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
@@ -3857,7 +3677,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-193"
+    "id": "story-184"
   },
   {
     "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
@@ -3877,7 +3697,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-194"
+    "id": "story-185"
   },
   {
     "title": "OpenAI adds live video chat to ChatGPT",
@@ -3897,7 +3717,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-195"
+    "id": "story-186"
   },
   {
     "title": "Thinking Machines launches its real-time AI model in limited preview",
@@ -3917,7 +3737,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-196"
+    "id": "story-187"
   },
   {
     "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
@@ -3937,7 +3757,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-197"
+    "id": "story-188"
   },
   {
     "title": "PBS station learned “important lessons” after losing access to 50TB of data",
@@ -3957,7 +3777,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-198"
+    "id": "story-189"
   },
   {
     "title": "Mom sues Google, says Gemini urged teen daughter to run away",
@@ -3977,7 +3797,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-199"
+    "id": "story-190"
   },
   {
     "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
@@ -3997,7 +3817,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-200"
+    "id": "story-191"
   },
   {
     "title": "State Department takes systems offline amid cybersecurity investigation",
@@ -4017,7 +3837,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-201"
+    "id": "story-192"
   },
   {
     "title": "Foxfire is the key to this wooden necklace's green glow",
@@ -4037,7 +3857,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-202"
+    "id": "story-193"
   },
   {
     "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
@@ -4057,7 +3877,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-203"
+    "id": "story-194"
   },
   {
     "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
@@ -4077,7 +3897,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-204"
+    "id": "story-195"
   },
   {
     "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
@@ -4097,7 +3917,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-205"
+    "id": "story-196"
   },
   {
     "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
@@ -4117,7 +3937,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-206"
+    "id": "story-197"
   },
   {
     "title": "India Is Turning New Delhi's Sprawling Colonial-Era Government Complex Into the World's Largest Museum, Telling 5,000 Years of History",
@@ -4137,7 +3957,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-207"
+    "id": "story-198"
   },
   {
     "title": "The Eskimo Curlew Was Last Seen 63 Years Ago. Canada Just Declared the Bird Extinct, Marking Its First Avian Extinction Since 1914",
@@ -4157,7 +3977,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-208"
+    "id": "story-199"
   },
   {
     "title": "'Grand Theft Auto VI' Made Video Game History. Now, the French National Library Will Preserve Its Development Materials 'Like a Writer's Drafts'",
@@ -4177,7 +3997,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-209"
+    "id": "story-200"
   },
   {
     "title": "Cut Marks on Neanderthal Bones Hinted to Scientists That Our Extinct Cousins Practiced Cannibalism. Was That Interpretation Wrong?",
@@ -4197,7 +4017,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-210"
+    "id": "story-201"
   },
   {
     "title": "This Magnificent Ankylosaurus Skull Is Among the Most Complete Ever Discovered. It Could Be Key to Revealing Some of the Armored Dinosaur’s Secrets",
@@ -4217,7 +4037,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-211"
+    "id": "story-202"
   },
   {
     "title": "Naked Mole-Rats Just Got Weirder. The Wrinkly, Hairless Critters Can Breathe Partly Through Their Skin Throughout Their Lives",
@@ -4237,7 +4057,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-212"
+    "id": "story-203"
   },
   {
     "title": "The Massive Sandworms From 'Dune' Aren't Real. But Here's How Some of Earth's Actual Animals Became Giants",
@@ -4257,7 +4077,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-213"
+    "id": "story-204"
   },
   {
     "title": "Researchers Went Looking for a Lost Air Force Jet at the Bottom of Lake Superior. They Found a 145-Year-Old Shipwreck Instead",
@@ -4277,7 +4097,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-214"
+    "id": "story-205"
   },
   {
     "title": "Join in All the Reindeer Games With These 15 Glorious Photographs of the Antlered Mammals, Just in Time for Christmas",
@@ -4297,7 +4117,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-215"
+    "id": "story-206"
   },
   {
     "title": "The Ten Best Children's Books of 2026",
@@ -4317,7 +4137,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-216"
+    "id": "story-207"
   },
   {
     "title": "'The Intangibles': A memoir that captures the magic of beer league hockey",
@@ -4337,7 +4157,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-217"
+    "id": "story-208"
   },
   {
     "title": "Comedian Kate Berlant says she still feels ruled by fear",
@@ -4357,7 +4177,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-218"
+    "id": "story-209"
   },
   {
     "title": "Italian Americans celebrate the Feast of the Seven Fishes",
@@ -4377,7 +4197,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-219"
+    "id": "story-210"
   },
   {
     "title": "Springsteen's label was about to drop him. Then came 'Born to Run'",
@@ -4397,7 +4217,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-220"
+    "id": "story-211"
   },
   {
     "title": "Gary Shteyngart's essays are 'pure pleasure' in 'The Sensualist'",
@@ -4417,7 +4237,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-221"
+    "id": "story-212"
   },
   {
     "title": "A Dunesday primer: Your guide to the new 'Dune' and 'Avengers' movies",
@@ -4437,7 +4257,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-222"
+    "id": "story-213"
   },
   {
     "title": "An unexpected gift",
@@ -4457,7 +4277,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-223"
+    "id": "story-214"
   },
   {
     "title": "Welcome to 'Dunesday.' May the best blockbuster win",
@@ -4477,7 +4297,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-224"
+    "id": "story-215"
   },
   {
     "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
@@ -4497,27 +4317,47 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-225"
+    "id": "story-216"
   },
   {
-    "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+    "title": "Chinese premiere of Dune: Part Three cancelled",
     "category": "World",
     "country": "United Kingdom",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "Cinemas in several Chinese cities have also pulled advance screenings.",
       "Reporting Desk: BBC News World",
-      "Source Stamp: Sat, 19 Dec 2026 00:12:39 GMT"
+      "Source Stamp: Sat, 19 Dec 2026 08:04:25 GMT"
     ],
     "sources": [
       {
         "name": "BBC News World",
-        "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
         "bias": "CENTER"
       }
     ],
-    "id": "story-226"
+    "id": "story-217"
+  },
+  {
+    "title": "US says thousands of Somali refugees could be deported",
+    "category": "World",
+    "country": "United Kingdom",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "Reporting Desk: BBC News World",
+      "Source Stamp: Sat, 19 Dec 2026 07:27:23 GMT"
+    ],
+    "sources": [
+      {
+        "name": "BBC News World",
+        "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-218"
   },
   {
     "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
@@ -4528,7 +4368,7 @@
     "keyFacts": [
       "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
       "Reporting Desk: BBC News World",
-      "Source Stamp: Fri, 18 Dec 2026 21:45:15 GMT"
+      "Source Stamp: Sat, 19 Dec 2026 05:13:33 GMT"
     ],
     "sources": [
       {
@@ -4537,47 +4377,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-227"
-  },
-  {
-    "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-    "category": "World",
-    "country": "United Kingdom",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-      "Reporting Desk: BBC News World",
-      "Source Stamp: Sat, 19 Dec 2026 03:33:24 GMT"
-    ],
-    "sources": [
-      {
-        "name": "BBC News World",
-        "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-228"
-  },
-  {
-    "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-    "category": "World",
-    "country": "United Kingdom",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "Reporting Desk: BBC News World",
-      "Source Stamp: Fri, 18 Dec 2026 19:55:02 GMT"
-    ],
-    "sources": [
-      {
-        "name": "BBC News World",
-        "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-229"
+    "id": "story-219"
   },
   {
     "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
@@ -4597,47 +4397,27 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-230"
+    "id": "story-220"
   },
   {
-    "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+    "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
     "category": "World",
     "country": "United Kingdom",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+      "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
       "Reporting Desk: BBC News World",
-      "Source Stamp: Fri, 18 Dec 2026 21:18:24 GMT"
+      "Source Stamp: Sat, 19 Dec 2026 00:12:39 GMT"
     ],
     "sources": [
       {
         "name": "BBC News World",
-        "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+        "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
         "bias": "CENTER"
       }
     ],
-    "id": "story-231"
-  },
-  {
-    "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-    "category": "World",
-    "country": "United Kingdom",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-      "Reporting Desk: BBC News World",
-      "Source Stamp: Sat, 19 Dec 2026 03:10:23 GMT"
-    ],
-    "sources": [
-      {
-        "name": "BBC News World",
-        "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-232"
+    "id": "story-221"
   },
   {
     "title": "Fiji extends state of disaster as El Niño fuels severe drought",
@@ -4657,227 +4437,267 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-233"
+    "id": "story-222"
   },
   {
-    "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+    "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
     "category": "World",
     "country": "United Kingdom",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+      "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
       "Reporting Desk: BBC News World",
-      "Source Stamp: Fri, 18 Dec 2026 19:57:35 GMT"
+      "Source Stamp: Fri, 18 Dec 2026 19:55:02 GMT"
     ],
     "sources": [
       {
         "name": "BBC News World",
-        "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+        "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-223"
+  },
+  {
+    "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+    "category": "World",
+    "country": "United Kingdom",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+      "Reporting Desk: BBC News World",
+      "Source Stamp: Sat, 19 Dec 2026 03:33:24 GMT"
+    ],
+    "sources": [
+      {
+        "name": "BBC News World",
+        "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-224"
+  },
+  {
+    "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+    "category": "World",
+    "country": "United Kingdom",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+      "Reporting Desk: BBC News World",
+      "Source Stamp: Sat, 19 Dec 2026 03:10:23 GMT"
+    ],
+    "sources": [
+      {
+        "name": "BBC News World",
+        "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-225"
+  },
+  {
+    "title": "Powerful floods leave 11 dead and more missing in Ecuador",
+    "category": "World",
+    "country": "International",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Intense flooding in western Ecuadoran towns of San Vicente and Manta is linked to El Nino storms.",
+      "Reporting Desk: Al Jazeera English",
+      "Source Stamp: Sat, 19 Dec 2026 10:17:20 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-226"
+  },
+  {
+    "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+    "category": "World",
+    "country": "International",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
+      "Reporting Desk: Al Jazeera English",
+      "Source Stamp: Sat, 19 Dec 2026 08:55:02 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-227"
+  },
+  {
+    "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+    "category": "World",
+    "country": "International",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.",
+      "Reporting Desk: Al Jazeera English",
+      "Source Stamp: Sat, 19 Dec 2026 08:53:59 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-228"
+  },
+  {
+    "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+    "category": "World",
+    "country": "International",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
+      "Reporting Desk: Al Jazeera English",
+      "Source Stamp: Sat, 19 Dec 2026 08:41:21 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-229"
+  },
+  {
+    "title": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
+    "category": "World",
+    "country": "International",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Israeli forces close 50 checkpoints and restrict movement across the territory, claiming unspecified &#039;security threats&#039;.",
+      "Reporting Desk: Al Jazeera English",
+      "Source Stamp: Sat, 19 Dec 2026 08:31:49 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-230"
+  },
+  {
+    "title": "Somali refugees in the US face deportation under new plans",
+    "category": "World",
+    "country": "International",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "US Secretary of State Marco Rubio has cleared the way to deport thousands of Somali refugees without a green card.",
+      "Reporting Desk: Al Jazeera English",
+      "Source Stamp: Sat, 19 Dec 2026 08:27:11 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-231"
+  },
+  {
+    "title": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
+    "category": "World",
+    "country": "International",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Hashem Khudair&#039;s modest strawberry farm seeks to revive Gaza&#039;s agricultural spirit after years of destruction from war.",
+      "Reporting Desk: Al Jazeera English",
+      "Source Stamp: Sat, 19 Dec 2026 08:11:10 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-232"
+  },
+  {
+    "title": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
+    "category": "World",
+    "country": "International",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Senior Democrats have accused the Trump administration of waiting until the holidays to push through the reported deal.",
+      "Reporting Desk: Al Jazeera English",
+      "Source Stamp: Sat, 19 Dec 2026 07:49:57 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-233"
+  },
+  {
+    "title": "Diaz scores to put Bayern back on the winning trail against Bremen",
+    "category": "World",
+    "country": "International",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Vincent Kompany&#039;s Bayern Munich are one point behind leaders Borussia Dortmund, who have a game in hand.",
+      "Reporting Desk: Al Jazeera English",
+      "Source Stamp: Sat, 19 Dec 2026 07:24:33 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss",
         "bias": "CENTER"
       }
     ],
     "id": "story-234"
   },
   {
-    "title": "Hezbollah supporters launch fireworks toward govt headquarters",
+    "title": "UN extends peacekeeping mission in DR Congo for a year",
     "category": "World",
     "country": "International",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Hezbollah supporters launch fireworks toward govt headquarters",
+      "France-led UN resolution urges armed groups to halt violence in eastern DRC and calls for Rwandan troop withdrawal.",
       "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Sat, 19 Dec 2026 04:06:15 +0000"
+      "Source Stamp: Sat, 19 Dec 2026 07:17:08 +0000"
     ],
     "sources": [
       {
         "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss",
+        "url": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year?traffic_source=rss",
         "bias": "CENTER"
       }
     ],
     "id": "story-235"
-  },
-  {
-    "title": "UN to appoint caretaker leader after failing to pick new secretary-general",
-    "category": "World",
-    "country": "International",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Diplomats say Catherine Pollard has been put forward as interim UN chief as Antonio Guterres&#039;s term ends on December 31.",
-      "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Sat, 19 Dec 2026 03:28:14 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-236"
-  },
-  {
-    "title": "Bolivian teachers clash with police at rally against education reforms",
-    "category": "World",
-    "country": "International",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Rural and urban teachers faced tear gas as they protested against reforms to decentralise education in Bolivia.",
-      "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Sat, 19 Dec 2026 03:16:04 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-237"
-  },
-  {
-    "title": "Secret burial sites found in Mexico amid outcry over missing",
-    "category": "World",
-    "country": "International",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Mexican authorities and relatives of missing people have located at least 10 burial sites in northern Mexico.",
-      "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Sat, 19 Dec 2026 03:06:36 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-238"
-  },
-  {
-    "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
-    "category": "World",
-    "country": "International",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Sara Duterte also claims her impeachment trial was rigged and says she will wait until next year to decide what to do.",
-      "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Sat, 19 Dec 2026 02:44:29 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-239"
-  },
-  {
-    "title": "Belgian inmates stage prison break worthy of cinema",
-    "category": "World",
-    "country": "International",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Two prisoners escaped from Mons prison in Belgium after cutting through their cell bars.",
-      "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Sat, 19 Dec 2026 01:34:42 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-240"
-  },
-  {
-    "title": "Death toll from mudslide in Peruvian Andes rises to 21",
-    "category": "World",
-    "country": "International",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.",
-      "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Sat, 19 Dec 2026 01:08:07 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-241"
-  },
-  {
-    "title": "Trump threatens to pull US troops in meeting with South Korean leader",
-    "category": "World",
-    "country": "International",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Trump threatens to pull US troops in meeting with South Korean leader",
-      "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Sat, 19 Dec 2026 00:52:41 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-242"
-  },
-  {
-    "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
-    "category": "World",
-    "country": "International",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.",
-      "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Sat, 19 Dec 2026 00:43:17 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-243"
-  },
-  {
-    "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
-    "category": "World",
-    "country": "International",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Luigi Mangione has been sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO.",
-      "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Sat, 19 Dec 2026 00:22:17 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-244"
   },
   {
     "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
@@ -4897,7 +4717,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-245"
+    "id": "story-236"
   },
   {
     "title": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
@@ -4917,7 +4737,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-246"
+    "id": "story-237"
   },
   {
     "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
@@ -4937,7 +4757,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-247"
+    "id": "story-238"
   },
   {
     "title": "After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'",
@@ -4957,7 +4777,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-248"
+    "id": "story-239"
   },
   {
     "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
@@ -4977,7 +4797,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-249"
+    "id": "story-240"
   },
   {
     "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
@@ -4997,7 +4817,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-250"
+    "id": "story-241"
   },
   {
     "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
@@ -5017,7 +4837,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-251"
+    "id": "story-242"
   },
   {
     "title": "Is Cuba next? Trump ramps up pressure on Havana",
@@ -5037,7 +4857,27 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-252"
+    "id": "story-243"
+  },
+  {
+    "title": "Viktor Orban weaved a repressive web of state surveillance in Hungary",
+    "category": "Governance",
+    "country": "Germany",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on Peter Magyar, who unseated him to become prime minister, and the opposition.",
+      "Reporting Desk: Deutsche Welle",
+      "Source Stamp: Recent Wire"
+    ],
+    "sources": [
+      {
+        "name": "Deutsche Welle",
+        "url": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-world-4025-rdf",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-244"
   },
   {
     "title": "What will happen to Epstein files after Congress overrides Trump veto?",
@@ -5057,7 +4897,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-253"
+    "id": "story-245"
   },
   {
     "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
@@ -5077,7 +4917,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-254"
+    "id": "story-246"
   },
   {
     "title": "China warns Japan to 'stop crossing the line' on Taiwan",
@@ -5097,7 +4937,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-255"
+    "id": "story-247"
   },
   {
     "title": "What Sara Duterte's ouster means for Philippine politics",
@@ -5117,7 +4957,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-256"
+    "id": "story-248"
   },
   {
     "title": "Are Serbia and the EU turning a new page?",
@@ -5137,7 +4977,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-257"
+    "id": "story-249"
   },
   {
     "title": "Why UN's search for a new leader has proven to be so difficult",
@@ -5157,7 +4997,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-258"
+    "id": "story-250"
   },
   {
     "title": "A reset of diplomatic ties between the EU and the Sahel?",
@@ -5177,7 +5017,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-259"
+    "id": "story-251"
   },
   {
     "title": "Israel-Syria security deal in high demand, but details still unclear",
@@ -5197,7 +5037,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-260"
+    "id": "story-252"
   },
   {
     "title": "US Congress overrides Trump's veto of Epstein files bill",
@@ -5217,23 +5057,183 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-261"
+    "id": "story-253"
   },
   {
-    "title": "ECB raises interest rates again amid Iran war energy inflation",
-    "category": "Governance",
-    "country": "Germany",
+    "title": "French cities ramp up as students urge better school conditions",
+    "category": "World",
+    "country": "France",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
-      "Reporting Desk: Deutsche Welle",
-      "Source Stamp: Recent Wire"
+      "Alice de Brito, UNEF Vice President, is our guest.",
+      "Reporting Desk: France 24",
+      "Source Stamp: Sat, 19 Dec 2026 10:28:38 GMT"
     ],
     "sources": [
       {
-        "name": "Deutsche Welle",
-        "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-rdf",
+        "name": "France 24",
+        "url": "https://www.france24.com/en/french-cities-ramp-up-as-students-urge-better-school-conditions",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-254"
+  },
+  {
+    "title": "France faces a new day of protests amid Christmas shopping rush",
+    "category": "World",
+    "country": "France",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "France is deploying heavy security Saturday to police a new day of protests, fearing a repeat on the last weekend of Christmas shopping of the riots and looting that rocked the country two months ago.",
+      "Reporting Desk: France 24",
+      "Source Stamp: Sat, 19 Dec 2026 10:18:49 GMT"
+    ],
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/france-faces-a-new-day-of-protests-amid-christmas-shopping-rush",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-255"
+  },
+  {
+    "title": "US soldier who helped capture Maduro convicted for betting on ex-Venezuelan leader’s ouster",
+    "category": "World",
+    "country": "France",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "An American soldier who helped capture Venezuela’s ex-leader Nicolas Maduro and made online bets on his ouster, has been convicted of wire fraud. The US Special Forces soldier placed more than $30,000 in 13 bets on Polymarket just days before Maduro’...",
+      "Reporting Desk: France 24",
+      "Source Stamp: Sat, 19 Dec 2026 09:56:18 GMT"
+    ],
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/americas/20261219-us-soldier-who-helped-capture-maduro-convicted-for-betting-on-ex-venezuelan-leader-s-ouster",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-256"
+  },
+  {
+    "title": "'Yes, we Cannes': French right finds a new free market star",
+    "category": "World",
+    "country": "France",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "French right-winger David Lisnard, who pushes for free markets and social conservatism, has caused a stir by surging into third place in the country's presidential election race.",
+      "Reporting Desk: France 24",
+      "Source Stamp: Sat, 19 Dec 2026 09:43:36 GMT"
+    ],
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/live-news/20261219-yes-we-cannes-french-right-finds-a-new-free-market-star",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-257"
+  },
+  {
+    "title": "France pull off stunning upset by eliminating Norway in the Euro semi-finals",
+    "category": "World",
+    "country": "France",
+    "leaning": "CENTER",
+    "feelGood": true,
+    "keyFacts": [
+      "France are through to the final! The French women's handball team pulled off a major upset by eliminating the reigning Olympic, World and European champions in the semi-finals of the European Championship. The French secured victory after extra time ...",
+      "Reporting Desk: France 24",
+      "Source Stamp: Sat, 19 Dec 2026 09:43:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/tv-shows/sports/20261219-france-pull-off-stunning-upset-by-eliminating-norway-in-the-euro-semi-finals",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-258"
+  },
+  {
+    "title": "'You have to keep dancing': In Ukraine, raving in the face of war",
+    "category": "World",
+    "country": "France",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "In many cities across Ukraine – including Kyiv and Kharkiv – techno parties are still attracting full houses despite Russian bombings, constant air raid alerts and a curfew that has forced the scene into the daylight. Soldiers on leave and civilians ...",
+      "Reporting Desk: France 24",
+      "Source Stamp: Sat, 19 Dec 2026 08:33:13 GMT"
+    ],
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/europe/20261219-ukraine-raves-techno-music-coping-war",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-259"
+  },
+  {
+    "title": "'Music can bring joy to the struggle': The Paris orchestra powering France’s student protests",
+    "category": "World",
+    "country": "France",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Tens of thousands of protesters joining the weekly demonstrations in France in recent months have been spurred on by an unlikely soundtrack: classical musicians have rallied – with instruments in tow – to amplify the discontent over poor school condi...",
+      "Reporting Desk: France 24",
+      "Source Stamp: Sat, 19 Dec 2026 08:32:07 GMT"
+    ],
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/france/20261219-music-can-bring-joy-to-the-struggle-the-paris-orchestra-powering-france-s-student-protests",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-260"
+  },
+  {
+    "title": "Live: France deploys 70,000 police officers amid fears of repeat of October 17 unrest",
+    "category": "World",
+    "country": "France",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "France was braced for a fresh wave of protests on Saturday, with 70,000 police officers set to be deployed across the country amid fears of a repeat of the violence that marred demonstrations on October 17. Follow our liveblog for all the latest deve...",
+      "Reporting Desk: France 24",
+      "Source Stamp: Sat, 19 Dec 2026 07:29:50 GMT"
+    ],
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-261"
+  },
+  {
+    "title": "Several dead and many missing after floods in Ecuador",
+    "category": "World",
+    "country": "France",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "At least 11 people have died and about a dozen more are missing after severe floods in western Ecuador, rescue workers said. The intense downpour over Ecuador last week prompted the country’s president to declare a national state of emergency.",
+      "Reporting Desk: France 24",
+      "Source Stamp: Sat, 19 Dec 2026 05:58:46 GMT"
+    ],
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador",
         "bias": "CENTER"
       }
     ],
@@ -5260,186 +5260,6 @@
     "id": "story-263"
   },
   {
-    "title": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
-    "category": "World",
-    "country": "France",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "A US court on Friday sentenced Luigi Mangione to 35 years of prison over the 2024 killing of UnitedHealthcare CEO Brian Thompson.",
-      "Reporting Desk: France 24",
-      "Source Stamp: Fri, 18 Dec 2026 21:37:37 GMT"
-    ],
-    "sources": [
-      {
-        "name": "France 24",
-        "url": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-264"
-  },
-  {
-    "title": "The World This Year. 2026 Wrapped. 2027 Foretold.",
-    "category": "World",
-    "country": "France",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Gavin Lee presents the end of year Season Finale of The World This Week. 2026: Through the Looking Glass, and asks the panel of journalistic ‘fates’ for predictions in 2027.",
-      "Reporting Desk: France 24",
-      "Source Stamp: Fri, 18 Dec 2026 21:27:08 GMT"
-    ],
-    "sources": [
-      {
-        "name": "France 24",
-        "url": "https://www.france24.com/en/tv-shows/the-world-this-week/20261218-the-world-this-year-2026-wrapped-2027-foretold",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-265"
-  },
-  {
-    "title": "French government passes 2027 budget after surviving all no-confidence votes",
-    "category": "World",
-    "country": "France",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "French Prime Minister Sébastien Lecornu's government survived four final no-confidence motions on Friday, clearing the way for the adoption of the 2027 budget.",
-      "Reporting Desk: France 24",
-      "Source Stamp: Fri, 18 Dec 2026 20:50:07 GMT"
-    ],
-    "sources": [
-      {
-        "name": "France 24",
-        "url": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-266"
-  },
-  {
-    "title": "Historic Paris department store BHV Marais enters liquidation process after failed talks",
-    "category": "World",
-    "country": "France",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Famed Paris department store BHV Marais is facing liquidation after talks over its future with investment fund Brookfield collapsed, its CEO said on Friday. The store is expected to remain open until January.",
-      "Reporting Desk: France 24",
-      "Source Stamp: Fri, 18 Dec 2026 20:40:53 GMT"
-    ],
-    "sources": [
-      {
-        "name": "France 24",
-        "url": "https://www.france24.com/en/france/20261218-historic-paris-department-store-bhv-marais-enters-liquidation-process-after-failed-talks",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-267"
-  },
-  {
-    "title": "The human cost of India’s growing coal industry",
-    "category": "World",
-    "country": "France",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "A tragedy at a mine that has so far led to the deaths of at least of 42 people shows how the cracks in India’s growing coal sector exploit the most vulnerable and turn a blind eye to the safety of miners.",
-      "Reporting Desk: France 24",
-      "Source Stamp: Fri, 18 Dec 2026 19:27:44 GMT"
-    ],
-    "sources": [
-      {
-        "name": "France 24",
-        "url": "https://www.france24.com/en/asia-pacific/20261218-the-human-cost-of-india-s-growing-coal-industry",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-268"
-  },
-  {
-    "title": "Southeast Asians 'tricked' into fighting for Russia in Ukraine",
-    "category": "World",
-    "country": "France",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Hundreds of men from Southeast Asia are now serving in the Russian army, and families across the region are urging their governments to bring them home. Many say they were lured with false promises of safe jobs. One recruit, a Filipino security guard...",
-      "Reporting Desk: France 24",
-      "Source Stamp: Fri, 18 Dec 2026 16:10:16 GMT"
-    ],
-    "sources": [
-      {
-        "name": "France 24",
-        "url": "https://www.france24.com/en/tv-shows/access-asia/20261218-southeast-asians-tricked-into-fighting-for-russia-in-ukraine",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-269"
-  },
-  {
-    "title": "Haiti: Gangs under pressure, residents still at their mercy",
-    "category": "World",
-    "country": "France",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Since November, joint military operations led by Haitian and Salvadoran forces have put gangs under pressure, forcing them to flee some areas of Port-au-Prince, Haiti's capital. Meanwhile, as an operation unfolds in Carrefour, a commune in the capita...",
-      "Reporting Desk: France 24",
-      "Source Stamp: Fri, 18 Dec 2026 16:09:43 GMT"
-    ],
-    "sources": [
-      {
-        "name": "France 24",
-        "url": "https://www.france24.com/en/tv-shows/the-observers/20261218-haiti-gangs-pressure-residents-mercy",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-270"
-  },
-  {
-    "title": "Japan overhauls defence strategy citing 'strong sense of crisis'",
-    "category": "World",
-    "country": "France",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Japan overhauled its national security strategy and approved sharp increases to the defence budget on Friday due to a \"strong sense of crisis\", the government announced. Prime Minister Sanae Takaichi, seen as a China hawk, has made national defence a...",
-      "Reporting Desk: France 24",
-      "Source Stamp: Fri, 18 Dec 2026 15:55:31 GMT"
-    ],
-    "sources": [
-      {
-        "name": "France 24",
-        "url": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-271"
-  },
-  {
-    "title": "Water crisis in Namibia: Dwindling dams and El Nino push toward stricter rationing",
-    "category": "World",
-    "country": "France",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "In Namibia's capital, Windhoek, the region's three main dams are reportedly holding just 40% of their combined capacity. The El Niño phenomenon could make matters even worse. Authorities are preparing to tighten water restrictions. Regularly hit by d...",
-      "Reporting Desk: France 24",
-      "Source Stamp: Fri, 18 Dec 2026 15:50:58 GMT"
-    ],
-    "sources": [
-      {
-        "name": "France 24",
-        "url": "https://www.france24.com/en/video/20261218-water-crisis-in-namibia-dwindling-dams-and-el-nino-push-toward-stricter-rationing",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-272"
-  },
-  {
     "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
     "category": "World",
     "country": "United Kingdom",
@@ -5457,7 +5277,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-273"
+    "id": "story-264"
   },
   {
     "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
@@ -5477,7 +5297,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-274"
+    "id": "story-265"
   },
   {
     "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
@@ -5497,7 +5317,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-275"
+    "id": "story-266"
   },
   {
     "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
@@ -5517,7 +5337,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-276"
+    "id": "story-267"
   },
   {
     "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
@@ -5537,7 +5357,27 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-277"
+    "id": "story-268"
+  },
+  {
+    "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+    "category": "World",
+    "country": "United Kingdom",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in ParaguayA landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American co...",
+      "Reporting Desk: The Guardian",
+      "Source Stamp: Sat, 19 Dec 2026 06:49:56 GMT"
+    ],
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-269"
   },
   {
     "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
@@ -5557,27 +5397,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-278"
-  },
-  {
-    "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-    "category": "World",
-    "country": "United Kingdom",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in ParaguayA landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin America...",
-      "Reporting Desk: The Guardian",
-      "Source Stamp: Fri, 18 Dec 2026 19:23:13 GMT"
-    ],
-    "sources": [
-      {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-279"
+    "id": "story-270"
   },
   {
     "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
@@ -5597,7 +5417,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-280"
+    "id": "story-271"
   },
   {
     "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
@@ -5617,7 +5437,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-281"
+    "id": "story-272"
   },
   {
     "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
@@ -5637,7 +5457,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-282"
+    "id": "story-273"
   },
   {
     "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
@@ -5657,7 +5477,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-283"
+    "id": "story-274"
   },
   {
     "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
@@ -5677,7 +5497,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-284"
+    "id": "story-275"
   },
   {
     "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
@@ -5697,7 +5517,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-285"
+    "id": "story-276"
   },
   {
     "title": "Anti-migrant sentiment growing worldwide: IOM chief",
@@ -5717,7 +5537,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-286"
+    "id": "story-277"
   },
   {
     "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
@@ -5737,7 +5557,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-287"
+    "id": "story-278"
   },
   {
     "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
@@ -5757,7 +5577,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-288"
+    "id": "story-279"
   },
   {
     "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
@@ -5777,7 +5597,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-289"
+    "id": "story-280"
   },
   {
     "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
@@ -5797,7 +5617,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-290"
+    "id": "story-281"
   },
   {
     "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
@@ -5817,7 +5637,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-291"
+    "id": "story-282"
   },
   {
     "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
@@ -5837,6 +5657,6 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-292"
+    "id": "story-283"
   }
 ]
