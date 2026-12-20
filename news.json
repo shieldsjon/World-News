@@ -80,26 +80,6 @@
     "id": "story-4"
   },
   {
-    "title": "4 million Americans have no vote in Congress. Who represents them?",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
-      "Reporting Desk: NPR US News",
-      "Source Stamp: Sun, 20 Dec 2026 05:00:00 -0500"
-    ],
-    "sources": [
-      {
-        "name": "NPR US News",
-        "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-5"
-  },
-  {
     "title": "What to know about Trump Accounts — and their $1,000 gift",
     "category": "U.S.",
     "country": "United States",
@@ -114,6 +94,26 @@
       {
         "name": "NPR US News",
         "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-5"
+  },
+  {
+    "title": "4 million Americans have no vote in Congress. Who represents them?",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
+      "Reporting Desk: NPR US News",
+      "Source Stamp: Sun, 20 Dec 2026 05:00:00 -0500"
+    ],
+    "sources": [
+      {
+        "name": "NPR US News",
+        "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
         "bias": "CENTER"
       }
     ],
@@ -400,6 +400,26 @@
     "id": "story-20"
   },
   {
+    "title": "Top U.S. posts at U.N. about to be vacant amid turmoil, harassment allegations",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "The ex-U.N. ambassador is about to be White House press secretary and his deputy has been fired. A third Trump administration official at the U.N. has been under scrutiny over complaints of harassment.",
+      "Reporting Desk: CBS News Main",
+      "Source Stamp: Sun, 20 Dec 2026 18:31:58 -0500"
+    ],
+    "sources": [
+      {
+        "name": "CBS News Main",
+        "url": "https://www.cbsnews.com/news/us-posts-united-nations-vacant-turmoil-racist-sexist-harassment-diplomat/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-21"
+  },
+  {
     "title": "Full transcript of \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
     "category": "U.S.",
     "country": "United States",
@@ -417,7 +437,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-21"
+    "id": "story-22"
   },
   {
     "title": "Iran orders one-day government shutdown to save energy",
@@ -437,7 +457,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-22"
+    "id": "story-23"
   },
   {
     "title": "Face the Nation: Spanberger, Gottlieb, Johnson",
@@ -457,7 +477,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-23"
+    "id": "story-24"
   },
   {
     "title": "This week on \"Sunday Morning\" (Dec. 20)",
@@ -477,7 +497,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-24"
+    "id": "story-25"
   },
   {
     "title": "Transcript: Scott Gottlieb on \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
@@ -497,7 +517,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-25"
+    "id": "story-26"
   },
   {
     "title": "Transcript: Wisconsin Health Secretary Kirsten Johnson on \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
@@ -517,7 +537,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-26"
+    "id": "story-27"
   },
   {
     "title": "Transcript: Virginia Gov. Abigail Spanberger on \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
@@ -537,7 +557,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-27"
+    "id": "story-28"
   },
   {
     "title": "Sen. Kennedy says Lutnick is \"good at dodging\" on Nvidia",
@@ -557,7 +577,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-28"
+    "id": "story-29"
   },
   {
     "title": "Dozens of Trump nominees confirmed before GOP loses Senate majority",
@@ -574,26 +594,6 @@
       {
         "name": "CBS News Main",
         "url": "https://www.cbsnews.com/news/trump-nominees-confirmed-senate-republicans-lose-majority/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-29"
-  },
-  {
-    "title": "Senate approves spy authority while defense bill falls short",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "The Senate approved the reauthorization of a key spy authority, while failing to advance a defense policy bill in a marathon overnight session to finalize their work for the year.",
-      "Reporting Desk: CBS News Main",
-      "Source Stamp: Sun, 20 Dec 2026 13:30:19 -0500"
-    ],
-    "sources": [
-      {
-        "name": "CBS News Main",
-        "url": "https://www.cbsnews.com/news/senate-fisa-ndaa-iran-war/",
         "bias": "CENTER"
       }
     ],
@@ -640,44 +640,64 @@
     "id": "story-32"
   },
   {
-    "title": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
+    "title": "Thomas Massie defends comments that the Epstein files are ‘embarrassing’ for Melania Trump",
     "category": "U.S.",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Timothée Chalamet used the closing moments of “Saturday Night Live” to call for guardrails on artificial intelligence.",
+      "In an exclusive interview with Meet the Press, Rep. Thomas Massie (R-Ky.) responds to First Lady Melania Trump’s social media post slamming him for saying there are “really embarrassing” things about her in the Epstein files.",
       "Reporting Desk: NBC News Top Stories",
-      "Source Stamp: Sun, 20 Dec 2026 07:59:33 GMT"
+      "Source Stamp: Sun, 20 Dec 2026 15:02:33 GMT"
     ],
     "sources": [
       {
         "name": "NBC News Top Stories",
-        "url": "https://www.nbcnews.com/news/us-news/timothee-chalamet-calls-ai-guardrails-hosting-snl-rcna615581",
+        "url": "https://www.nbcnews.com/meet-the-press/video/thomas-massie-defends-comments-that-the-epstein-files-are-embarrassing-for-melania-trump-275615301691",
         "bias": "CENTER"
       }
     ],
     "id": "story-33"
   },
   {
-    "title": "JD Vance Heckled During Speech With ‘Never Vance’ Chants",
+    "title": "‘Dunesday’ proves two blockbusters can be better than one at the box office",
     "category": "U.S.",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Vice President JD Vance, a potential candidate for the 2028 presidential nomination, confronted young voters that booed him at a Turning Point USA event in Phoenix on Saturday, acknowledging “there are people who wish we made even more progress over ...",
+      "The spectacle surrounding “Dunesday” extended well beyond the big screen over the weekend, with enthusiasm for the blockbuster double bill seemingly undimmed by the online buzz over some critical reviews.",
       "Reporting Desk: NBC News Top Stories",
-      "Source Stamp: Sun, 20 Dec 2026 14:16:40 GMT"
+      "Source Stamp: Sun, 20 Dec 2026 22:31:56 GMT"
     ],
     "sources": [
       {
         "name": "NBC News Top Stories",
-        "url": "https://www.today.com/video/jd-vance-heckled-during-speech-with-never-vance-chants-275611717931",
+        "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/dunesday-dune-part-three-avengers-doomsday-box-office-history-rcna614624",
         "bias": "CENTER"
       }
     ],
     "id": "story-34"
+  },
+  {
+    "title": "New rule bans sexual relationships between senators and employees",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "The Senate unanimously passed a new rule early Sunday barring sexual relationships between senators and employees.",
+      "Reporting Desk: NBC News Top Stories",
+      "Source Stamp: Sun, 20 Dec 2026 23:00:29 GMT"
+    ],
+    "sources": [
+      {
+        "name": "NBC News Top Stories",
+        "url": "https://www.nbcnews.com/politics/congress/new-rule-bans-sexual-relationships-senators-employees-rcna615678",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-35"
   },
   {
     "title": "New York doctor fired after pregnant patients allegedly given drugs without consent as part of research study",
@@ -697,7 +717,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-35"
+    "id": "story-36"
   },
   {
     "title": "Are Christmas Lights on Cars Cheerful or Hazardous?",
@@ -717,76 +737,176 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-36"
-  },
-  {
-    "title": "Thomas Massie dismisses Trump’s attacks on the new Epstein files law",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Rep. Thomas Massie, R-Ky., dismissed President Donald Trump’s claims that the new Epstein Files Transparency Act is unconstitutional.",
-      "Reporting Desk: NBC News Top Stories",
-      "Source Stamp: Sun, 20 Dec 2026 16:33:38 GMT"
-    ],
-    "sources": [
-      {
-        "name": "NBC News Top Stories",
-        "url": "https://www.nbcnews.com/politics/congress/thomas-massie-trump-epstein-files-veto-override-rcna615611",
-        "bias": "CENTER"
-      }
-    ],
     "id": "story-37"
   },
   {
-    "title": "Tim Scott says he’s unsure Howard Lutnick gave ‘the whole truth’ at hearing on chip diversion to China",
+    "title": "Here’s the biggest news you missed this weekend",
     "category": "U.S.",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Sen. Tim Scott, R-S.C., said he isn’t sure whether Commerce Secretary Howard Lutnick was entirely truthful in his testimony at a Senate Banking Committee hearing last week that focused on the Trump administration’s regulation of U.S.-made computing c...",
+      "Vice President JD Vance encountered jeers while addressing conservative activists Saturday — a confrontational moment at an event hosted by an organization that has signaled an eagerness to help him run for president.",
       "Reporting Desk: NBC News Top Stories",
-      "Source Stamp: Sun, 20 Dec 2026 15:13:56 GMT"
+      "Source Stamp: Sun, 20 Dec 2026 23:00:00 GMT"
     ],
     "sources": [
       {
         "name": "NBC News Top Stories",
-        "url": "https://www.nbcnews.com/politics/congress/tim-scott-howard-lutnick-nvidia-megaspeed-chip-smuggling-china-rcna615593",
+        "url": "https://www.nbcnews.com/news/us-news/weekend-rundown-december-20-rcna615469",
         "bias": "CENTER"
       }
     ],
     "id": "story-38"
   },
   {
-    "title": "U.S. spy powers set for temporary extension, but defense bill fails to advance",
-    "category": "U.S.",
+    "title": "Trump celebrates political defeats of GOP critics: ‘THE TRUMP GRAVEYARD’",
+    "category": "Governance",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "The Senate approved a short-term renewal of a divisive national security surveillance tool, known as FISA, sending a bill authorizing the program that supporters say is vital to preventing terrorism and catching spies to President Donald Trump’s desk...",
-      "Reporting Desk: NBC News Top Stories",
-      "Source Stamp: Sun, 20 Dec 2026 15:12:15 GMT"
+      "President Trump celebrated the ouster of the majority of Republican lawmakers who voted to impeach and convict him over allegations that he incited the Jan. 6, 2021, attacks on the Capitol, calling the group “THE TRUMP GRAVEYARD.” “I am pleased to an...",
+      "Reporting Desk: The Hill",
+      "Source Stamp: Sun, 20 Dec 2026 23:13:31 +0000"
     ],
     "sources": [
       {
-        "name": "NBC News Top Stories",
-        "url": "https://www.nbcnews.com/politics/congress/congress-fisa-spy-powers-trump-defense-bill-iran-rcna615594",
+        "name": "The Hill",
+        "url": "https://thehill.com/homenews/administration/6293790-trump-celebrates-impeachment-vote-ouster/",
         "bias": "CENTER"
       }
     ],
     "id": "story-39"
   },
   {
-    "title": "Gottlieb says anger toward healthcare system is ‘understandable’ after Mangione sentencing",
+    "title": "Vance hecklers at Turning Point were coordinated by Nick Fuentes: Report",
     "category": "Governance",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Scott Gottlieb, the former commissioner of the Food and Drug Administration (FDA), on Sunday said the anger toward the state of the American healthcare system is &#8220;understandable,&#8221; days after Luigi Mangione was sentenced for the shooting d...",
+      "White nationalist figure Nick Fuentes was behind some hecklers who went after Vice President Vance at a Turning Point USA event on Saturday, according to a new report. On Saturday, Vance confronted hecklers while giving remarks about the midterms, th...",
+      "Reporting Desk: The Hill",
+      "Source Stamp: Sun, 20 Dec 2026 22:52:55 +0000"
+    ],
+    "sources": [
+      {
+        "name": "The Hill",
+        "url": "https://thehill.com/homenews/administration/6293781-fuentes-backed-vance-hecklers/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-40"
+  },
+  {
+    "title": "Dingell criticizes Newsom over understanding of politics",
+    "category": "Governance",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Rep. Debbie Dingell (D-Mich.) declined to back a potential 2028 presidential run from California Gov. Gavin Newsom (D), saying she didn’t believe he understood politics.  “I’m not the biggest Gov. Newsom fan because I don’t think he understands polit...",
+      "Reporting Desk: The Hill",
+      "Source Stamp: Sun, 20 Dec 2026 22:26:11 +0000"
+    ],
+    "sources": [
+      {
+        "name": "The Hill",
+        "url": "https://thehill.com/homenews/house/6293756-debbie-dingell-criticizes-gavin-newsom-presidential-run/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-41"
+  },
+  {
+    "title": "Democrats, after huge midterm victories, worry about over-promising to voters",
+    "category": "Governance",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Democrats have big legislative plans in the next Congress, when they’ll control both the House and Senate. But some are also worried about overpromising to voters in ways that could backfire in the next elections.&#160; The Democrats’ midterms messag...",
+      "Reporting Desk: The Hill",
+      "Source Stamp: Sun, 20 Dec 2026 22:00:00 +0000"
+    ],
+    "sources": [
+      {
+        "name": "The Hill",
+        "url": "https://thehill.com/the-120/6292210-democrats-house-senate-plans/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-42"
+  },
+  {
+    "title": "Senate confirms Trump’s pick as surgeon general after nearly two-year vacancy",
+    "category": "Governance",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "The Senate confirmed President Trump’s pick for surgeon general, Nicole Saphier, on Sunday in a 50-47 vote, ending a nearly two-year vacancy after the upper chamber rejected previous nominees. Saphier, director of breast imaging at Memorial Sloan Ket...",
+      "Reporting Desk: The Hill",
+      "Source Stamp: Sun, 20 Dec 2026 21:35:59 +0000"
+    ],
+    "sources": [
+      {
+        "name": "The Hill",
+        "url": "https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-43"
+  },
+  {
+    "title": "Wisconsin health secretary says state’s measles cases are undercounted, calls for more vaccinations",
+    "category": "Governance",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Wisconsin Health Secretary Kirsten Johnson on Sunday said that the number of reported measles cases in her state have been undercounted, and she encouraged people to get themselves and their children vaccinated as cases surpass those seen in Pennsylv...",
+      "Reporting Desk: The Hill",
+      "Source Stamp: Sun, 20 Dec 2026 20:48:10 +0000"
+    ],
+    "sources": [
+      {
+        "name": "The Hill",
+        "url": "https://thehill.com/policy/healthcare/6293368-wisconsin-measles-cases-undercounted/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-44"
+  },
+  {
+    "title": "These 7 senators voted to sink Trump nominee who attacked McConnell",
+    "category": "Governance",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Seven Republican senators voted Sunday against President Trump’s pick for U.S. ambassador to Colombia following the nominee’s attacks against Sen. Mitch McConnell (R-Ky.). Republican Sens. Shelley Moore Capito (W.Va.), Susan Collins (Maine), Joni Ern...",
+      "Reporting Desk: The Hill",
+      "Source Stamp: Sun, 20 Dec 2026 20:44:53 +0000"
+    ],
+    "sources": [
+      {
+        "name": "The Hill",
+        "url": "https://thehill.com/homenews/senate/6293650-seven-senators-sink-trump-nominee-who-attacked-mcconnell/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-45"
+  },
+  {
+    "title": "Gottlieb: Anger toward healthcare system is ‘understandable’ after Mangione sentencing",
+    "category": "Governance",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Scott Gottlieb, the former commissioner of the Food and Drug Administration (FDA), said that the anger toward the state of the American healthcare system is “understandable,” days after Luigi Mangione was sentenced for the shooting death of UnitedHea...",
       "Reporting Desk: The Hill",
       "Source Stamp: Sun, 20 Dec 2026 20:29:12 +0000"
     ],
@@ -797,7 +917,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-40"
+    "id": "story-46"
   },
   {
     "title": "Massie suggests 2028 GOP nominee must condemn Iran war to win",
@@ -806,7 +926,7 @@
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Rep. Thomas Massie (R-Ky.), who has been a staunch opponent of the war in Iran, suggested Sunday that the 2028 Republican presidential nominee has to denounce the conflict in order to clinch the White House. “I&#8217;ll tell you what the next Republi...",
+      "Rep. Thomas Massie (R-Ky.), who has been a staunch opponent of the war in Iran, suggested Sunday that the 2028 Republican presidential nominee has to denounce the conflict in order to clinch the White House. “I’ll tell you what the next Republican no...",
       "Reporting Desk: The Hill",
       "Source Stamp: Sun, 20 Dec 2026 20:10:18 +0000"
     ],
@@ -817,7 +937,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-41"
+    "id": "story-47"
   },
   {
     "title": "Scott says he’s unsure Lutnick gave ‘the whole truth’ in Senate Banking testimony",
@@ -826,7 +946,7 @@
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Senate Banking Committee Chair Tim Scott (R-S.C.) said Sunday that he was unsure Commerce Secretary Howard Lutnick offered “the whole truth” in his recent hearing before the committee. “Did you think Secretary Lutnick was being truthful, senator?” NB...",
+      "Sen. Tim Scott (R-S.C.), chair of the Senate Banking Committee, said Sunday that he was unsure Commerce Secretary Howard Lutnick offered “the whole truth” in his recent hearing before the committee. “Did you think Secretary Lutnick was being truthful...",
       "Reporting Desk: The Hill",
       "Source Stamp: Sun, 20 Dec 2026 19:01:07 +0000"
     ],
@@ -837,387 +957,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-42"
-  },
-  {
-    "title": "Sanders says he has ‘no apologies’ after not passing annual defense bill",
-    "category": "Governance",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Sen. Bernie Sanders (I-Vt.) on Sunday said he would not apologize for voting against the annual defense bill after the Senate failed to pass the legislation after Democrats and the White House failed to agree on language over President Trump&#8217;s ...",
-      "Reporting Desk: The Hill",
-      "Source Stamp: Sun, 20 Dec 2026 18:36:56 +0000"
-    ],
-    "sources": [
-      {
-        "name": "The Hill",
-        "url": "https://thehill.com/homenews/senate/6293324-sanders-no-apology-ndaa-vote/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-43"
-  },
-  {
-    "title": "Live updates: Lame-duck winds down after early Senate votes",
-    "category": "Governance",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "It was a busy night for the Senate. Senators worked into early Sunday morning to wrap up the GOP-led 119th Congress, passing several big bills and confirming a group of controversial nominees that were among President Trump’s highest priorities for t...",
-      "Reporting Desk: The Hill",
-      "Source Stamp: Sun, 20 Dec 2026 18:18:29 +0000"
-    ],
-    "sources": [
-      {
-        "name": "The Hill",
-        "url": "https://thehill.com/homenews/administration/6293212-live-updates-lame-duck-winds-down-after-early-senate-votes/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-44"
-  },
-  {
-    "title": "Kennedy: Trump ‘did not like the language’ in part of the annual defense bill",
-    "category": "Governance",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Sen. John Kennedy (R-La.) on Sunday said President Trump did not approve of the language included by Democrats in the annual defense spending bill, which failed to pass in the Senate earlier in the morning. Senate Democrats and the White House held n...",
-      "Reporting Desk: The Hill",
-      "Source Stamp: Sun, 20 Dec 2026 17:36:32 +0000"
-    ],
-    "sources": [
-      {
-        "name": "The Hill",
-        "url": "https://thehill.com/homenews/senate/6293323-kennedy-ndaa-iran-dispute/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-45"
-  },
-  {
-    "title": "Kim accuses Lutnick of ‘selling out our national security’ in Nvidia scandal",
-    "category": "Governance",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Sen. Andy Kim (D-N.J.) went after Commerce Secretary Howard Lutnick on Sunday over the Nvidia scandal, saying he hopes Lutnick is “out of a job” by the new year. “I mean, what we saw very clearly is Secretary Lutnick and this administration selling o...",
-      "Reporting Desk: The Hill",
-      "Source Stamp: Sun, 20 Dec 2026 17:32:23 +0000"
-    ],
-    "sources": [
-      {
-        "name": "The Hill",
-        "url": "https://thehill.com/policy/technology/6293412-senator-kim-calls-lutnick-resignation/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-46"
-  },
-  {
-    "title": "Kennedy on export control changes: ‘This is pancreatic cancer serious’",
-    "category": "Governance",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Sen. John Kennedy (R-La.) on Sunday emphasized the Senate’s passage of strengthened AI chip export enforcement in the wake of the Nvidia national security scandal.  “They’re not being enforced, and this is serious,” he said on “Face the Nation” to CB...",
-      "Reporting Desk: The Hill",
-      "Source Stamp: Sun, 20 Dec 2026 17:17:48 +0000"
-    ],
-    "sources": [
-      {
-        "name": "The Hill",
-        "url": "https://thehill.com/homenews/senate/6293325-kennedy-nividia-national-security/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-47"
-  },
-  {
-    "title": "Senate unanimously passes chip bills amid Nvidia fallout",
-    "category": "Governance",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "The Senate unanimously passed several bills aimed at cracking down on China’s access to advanced AI chips Sunday in the wake of the Nvidia scandal. The bills cleared the chamber via unanimous consent early Sunday morning as part of an export controls...",
-      "Reporting Desk: The Hill",
-      "Source Stamp: Sun, 20 Dec 2026 17:02:11 +0000"
-    ],
-    "sources": [
-      {
-        "name": "The Hill",
-        "url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
-        "bias": "CENTER"
-      }
-    ],
     "id": "story-48"
-  },
-  {
-    "title": "Free congressional housing is a bipartisan anti-corruption reform that America needs",
-    "category": "Governance",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Author Charles A. Lewis proposes the establishment of a nonpartisan, government-owned Congressional Housing Facility to address the financial barriers, ethical risks, and security vulnerabilities faced by lawmakers in Washington.",
-      "Reporting Desk: The Hill",
-      "Source Stamp: Sun, 20 Dec 2026 17:00:00 +0000"
-    ],
-    "sources": [
-      {
-        "name": "The Hill",
-        "url": "https://thehill.com/opinion/congress-blog/6291488-lowering-barrier-public-service/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-49"
-  },
-  {
-    "title": "French police arrest hundreds as mass protests disrupt Christmas season",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "More than 70,000 people took to the streets to demonstrate against rising costs, and tear gas was used in some areas. Retailers reported a sharp drop in Christmas shopping.",
-      "Reporting Desk: Washington Post World",
-      "Source Stamp: Sun, 20 Dec 2026 18:05:00 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Washington Post World",
-        "url": "https://www.washingtonpost.com/world/2026/12/20/french-police-arrest-hundreds-mass-protests-disrupt-christmas-season/",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-50"
-  },
-  {
-    "title": "Hezbollah supporters hold mass protest in Beirut",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "The protest was the largest demonstration so far against the decision to refer a Hezbollah explosives-smuggling case to a judicial body with expansive powers.",
-      "Reporting Desk: Washington Post World",
-      "Source Stamp: Sun, 20 Dec 2026 17:35:00 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Washington Post World",
-        "url": "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-51"
-  },
-  {
-    "title": "Israel’s Eisenkot condemns violence at anti-government protests",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "The prime minister told his cabinet he \"will not surrender to violence\" after dozens of police officers were injured in anti-government protests Saturday.",
-      "Reporting Desk: Washington Post World",
-      "Source Stamp: Sun, 20 Dec 2026 16:00:00 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Washington Post World",
-        "url": "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-52"
-  },
-  {
-    "title": "Rubio brands Cuba a failed state, says U.S. will accelerate change",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "The secretary of state said the process will take time after the president said Friday that “something very dramatic and positive” could happen in Cuba in the next two years.",
-      "Reporting Desk: Washington Post World",
-      "Source Stamp: Sun, 20 Dec 2026 15:30:00 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Washington Post World",
-        "url": "https://www.washingtonpost.com/politics/2026/12/20/rubio-brands-cuba-failed-state-says-us-will-accelerate-change/",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-53"
-  },
-  {
-    "title": "Trump wants a Venezuela gold rush, but armed groups control the mining regions",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "Widespread illegal mining by militants could challenge the administration’s vision for Venezuela’s gold, maps and satellite imagery show.",
-      "Reporting Desk: Washington Post World",
-      "Source Stamp: Sun, 20 Dec 2026 10:00:00 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Washington Post World",
-        "url": "https://www.washingtonpost.com/world/2026/12/20/trump-wants-venezuela-gold-rush-armed-groups-control-mining-regions/",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-54"
-  },
-  {
-    "title": "France deploys 70,000 police to stanch protests over high costs",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "An estimated 73,000 protestors participated nationwide and about 650 people were arrested, but no major incidents of violence were reported.",
-      "Reporting Desk: Washington Post World",
-      "Source Stamp: Sat, 19 Dec 2026 21:45:00 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Washington Post World",
-        "url": "https://www.washingtonpost.com/world/2026/12/19/france-deploys-70000-police-staunch-protests-over-high-costs/",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-55"
-  },
-  {
-    "title": "Netanyahu rallies protesters against Israel’s new government",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "In a video statement to the crowd in Tel Aviv, former prime minister Benjamin Netanyahu railed against Gadi Eisenkot’s coalition and urged continued protests.",
-      "Reporting Desk: Washington Post World",
-      "Source Stamp: Sat, 19 Dec 2026 20:30:00 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Washington Post World",
-        "url": "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-56"
-  },
-  {
-    "title": "Trump administration paves way to deport more than 4,000 Somali refugees",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "The State Department did not elaborate on an exact timeframe for the move or how it would be carried out.",
-      "Reporting Desk: Washington Post World",
-      "Source Stamp: Sat, 19 Dec 2026 13:57:12 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Washington Post World",
-        "url": "https://www.washingtonpost.com/politics/2026/12/19/trump-administration-paves-way-deport-more-than-4000-somali-refugees/",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-57"
-  },
-  {
-    "title": "With little progress breaking U.S. blockade, Iran escalates attacks",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "Iran has broadened the scope and intensity of strikes on vessels in the Strait of Hormuz and around the Persian Gulf, as talks to end the war have stalled.",
-      "Reporting Desk: Washington Post World",
-      "Source Stamp: Sat, 19 Dec 2026 10:00:00 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Washington Post World",
-        "url": "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-58"
-  },
-  {
-    "title": "Climate change and a super El Niño are bringing deadly drought to Central America",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "This year's El Niño weather system, the strongest in memory, has withered crops in Central America, sparking fears of mass hunger",
-      "Reporting Desk: Los Angeles Times",
-      "Source Stamp: Sun, 20 Dec 2026 11:00:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Los Angeles Times",
-        "url": "https://www.latimes.com/world-nation/story/2026-12-20/climate-change-super-el-nino-are-bringing-deadly-drought-to-central-america",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-59"
-  },
-  {
-    "title": "Commentary: 2026 in review: What went right, what went wrong and what's next",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "Times columnists Mark Z. Barabak and Anita Chabria renew their annual year-end tradition, sizing up the last 12 months and speculating about the year to come.",
-      "Reporting Desk: Los Angeles Times",
-      "Source Stamp: Sun, 20 Dec 2026 11:00:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Los Angeles Times",
-        "url": "https://www.latimes.com/california/story/2026-12-20/2026-year-in-review-politics-culture-chabria-barabak",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-60"
-  },
-  {
-    "title": "A new primary map opens a path for Kamala Harris in 2028",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "If Harris were to make another presidential bid, strategists say, she would face a primary schedule that could work to her advantage — offering her the chance to clinch early victories.",
-      "Reporting Desk: Los Angeles Times",
-      "Source Stamp: Sun, 20 Dec 2026 11:00:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Los Angeles Times",
-        "url": "https://www.latimes.com/politics/story/2026-12-20/new-primary-map-opens-path-for-kamala-harris-in-2028",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-61"
   },
   {
     "title": "Caught between a ceasefire and Israeli fire, a Lebanese village waits to rebuild",
@@ -1237,7 +977,67 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-62"
+    "id": "story-49"
+  },
+  {
+    "title": "Climate change and a super El Niño are bringing deadly drought to Central America",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "This year's El Niño weather system, the strongest in memory, has withered crops in Central America, sparking fears of mass hunger",
+      "Reporting Desk: Los Angeles Times",
+      "Source Stamp: Sun, 20 Dec 2026 11:00:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Los Angeles Times",
+        "url": "https://www.latimes.com/world-nation/story/2026-12-20/climate-change-super-el-nino-are-bringing-deadly-drought-to-central-america",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-50"
+  },
+  {
+    "title": "Commentary: 2026 in review: What went right, what went wrong and what's next",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "Times columnists Mark Z. Barabak and Anita Chabria renew their annual year-end tradition, sizing up the last 12 months and speculating about the year to come.",
+      "Reporting Desk: Los Angeles Times",
+      "Source Stamp: Sun, 20 Dec 2026 11:00:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Los Angeles Times",
+        "url": "https://www.latimes.com/california/story/2026-12-20/2026-year-in-review-politics-culture-chabria-barabak",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-51"
+  },
+  {
+    "title": "A new primary map opens a path for Kamala Harris in 2028",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "If Harris were to make another presidential bid, strategists say, she would face a primary schedule that could work to her advantage — offering her the chance to clinch early victories.",
+      "Reporting Desk: Los Angeles Times",
+      "Source Stamp: Sun, 20 Dec 2026 11:00:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Los Angeles Times",
+        "url": "https://www.latimes.com/politics/story/2026-12-20/new-primary-map-opens-path-for-kamala-harris-in-2028",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-52"
   },
   {
     "title": "FEMA unlocks $1 billion for 2028 Olympics security — far below L.A.'s estimated bill",
@@ -1257,7 +1057,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-63"
+    "id": "story-53"
   },
   {
     "title": "The words that defined 2026 tell a story about our anxieties, and aspirations",
@@ -1277,7 +1077,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-64"
+    "id": "story-54"
   },
   {
     "title": "Trump's veto of latest Epstein transparency law failed. Now comes the legal war",
@@ -1297,7 +1097,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-65"
+    "id": "story-55"
   },
   {
     "title": "Under Trump, some DACA recipients are leaving U.S. for Europe",
@@ -1317,7 +1117,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-66"
+    "id": "story-56"
   },
   {
     "title": "Port of Los Angeles terminal operator pitches $1-billion expansion that could create 11,000 jobs",
@@ -1337,7 +1137,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-67"
+    "id": "story-57"
   },
   {
     "title": "California sues Trump administration for billions in Medicaid payments withheld over fraud claims",
@@ -1357,7 +1157,27 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-68"
+    "id": "story-58"
+  },
+  {
+    "title": "UN plan for two-month caretaker leader draws scrutiny over powers",
+    "category": "World",
+    "country": "Canada",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Catherine Pollard would take over from António Guterres on Jan. 1, becoming the first woman to lead the organization in its 81-year history",
+      "Reporting Desk: Globe and Mail",
+      "Source Stamp: Sun, 20 Dec 2026 22:46:18 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Globe and Mail",
+        "url": "https://www.theglobeandmail.com/world/article-united-nations-secretary-general-caretaker-catherine-pollard/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-59"
   },
   {
     "title": "One killed in Beirut after Hezbollah stages protest against efforts to disarm group",
@@ -1377,67 +1197,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-69"
-  },
-  {
-    "title": "U.S. Senate confirms more than 100 Trump nominees ahead of Democratic takeover",
-    "category": "World",
-    "country": "Canada",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Appointments include about two dozen ambassadors, five U.S. attorneys and several senior agency officials",
-      "Reporting Desk: Globe and Mail",
-      "Source Stamp: Sun, 20 Dec 2026 13:53:26 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Globe and Mail",
-        "url": "https://www.theglobeandmail.com/world/article-us-senate-confirms-more-than-100-trump-nominees-ahead-of-democratic/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-70"
-  },
-  {
-    "title": "Vance faces mixed reactions at Turning Point as he considers running for president",
-    "category": "World",
-    "country": "Canada",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "U.S. Vice-President seemingly previewing message he’d offer as candidate in burst of public appearances",
-      "Reporting Desk: Globe and Mail",
-      "Source Stamp: Sat, 19 Dec 2026 14:30:49 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Globe and Mail",
-        "url": "https://www.theglobeandmail.com/world/us-politics/article-jd-vance-turning-point-conference-presidential-run/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-71"
-  },
-  {
-    "title": "Four killed in U.S. strike on alleged drug boat in Caribbean",
-    "category": "World",
-    "country": "Canada",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Three people were rescued after a separate attack on a vessel in the eastern Pacific",
-      "Reporting Desk: Globe and Mail",
-      "Source Stamp: Sun, 20 Dec 2026 13:39:08 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Globe and Mail",
-        "url": "https://www.theglobeandmail.com/world/us-politics/article-four-killed-in-us-strike-on-alleged-drug-boat-in-caribbean/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-72"
+    "id": "story-60"
   },
   {
     "title": "Israeli PM Eisenkot condemns violent anti-government protest",
@@ -1457,7 +1217,67 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-73"
+    "id": "story-61"
+  },
+  {
+    "title": "U.S. Senate confirms more than 100 Trump nominees ahead of Democratic takeover",
+    "category": "World",
+    "country": "Canada",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Appointments include about two dozen ambassadors, five U.S. attorneys and several senior agency officials",
+      "Reporting Desk: Globe and Mail",
+      "Source Stamp: Sun, 20 Dec 2026 13:53:26 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Globe and Mail",
+        "url": "https://www.theglobeandmail.com/world/article-us-senate-confirms-more-than-100-trump-nominees-ahead-of-democratic/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-62"
+  },
+  {
+    "title": "Vance faces mixed reactions at Turning Point as he considers running for president",
+    "category": "World",
+    "country": "Canada",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "U.S. Vice-President seemingly previewing message he’d offer as candidate in burst of public appearances",
+      "Reporting Desk: Globe and Mail",
+      "Source Stamp: Sat, 19 Dec 2026 14:30:49 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Globe and Mail",
+        "url": "https://www.theglobeandmail.com/world/us-politics/article-jd-vance-turning-point-conference-presidential-run/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-63"
+  },
+  {
+    "title": "Four killed in U.S. strike on alleged drug boat in Caribbean",
+    "category": "World",
+    "country": "Canada",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Three people were rescued after a separate attack on a vessel in the eastern Pacific",
+      "Reporting Desk: Globe and Mail",
+      "Source Stamp: Sun, 20 Dec 2026 13:39:08 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Globe and Mail",
+        "url": "https://www.theglobeandmail.com/world/us-politics/article-four-killed-in-us-strike-on-alleged-drug-boat-in-caribbean/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-64"
   },
   {
     "title": "Israeli city of Haifa celebrates interfaith holiday even as Arab-Jewish tensions escalate",
@@ -1477,7 +1297,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-74"
+    "id": "story-65"
   },
   {
     "title": "Israel's new Prime Minister Eisenkot condemns violent protests",
@@ -1497,7 +1317,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-75"
+    "id": "story-66"
   },
   {
     "title": "Upstate New York governments sue Trump over ‘petty and unlawful’ renaming of Lake Ontario",
@@ -1517,7 +1337,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-76"
+    "id": "story-67"
   },
   {
     "title": "Two killed in vehicle explosion near Tehran, Iranian media report",
@@ -1537,27 +1357,67 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-77"
+    "id": "story-68"
   },
   {
-    "title": "Ukrainian strikes halt transport across Crimean Bridge, Kyiv says",
+    "title": "Canada’s TSB says software flaw shut down both engines on Airbus A220",
     "category": "World",
     "country": "Canada",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Ukraine has repeatedly targeted the bridge as part of its campaign to strangle Russian logistics",
-      "Reporting Desk: Globe and Mail",
-      "Source Stamp: Sun, 20 Dec 2026 14:55:27 +0000"
+      "The July 2021 flight landed safely in Copenhagen but a report found a software error led to both engines automatically being shut down when it landed.",
+      "Reporting Desk: Global News Canada",
+      "Source Stamp: Sun, 20 Dec 2026 22:36:38 +0000"
     ],
     "sources": [
       {
-        "name": "Globe and Mail",
-        "url": "https://www.theglobeandmail.com/world/article-ukrainian-russia-war-crimean-bridge/",
+        "name": "Global News Canada",
+        "url": "https://globalnews.ca/news/12200449/airbus-a220-tsb-investigation-software-flaw/",
         "bias": "CENTER"
       }
     ],
-    "id": "story-78"
+    "id": "story-69"
+  },
+  {
+    "title": "Alberta boy dies after avalanche during B.C. snowmobiling trip",
+    "category": "World",
+    "country": "Canada",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "RCMP said people should keep necessary avalanche safety equipment including a transceiver, probe and shovel, and ensure they have the appropriate training to use that equipment.",
+      "Reporting Desk: Global News Canada",
+      "Source Stamp: Sun, 20 Dec 2026 21:54:50 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Global News Canada",
+        "url": "https://globalnews.ca/news/12200484/bc-avalanche-alberta-boy-dead/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-70"
+  },
+  {
+    "title": "Some Canadians ambivalent over Ottawa’s cybersecurity warnings",
+    "category": "World",
+    "country": "Canada",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Ottawa is recommending people keep a small amount of cash on hand, print out emergency contact information and decide on family meeting locations.",
+      "Reporting Desk: Global News Canada",
+      "Source Stamp: Sun, 20 Dec 2026 21:28:45 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Global News Canada",
+        "url": "https://globalnews.ca/news/12200462/canada-cybersecurity-warnings-reaction/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-71"
   },
   {
     "title": "Canada, EU condemn Russia for drone strikes on 3 ships in Romanian waters",
@@ -1577,16 +1437,16 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-79"
+    "id": "story-72"
   },
   {
-    "title": "Scottie Barnes has no structural damage in knee",
+    "title": "Murray-Boyles steps up as Raptors upset Rockets",
     "category": "World",
     "country": "Canada",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Two-time all-star Scottie Barnes will be out at least a week for the Toronto Raptors.",
+      "Collin Murray-Boyles stepped up in the absence of starting centre Jakob Poeltl to lead the Toronto Raptors to a 108-106 upset of the Houston Rockets on Sunday afternoon.",
       "Reporting Desk: Global News Canada",
       "Source Stamp: Sun, 20 Dec 2026 19:14:15 +0000"
     ],
@@ -1597,7 +1457,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-80"
+    "id": "story-73"
   },
   {
     "title": "Missing Ontario air ambulance reported electrical problem before disappearance: TSB",
@@ -1617,7 +1477,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-81"
+    "id": "story-74"
   },
   {
     "title": "Son accused of killing father searched ‘psychopath versus sociopath’ days before death, trial hears",
@@ -1637,7 +1497,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-82"
+    "id": "story-75"
   },
   {
     "title": "Second teen charged with murder in Toronto home invasion that left musician dead",
@@ -1657,7 +1517,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-83"
+    "id": "story-76"
   },
   {
     "title": "Batherson scores twice, Senators beat Blackhawks",
@@ -1677,7 +1537,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-84"
+    "id": "story-77"
   },
   {
     "title": "BC Ferries disables booking functions of mobile app after security issue",
@@ -1697,67 +1557,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-85"
-  },
-  {
-    "title": "The Curator: Escaping winter? These suitcases are ready for takeoff",
-    "category": "World",
-    "country": "Canada",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "From pretty carry-ons to spacious checked luggage, we've rounded up travel-ready styles from Monos, Lojel, Samsonite and more.",
-      "Reporting Desk: Global News Canada",
-      "Source Stamp: Sun, 20 Dec 2026 16:00:15 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Global News Canada",
-        "url": "https://globalnews.ca/news/12153098/escaping-winter-these-suitcases-are-ready-for-takeoff/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-86"
-  },
-  {
-    "title": "Israel’s PM condemns violence during recent anti-government protest",
-    "category": "World",
-    "country": "Canada",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "The Saturday night protest in Tel Aviv was the largest anti-government demonstration since Eisenkot took office earlier this month.",
-      "Reporting Desk: Global News Canada",
-      "Source Stamp: Sun, 20 Dec 2026 14:40:19 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Global News Canada",
-        "url": "https://globalnews.ca/news/12200181/israel-anti-government-protests-netanyahu-eisenkot/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-87"
-  },
-  {
-    "title": "Canada’s non-U.S. exports rise as work continues to diversify global trade",
-    "category": "World",
-    "country": "Canada",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Prime Minister Mark Carney said Wednesday that Canada's exports to countries other than the U.S. are at their highest level in over 40 years.",
-      "Reporting Desk: Global News Canada",
-      "Source Stamp: Sun, 20 Dec 2026 14:19:08 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Global News Canada",
-        "url": "https://globalnews.ca/news/12200167/canada-non-us-exports-partnerships/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-88"
+    "id": "story-78"
   },
   {
     "title": "Second teen charged with Toronto musician’s second-degree murder during home invasion",
@@ -1777,7 +1577,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-89"
+    "id": "story-79"
   },
   {
     "title": "Woman who stood through sunroof during suspected Toronto drunk-driving crash dies: police",
@@ -1797,7 +1597,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-90"
+    "id": "story-80"
   },
   {
     "title": "Ottawa agrees to cover trauma care for CFB Wainwright firefighters after union raised alarm",
@@ -1817,7 +1617,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-91"
+    "id": "story-81"
   },
   {
     "title": "Christianity is in decline in Canada as ‘cultural  Christians’ are on the march",
@@ -1837,7 +1637,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-92"
+    "id": "story-82"
   },
   {
     "title": "Russia to the east, America to the west",
@@ -1857,7 +1657,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-93"
+    "id": "story-83"
   },
   {
     "title": "‘I deadlift 315 pounds.’ Confessions of a professional Santa Claus",
@@ -1877,7 +1677,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-94"
+    "id": "story-84"
   },
   {
     "title": "Barbara Kay: Veganism’s antisemitism problem",
@@ -1897,7 +1697,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-95"
+    "id": "story-85"
   },
   {
     "title": "J.D. Tuccille: U.S. looks to shoot itself in the foot with AI regulation, ‘soft nationalization’",
@@ -1917,7 +1717,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-96"
+    "id": "story-86"
   },
   {
     "title": "Raymond de Souza: How faith shaped the public lives of PMs Martin and Harper",
@@ -1937,7 +1737,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-97"
+    "id": "story-87"
   },
   {
     "title": "Letters: Capital punishment is not the way to combat crime",
@@ -1957,7 +1757,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-98"
+    "id": "story-88"
   },
   {
     "title": "Buy now, pay later loans being used more and more for groceries",
@@ -1977,7 +1777,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-99"
+    "id": "story-89"
   },
   {
     "title": "How does parental leave affect consumption habits?",
@@ -1997,7 +1797,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-100"
+    "id": "story-90"
   },
   {
     "title": "How is Russia punching above its economic weight?",
@@ -2017,7 +1817,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-101"
+    "id": "story-91"
   },
   {
     "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
@@ -2037,7 +1837,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-102"
+    "id": "story-92"
   },
   {
     "title": "Despite near-record taxpayer subsidies, farmers scrape by",
@@ -2057,7 +1857,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-103"
+    "id": "story-93"
   },
   {
     "title": "Crypto and private equity could come to your 401(k) under new Labor Department rule",
@@ -2077,7 +1877,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-104"
+    "id": "story-94"
   },
   {
     "title": "Will this law lower your electricity bill?",
@@ -2097,7 +1897,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-105"
+    "id": "story-95"
   },
   {
     "title": "Economist discusses latest Consumer Price Index report",
@@ -2117,7 +1917,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-106"
+    "id": "story-96"
   },
   {
     "title": "Can the lessons of 1929 help us avert another economic crisis?",
@@ -2137,7 +1937,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-107"
+    "id": "story-97"
   },
   {
     "title": "Inflation stays high at 3.7% in November even as gas prices fall",
@@ -2157,7 +1957,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-108"
+    "id": "story-98"
   },
   {
     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -2177,7 +1977,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-109"
+    "id": "story-99"
   },
   {
     "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
@@ -2197,7 +1997,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-110"
+    "id": "story-100"
   },
   {
     "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
@@ -2217,7 +2017,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-111"
+    "id": "story-101"
   },
   {
     "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
@@ -2237,7 +2037,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-112"
+    "id": "story-102"
   },
   {
     "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -2257,7 +2057,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-113"
+    "id": "story-103"
   },
   {
     "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
@@ -2277,7 +2077,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-114"
+    "id": "story-104"
   },
   {
     "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
@@ -2297,7 +2097,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-115"
+    "id": "story-105"
   },
   {
     "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
@@ -2317,7 +2117,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-116"
+    "id": "story-106"
   },
   {
     "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
@@ -2337,7 +2137,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-117"
+    "id": "story-107"
   },
   {
     "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
@@ -2357,16 +2157,96 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-118"
+    "id": "story-108"
   },
   {
-    "title": "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips - Bloomberg",
+    "title": "Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap - Bloomberg.com",
     "category": "Economy",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips&nbsp;&nbsp;Bloomberg",
+      "Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap&nbsp;&nbsp;Bloomberg.com",
+      "Reporting Desk: Bloomberg Markets",
+      "Source Stamp: Sun, 20 Dec 2026 23:21:30 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Bloomberg Markets",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-109"
+  },
+  {
+    "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify - Bloomberg.com",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify&nbsp;&nbsp;Bloomberg.com",
+      "Reporting Desk: Bloomberg Markets",
+      "Source Stamp: Sun, 20 Dec 2026 20:36:26 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Bloomberg Markets",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYUVzTlhiZ1hISXRPazFncTF4R1p6d0dIbWltcXVCdjc0X0RIWEhyeTg0RzlFaXZ0YlZDM2ZDYnNkWl80dXRZUkpyaXNLUWRQYVBFQW5aSkZPVHhnbnhQcWNxZGdfVjNXMGZiUlFoeGdrV2xWR1ZHWlZkeG1VeXpTYjRiMmw1dW1iblkzempxdVd2M3JNZ09pVGNMaEpLSDl4VEI0SGVNdTgyWHliU3IwajBSaw?oc=5",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-110"
+  },
+  {
+    "title": "Bond Traders Look Beyond Holidays And Expect Testing January - Bloomberg.com",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Bond Traders Look Beyond Holidays And Expect Testing January&nbsp;&nbsp;Bloomberg.com",
+      "Reporting Desk: Bloomberg Markets",
+      "Source Stamp: Sun, 20 Dec 2026 20:00:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Bloomberg Markets",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaThlMndCTE8yR09HUGF5QmV0NlF4TnlXNENRY1JzY0NyUWZ6aVplZXZkY2lkeGYtdzZLSE01eXBjbGtyMUJXWmdRZF9UeENoREJhX3IwaHZKVWNHM2hiOGR5ZmtuTWw2ZmxxajdfU0pFbE1tYU1oamc3anJGQ0hpV1dlc3JzVjhJR0ZDT1JlUjZoRjZKRFpEWTUtS2tLRDFwcnhreEQ3UDdLcEh3eHFQNjNR?oc=5",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-111"
+  },
+  {
+    "title": "SpaceX Delays Starship Flight Due to Weather, Launchpad Glitches - Bloomberg.com",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "SpaceX Delays Starship Flight Due to Weather, Launchpad Glitches&nbsp;&nbsp;Bloomberg.com",
+      "Reporting Desk: Bloomberg Markets",
+      "Source Stamp: Sun, 20 Dec 2026 21:23:07 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Bloomberg Markets",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYVdWY0U1enBFXzFiTUFWbDdmbFI0NmNPeHgyR3ZnTUxST3R4LUZnbmVfNVBJUDNFTmx1bWhTbmtUMFNJTGliX25ieUhDbk8zeXVkVVNGU3lyY3ctZVVBTU9tcHdJeTdsbDZxSWk4elB0UGV2Mlp2eU1GU0tBZVlpNXlQMUx0eGxJYjVQcFBLX3B0eG9EVnRuVUdyOHF5Zi1ITVpSeUszaUE2R2c4N0FXMDdNT0Y?oc=5",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-112"
+  },
+  {
+    "title": "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips - Bloomberg.com",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips&nbsp;&nbsp;Bloomberg.com",
       "Reporting Desk: Bloomberg Markets",
       "Source Stamp: Sun, 20 Dec 2026 18:24:08 GMT"
     ],
@@ -2377,16 +2257,36 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-119"
+    "id": "story-113"
   },
   {
-    "title": "‘Dunesday’ Movie Doubleheader Lifts Hollywood to Record Weekend - Bloomberg",
+    "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders - Bloomberg.com",
     "category": "Economy",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "‘Dunesday’ Movie Doubleheader Lifts Hollywood to Record Weekend&nbsp;&nbsp;Bloomberg",
+      "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders&nbsp;&nbsp;Bloomberg.com",
+      "Reporting Desk: Bloomberg Markets",
+      "Source Stamp: Sun, 20 Dec 2026 18:46:35 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Bloomberg Markets",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcnFpeWVMVUxSTU04Y2pDbmRJOHFlX3NSRWNINlB5aVZQUTAyUUVYR0lVWWkxU0ViRE81cmthRGVIYmp2N0JESmVMaTlmVDFtVi1TVjYzZkNfc25BbXJrTVdKbklBbnl0d3I1MHp2RDREMDRhemRmNzdrS3dQMzdZN0VteUZWYzBmbGtMVVZOVXFGZTV4eks2R3JzZEhaQXd5OGxld1cyTnpUM3diNHFjOEhB?oc=5",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-114"
+  },
+  {
+    "title": "‘Dunesday’ Movie Doubleheader Lifts Hollywood to Record Weekend - Bloomberg.com",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "‘Dunesday’ Movie Doubleheader Lifts Hollywood to Record Weekend&nbsp;&nbsp;Bloomberg.com",
       "Reporting Desk: Bloomberg Markets",
       "Source Stamp: Sun, 20 Dec 2026 17:19:18 GMT"
     ],
@@ -2397,36 +2297,16 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-120"
+    "id": "story-115"
   },
   {
-    "title": "Chips Export Controls Pass Senate, Head to House for Votes - Bloomberg",
+    "title": "Senate Blocks Trump FTC Nominee in Push for Bipartisanship - Bloomberg.com",
     "category": "Economy",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Chips Export Controls Pass Senate, Head to House for Votes&nbsp;&nbsp;Bloomberg",
-      "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Sun, 20 Dec 2026 17:26:05 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Bloomberg Markets",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHV4bTJ3dm9mZ0oyYnV1a19jRUVRaTJMcTE0VGVILTJWcnJsYjlfb0RZbGg5TndIVDFRSFhpNHg3SnR5MnJ2a2VJLUM1cUo5MlF0aXJIeVdCV3ZoNHROdFozVnZqWmFwMFRuS3hCem1HbGJHbWFKNUEycUx1Q3ZZZENIX24yOHNMVlFNRnhhZlZ4R0kza055QmxRU3hiaEwyRkhUdDU2MTVpNno2Z3MxbQ?oc=5",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-121"
-  },
-  {
-    "title": "Senate Blocks Trump FTC Nominee in Push for Bipartisan Agency - Bloomberg",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Senate Blocks Trump FTC Nominee in Push for Bipartisan Agency&nbsp;&nbsp;Bloomberg",
+      "Senate Blocks Trump FTC Nominee in Push for Bipartisanship&nbsp;&nbsp;Bloomberg.com",
       "Reporting Desk: Bloomberg Markets",
       "Source Stamp: Sun, 20 Dec 2026 16:47:26 GMT"
     ],
@@ -2437,16 +2317,16 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-122"
+    "id": "story-116"
   },
   {
-    "title": "Fetterman’s Drift From Party Has Democrats Eyeing Primary Ouster - Bloomberg",
+    "title": "Fetterman’s Drift From Party Has Democrats Eyeing Primary Ouster - Bloomberg.com",
     "category": "Economy",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Fetterman’s Drift From Party Has Democrats Eyeing Primary Ouster&nbsp;&nbsp;Bloomberg",
+      "Fetterman’s Drift From Party Has Democrats Eyeing Primary Ouster&nbsp;&nbsp;Bloomberg.com",
       "Reporting Desk: Bloomberg Markets",
       "Source Stamp: Sun, 20 Dec 2026 15:30:00 GMT"
     ],
@@ -2457,107 +2337,67 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-123"
+    "id": "story-117"
   },
   {
-    "title": "US Senate Confirms New Wall Street Regulators, CFPB Director - Bloomberg",
+    "title": "Chips Export Controls Pass Senate, Head to House for Votes - Bloomberg.com",
     "category": "Economy",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "US Senate Confirms New Wall Street Regulators, CFPB Director&nbsp;&nbsp;Bloomberg",
+      "Chips Export Controls Pass Senate, Head to House for Votes&nbsp;&nbsp;Bloomberg.com",
       "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Sun, 20 Dec 2026 14:33:51 GMT"
+      "Source Stamp: Sun, 20 Dec 2026 17:26:05 GMT"
     ],
     "sources": [
       {
         "name": "Bloomberg Markets",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbm1OeWh5eV9IY0Fhb1pJSHRzd2JSYXlyak1NYVdEbGdXa3FHMHR2Wlo5QzZFdVFoN3RiUER5RHcyY0tFWUQxeHZ4M3JadS11eGxCVk9PM2FpNEtnQWk4VE5tTk5kLThaQkJKcHJ0UmZRSUlYYkNIREplMnpWRjljc3JYZzA2dEhvM3RGMEx5aXdpTDFSUE5wdFpQSGZkVDNabnBHakZIYWt2ZHJyT0o4?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHV4bTJ3dm9mZ0oyYnV1a19jRUVRaTJMcTE0VGVILTJWcnJsYjlfb0RZbGg5TndIVDFRSFhpNHg3SnR5MnJ2a2VJLUM1cUo5MlF0aXJIeVdCV3ZoNHROdFozVnZqWmFwMFRuS3hCem1HbGJHbWFKNUEycUx1Q3ZZZENIX24yOHNMVlFNRnhhZlZ4R0kza055QmxRU3hiaEwyRkhUdDU2MTVpNno2Z3MxbQ?oc=5",
         "bias": "CENTER"
       }
     ],
-    "id": "story-124"
+    "id": "story-118"
   },
   {
-    "title": "Destroyed Serbian TNT Maker Was Among Russia’s Potential Targets - Bloomberg",
+    "title": "Opinion | Vladimir Putin Takes Questions - WSJ",
     "category": "Economy",
     "country": "United States",
-    "leaning": "CENTER",
+    "leaning": "RIGHT",
     "feelGood": false,
     "keyFacts": [
-      "Destroyed Serbian TNT Maker Was Among Russia’s Potential Targets&nbsp;&nbsp;Bloomberg",
-      "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Sun, 20 Dec 2026 11:08:08 GMT"
+      "Opinion | Vladimir Putin Takes Questions&nbsp;&nbsp;WSJ",
+      "Reporting Desk: Wall Street Journal",
+      "Source Stamp: Sun, 20 Dec 2026 21:46:00 GMT"
     ],
     "sources": [
       {
-        "name": "Bloomberg Markets",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTmhmNk5aNlF6LUNwdld1a2oybGt6dlJ1YnRUWWpKS1NlVGNhNTg4SHdfbm9KLW92VU1pdFlyWFpTUmU0UUdWOVE3cjBTT1ltWkthYXpFamxMbVdLbkxvMHlNUGZmd2xXTjkwS0FvdFUxY282dWwtci11TU1RMUZWVW9VRDY1U0wwcU95aWp1QWRGNUg2eWVBalMzbXdsVXBPcWllZlBxR1lFTWJzZW5QbFpLZ3Vodw?oc=5",
-        "bias": "CENTER"
+        "name": "Wall Street Journal",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mcGhYRC1XdmVPREpQeVBIc2RPMkR5NnNad0dLNXd5cVE0Q19DajJPR2FtR09yZlVDYWdGeWtmR0RsWUhqdFloTnlyR3RrRUlGYWcyVmlrUG1wYkZQdWJ5ems1MmRHXzZiMEo2MHp2b084TFlvb1E?oc=5",
+        "bias": "RIGHT"
       }
     ],
-    "id": "story-125"
+    "id": "story-119"
   },
   {
-    "title": "Chastened Stock Watchers Sees Rocky Path to Eventual Gains in 2027 - Bloomberg",
+    "title": "Opinion | A Train System Off the Rails - WSJ",
     "category": "Economy",
     "country": "United States",
-    "leaning": "CENTER",
+    "leaning": "RIGHT",
     "feelGood": false,
     "keyFacts": [
-      "Chastened Stock Watchers Sees Rocky Path to Eventual Gains in 2027&nbsp;&nbsp;Bloomberg",
-      "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Sun, 20 Dec 2026 14:00:01 GMT"
+      "Opinion | A Train System Off the Rails&nbsp;&nbsp;WSJ",
+      "Reporting Desk: Wall Street Journal",
+      "Source Stamp: Sun, 20 Dec 2026 18:11:00 GMT"
     ],
     "sources": [
       {
-        "name": "Bloomberg Markets",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZjRGNWxOUDNIOXoyUTEtazZoajlUajBlekp4dGNUYndiUlVsWmhIU09jTDdfS2JlTi1DQ1hYVjV5Ynpoa2FnWEUySXJROFM3U2dVREw3UjRZeWM2OEstUW05NG04aXBOVG9CTTRwczJiZ1hqWkZPUTN4cGtraUdWbE1icHRVZnRMOWUtUGtWVTczcTVBRnFOeE43em03RUdSeUtfSjVORjRVbmMySk03Z0NfUTJxWHRF?oc=5",
-        "bias": "CENTER"
+        "name": "Wall Street Journal",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLeHpWVkwtUWp0M0JjTkMzS1NnSmdnRjliMEZHYU11bEVCdXFSME5mS19JejlFYU90Rk1JX3JCSXgyT29JTTlGc0RlQ09WS0hHcmN0Q21IejZSS1U0MDgtRnZkM1AzUEFRcldPdjRvU3NwWlE?oc=5",
+        "bias": "RIGHT"
       }
     ],
-    "id": "story-126"
-  },
-  {
-    "title": "Trump Enters 2027 as a Lame Duck With His Own Party Pushing Back - Bloomberg",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Trump Enters 2027 as a Lame Duck With His Own Party Pushing Back&nbsp;&nbsp;Bloomberg",
-      "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Sun, 20 Dec 2026 12:00:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Bloomberg Markets",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN0U1VW12OEkwNldOWjYyRzRMOUlta3FIbVMxc1NRck1xU0x2cnhTM21ET3VqYktEWEt1UHFpZHJDWjM3ZFNyNHIzU1NaSFJaMDBVb1VTaU55SXBxQ1Z4ZktmLWprdjJ5MVR2UFl4LTdhTTVQY3BicFVrXzlqa29Ic1lvMWNGV2hHQjFERG1RNkZBckp3QWlVRk9DZ3dNSzYyRDF2dVh2dDhEXzhLbVBZYXVwT2VOdw?oc=5",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-127"
-  },
-  {
-    "title": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027 - Bloomberg",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027&nbsp;&nbsp;Bloomberg",
-      "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Sun, 20 Dec 2026 13:30:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Bloomberg Markets",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2RrSUR2R25VZEVNTEN6Y3JNSExUMkdJNXduMWZFZzJvNE1DOV9Wd05QUDUzUUp6VnlvSzNQUlk3WDRIVzNQb0JuTDAyakp6OFRRMWcxSHVPMlJrZEs0MmJxdHdUWnREaTk3VFVFTHctRzlLSVc0T2g3VFN4QmJLc2VTWjVXZDZPeFVEeUZyNmsySDlVZmtkREdmQlNTbDhhRi1iM1RycFVGclI5OHJqcU9jYmk?oc=5",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-128"
+    "id": "story-120"
   },
   {
     "title": "The Senate Just Passed a Sweeping College Sports Bill, Ending Unlimited Transfers - WSJ",
@@ -2577,127 +2417,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-129"
-  },
-  {
-    "title": "Mayhem at Netanyahu-Backed Protests Fuels Fears of a Violent Spiral in Israel - WSJ",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "RIGHT",
-    "feelGood": false,
-    "keyFacts": [
-      "Mayhem at Netanyahu-Backed Protests Fuels Fears of a Violent Spiral in Israel&nbsp;&nbsp;WSJ",
-      "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Sun, 20 Dec 2026 16:32:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaTFOWlpiazRLanotcWFRdmhyUU04VkdLNXJkb3haSHdpNXJVODV1czkyNVlMSm5yZ2hzalNBQi1BWGtEVV81SHdvTDZpVmNfSmJOZHAwTGxYYnllQm1henpZc0lOWGNabTVCLTVBWGdyWVlxRUdQbGIta3kzWFotV1JFQUIycEIyTVNvLXZlajRkVXRaZlFuSG13bkdaUHBDemsyU0UxUEpVMS1PdEVIVVJjdm9zYzVCc0pMaFR0VnYtdw?oc=5",
-        "bias": "RIGHT"
-      }
-    ],
-    "id": "story-130"
-  },
-  {
-    "title": "Exclusive | He Built an AI Tool to Fix Networks. Hackers Turned It Into a Weapon. - WSJ",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "RIGHT",
-    "feelGood": false,
-    "keyFacts": [
-      "Exclusive | He Built an AI Tool to Fix Networks. Hackers Turned It Into a Weapon.&nbsp;&nbsp;WSJ",
-      "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Sun, 20 Dec 2026 10:30:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLVhfSHM4dEJ3TEJFOE9OUGM1WUF3WkJfWG1qVG1DRjJ3cHNHSXNoTHhSMWUtU0Z3R3R2WFZyZlZIRWcxblhsYW5ZbnpwZ3BWRDRtc25MYzltWWk2cU9hOXU0dlpKNmpSTlBKVXVZLXpEN0pKV01PaC1keF9uTnFGSHlMQjNjQ3hBZ0lsYy13ZHE5MkZGb3ZxRy1ZOGktQXVuOUQ0TFVKSTg1UQ?oc=5",
-        "bias": "RIGHT"
-      }
-    ],
-    "id": "story-131"
-  },
-  {
-    "title": "The Push for Americans to Buy Homes on Israel’s Most Contested Land - WSJ",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "RIGHT",
-    "feelGood": false,
-    "keyFacts": [
-      "The Push for Americans to Buy Homes on Israel’s Most Contested Land&nbsp;&nbsp;WSJ",
-      "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Sun, 20 Dec 2026 10:30:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM21hWnF2X1QyQVlaT1EzQXA0QmllaUdtYVpETGxNbHVCTDkxR0FDUXhaa0lxVUFIa2RtZm9pbTFUd09EYlZUVFpJNTZzaU83YUI0YWpCYzdqbGRYY2FLNkhuZi1ZbjM4Sk9KV2FNS3gxOVNLYnRhQnFaczh1b0JXTXFCRENqaS1tQ1Mya285RHRHbVljck1EMnd1ZVZ2NkhBRTFhbkZR?oc=5",
-        "bias": "RIGHT"
-      }
-    ],
-    "id": "story-132"
-  },
-  {
-    "title": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo - WSJ",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "RIGHT",
-    "feelGood": false,
-    "keyFacts": [
-      "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo&nbsp;&nbsp;WSJ",
-      "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Sun, 20 Dec 2026 14:00:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVFh3UG9vMThnVUNBNldRd283MFVwR0NacFBrTVUyX0RVazJPYjVOaTRZQ1REa0wxLTNBeUJyTVNRc2RINWN6LXFUdXphUFJrWnhXVjVVNmVMZlI1eFN0VjRfbndzVXZ0SDUtSEUwbVZYM0dGWDBMbzd0SF9wMWpkVkYyUTQybUs4Q0o1MTc1bGRmcDRyNTV0ay1BRXFKS0pQbi1Ra1JOVkdOUkNUNXhxeS1EUQ?oc=5",
-        "bias": "RIGHT"
-      }
-    ],
-    "id": "story-133"
-  },
-  {
-    "title": "Nike’s Comeback Remains a Shot in the Dark - WSJ",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "RIGHT",
-    "feelGood": false,
-    "keyFacts": [
-      "Nike’s Comeback Remains a Shot in the Dark&nbsp;&nbsp;WSJ",
-      "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Sun, 20 Dec 2026 10:31:23 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMHB3V3NWcVliZmZ5QzZWMWdRdlRoTFVKLXNqRTFSUHNKWVJIZllIQ2pNMXF0eWFKcGVneHdUemtTdWNrTGEwbWNEOURtVHZNTUcwcnl6a3dBa0IxQ2wtRUg4YzRKQkJYa29FRFlZd0RyWW9odUVVN29tbUN1dHZuYkdMTXFiUWZuTVBsdmZGVQ?oc=5",
-        "bias": "RIGHT"
-      }
-    ],
-    "id": "story-134"
-  },
-  {
-    "title": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked - WSJ",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "RIGHT",
-    "feelGood": false,
-    "keyFacts": [
-      "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked&nbsp;&nbsp;WSJ",
-      "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Sun, 20 Dec 2026 16:31:52 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVkJUSnNqdzhvMnF6ZVpBMkdYRktYRlB6UmljN2xPcnkwcFhPSmRxM2tXWktJQkFVTVZ6WU80bTczVFVfR1B2eks4ZFZ0d2NNNEVuM0tRVjRSSjM5SjN0b1h4YlhjZXpOWVNlTy1iZm5FMjlJeXlBQTY4WkJUaEQ2NU8tQ1U4Ukk?oc=5",
-        "bias": "RIGHT"
-      }
-    ],
-    "id": "story-135"
+    "id": "story-121"
   },
   {
     "title": "Violent Demonstrations Signal Fresh Risks for Israel - WSJ",
@@ -2717,247 +2437,127 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-136"
+    "id": "story-122"
   },
   {
-    "title": "All the Ways RFK Jr. Has Changed Health Policy—and Where He’s Hit a Wall - WSJ",
+    "title": "Opinion | The Damage From a Credit-Card Interest Cap - WSJ",
     "category": "Economy",
     "country": "United States",
     "leaning": "RIGHT",
     "feelGood": false,
     "keyFacts": [
-      "All the Ways RFK Jr. Has Changed Health Policy—and Where He’s Hit a Wall&nbsp;&nbsp;WSJ",
+      "Opinion | The Damage From a Credit-Card Interest Cap&nbsp;&nbsp;WSJ",
       "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Sat, 19 Dec 2026 22:31:37 GMT"
+      "Source Stamp: Sun, 20 Dec 2026 18:20:00 GMT"
     ],
     "sources": [
       {
         "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtM19yVWNoeXB2YVRid1NjSzBkNUVUQ2NJSlBocWp2OFI3VEJycFVXaEFlWnQxb1JyQktSbjZMNTY2QjRoTmtDWUEzbWY1d1A2c2NkQ3NpTTNTTFVWaVctZXRPTkUtN1ZPakVITVJn?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeDR4U2RqaEJYb1p3MnVfdDZvZTNUbHI3VmVmdXFXb2JoZkRVNUdQajZTQkVtSWlNSEt4QkRva1lWSWx4VzlGX294ZzNzXzlQYVVEcmZUeUtPRWRwM3lsM0V3bHVqcjVYMVU3SnJDYTQ3Q1F3c1ptN0ljMDUza2ZERUd1ZnJlZw?oc=5",
         "bias": "RIGHT"
       }
     ],
-    "id": "story-137"
+    "id": "story-123"
   },
   {
-    "title": "Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over - WSJ",
+    "title": "Exclusive | He Built an AI Tool to Fix Networks. Hackers Turned It Into a Weapon. - WSJ",
     "category": "Economy",
     "country": "United States",
     "leaning": "RIGHT",
     "feelGood": false,
     "keyFacts": [
-      "Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over&nbsp;&nbsp;WSJ",
+      "Exclusive | He Built an AI Tool to Fix Networks. Hackers Turned It Into a Weapon.&nbsp;&nbsp;WSJ",
       "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Sun, 20 Dec 2026 17:35:00 GMT"
+      "Source Stamp: Sun, 20 Dec 2026 10:30:00 GMT"
     ],
     "sources": [
       {
         "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeVgtLVQ5dE1pck1ubDRLNXEyYVl6ZnpLekg3am02aGpVYzdfaUZsNWJNTGtFUW11ZmNJdEVwckRxN09SNXRySGlPY2t2dkdteDRnR1N4RzhtbTdKY0poQ1ZmRTdLN3lvc1FYck40NE4yQlgtUlJDWWhWdXNRWUJxVm1oc0FoeHpqekduazF6bmo5RFo0bjI2eGZINzI5cWo4U04xZHJQeFdzME9mOV9wTWVpS1FfQnFhb0ZJ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLVhfSHM4dEJ3TEJFOE9OUGM1WUF3WkJfWG1qVG1DRjJ3cHNHSXNoTHhSMWUtU0Z3R3R2WFZyZlZIRWcxblhsYW5ZbnpwZ3BWRDRtc25MYzltWWk2cU9hOXU0dlpKNmpSTlBKVXVZLXpEN0pKV01PaC1keF9uTnFGSHlMQjNjQ3hBZ0lsYy13ZHE5MkZGb3ZxRy1ZOGktQXVuOUQ0TFVKSTg1UQ?oc=5",
         "bias": "RIGHT"
       }
     ],
-    "id": "story-138"
+    "id": "story-124"
   },
   {
-    "title": "Titans star rookie WR Tate leaves game with ankle injury",
-    "category": "Sports",
+    "title": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo - WSJ",
+    "category": "Economy",
     "country": "United States",
-    "leaning": "CENTER",
+    "leaning": "RIGHT",
     "feelGood": false,
     "keyFacts": [
-      "Titans rookie receiver Carnell Tate was ruled out for the remainder of Sunday's game because of an ankle injury.",
-      "Reporting Desk: ESPN Top Stories",
-      "Source Stamp: Sun, 20 Dec 2026 15:22:03 EST"
+      "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo&nbsp;&nbsp;WSJ",
+      "Reporting Desk: Wall Street Journal",
+      "Source Stamp: Sun, 20 Dec 2026 14:00:00 GMT"
     ],
     "sources": [
       {
-        "name": "ESPN Top Stories",
-        "url": "https://www.espn.com/nfl/story/_/id/50839573/titans-star-rookie-wr-carnell-tate-leaves-ankle-injury",
-        "bias": "CENTER"
+        "name": "Wall Street Journal",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVFh3UG9vMThnVUNBNldRd283MFVwR0NacFBrTVUyX0RVazJPYjVOaTRZQ1REa0wxLTNBeUJyTVNRc2RINWN6LXFUdXphUFJrWnhXVjVVNmVMZlI1eFN0VjRfbndzVXZ0SDUtSEUwbVZYM0dGWDBMbzd0SF9wMWpkVkYyUTQybUs4Q0o1MTc1bGRmcDRyNTV0ay1BRXFKS0pQbi1Ra1JOVkdOUkNUNXhxeS1EUQ?oc=5",
+        "bias": "RIGHT"
       }
     ],
-    "id": "story-139"
+    "id": "story-125"
   },
   {
-    "title": "Falcons WR London suffers concussion against Commanders",
-    "category": "Sports",
+    "title": "The Push for Americans to Buy Homes on Israel’s Most Contested Land - WSJ",
+    "category": "Economy",
     "country": "United States",
-    "leaning": "CENTER",
+    "leaning": "RIGHT",
     "feelGood": false,
     "keyFacts": [
-      "Falcons wide receiver Drake London was ruled out due to a concussion in the second quarter against the Commanders.",
-      "Reporting Desk: ESPN Top Stories",
-      "Source Stamp: Sun, 20 Dec 2026 15:22:03 EST"
+      "The Push for Americans to Buy Homes on Israel’s Most Contested Land&nbsp;&nbsp;WSJ",
+      "Reporting Desk: Wall Street Journal",
+      "Source Stamp: Sun, 20 Dec 2026 10:30:00 GMT"
     ],
     "sources": [
       {
-        "name": "ESPN Top Stories",
-        "url": "https://www.espn.com/nfl/story/_/id/50839214/falcons-wr-drake-london-suffers-concussion-commanders",
-        "bias": "CENTER"
+        "name": "Wall Street Journal",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM21hWnF2X1QyQVlaT1EzQXA0QmllaUdtYVpETGxNbHVCTDkxR0FDUXhaa0lxVUFIa2RtZm9pbTFUd09EYlZUVFpJNTZzaU83YUI0YWpCYzdqbGRYY2FLNkhuZi1ZbjM4Sk9KV2FNS3gxOVNLYnRhQnFaczh1b0JXTXFCRENqaS1tQ1Mya285RHRHbVljck1EMnd1ZVZ2NkhBRTFhbkZR?oc=5",
+        "bias": "RIGHT"
       }
     ],
-    "id": "story-140"
+    "id": "story-126"
   },
   {
-    "title": "Man United bottom of Premier League at Christmas, relegation fear intensifies",
-    "category": "Sports",
+    "title": "Opinion | Can Trump Save the GOP in 2028? - WSJ",
+    "category": "Economy",
     "country": "United States",
-    "leaning": "CENTER",
+    "leaning": "RIGHT",
     "feelGood": false,
     "keyFacts": [
-      "Manchester United will suffer the ignominy of being at the bottom of the Premier League table on Christmas Day after losing at Arsenal on Sunday.",
-      "Reporting Desk: ESPN Top Stories",
-      "Source Stamp: Sun, 20 Dec 2026 15:22:03 EST"
+      "Opinion | Can Trump Save the GOP in 2028?&nbsp;&nbsp;WSJ",
+      "Reporting Desk: Wall Street Journal",
+      "Source Stamp: Sun, 20 Dec 2026 16:59:00 GMT"
     ],
     "sources": [
       {
-        "name": "ESPN Top Stories",
-        "url": "https://www.espn.com/soccer/story/_/id/50838438/manchester-united-premier-league-bottom-christmas",
-        "bias": "CENTER"
+        "name": "Wall Street Journal",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OSnFXU194LUZidVBRVjNuTlVaa3lPVW04ZEN0YjJ1RW5lcDVoRVBmbWVHN3hkVG41d1hEelJhcV9wTVhqTU1uc2RlVnd4Zi1VNjNPb0pteHYyVGNMcGFwNEdxNk5wM2RZX3BRNHNibDNiZDk4Umc?oc=5",
+        "bias": "RIGHT"
       }
     ],
-    "id": "story-141"
+    "id": "story-127"
   },
   {
-    "title": "Sources: Bucs focused on supporting Irving, not RB's football future",
-    "category": "Sports",
+    "title": "Trump’s Peace Gambit Raises Fears of a New Russian Sphere of Influence | The 10-Point for Dec. 20 - WSJ",
+    "category": "Economy",
     "country": "United States",
-    "leaning": "CENTER",
+    "leaning": "RIGHT",
     "feelGood": false,
     "keyFacts": [
-      "The Buccaneers are focused on supporting Bucky Irving and making sure the RB receives the care he needs, according to sources.",
-      "Reporting Desk: ESPN Top Stories",
-      "Source Stamp: Sun, 20 Dec 2026 15:22:03 EST"
+      "Trump’s Peace Gambit Raises Fears of a New Russian Sphere of Influence | The 10-Point for Dec. 20&nbsp;&nbsp;WSJ",
+      "Reporting Desk: Wall Street Journal",
+      "Source Stamp: Sun, 20 Dec 2026 12:02:00 GMT"
     ],
     "sources": [
       {
-        "name": "ESPN Top Stories",
-        "url": "https://www.espn.com/nfl/story/_/id/50834001/sources-buccaneers-focused-supporting-bucky-irving",
-        "bias": "CENTER"
+        "name": "Wall Street Journal",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWGtSQkJveWtId2gxVUxxZFQ3aS1Ga3V3elVxSTVRdWxjenlkMDRyNGRyR0pucHl5SExVeU03R1puWXU3aERSNHJwaFB4MVZMRFE5ZzM4NGp1SkFzalNuMFlTMDBablZ1R01VNE5IZjB4OGpDdzVxcTRVbmZuRWFwc1BxSlhxc1l2dkRuRURQNkxIRjNXQjFXakIySWhzRFBpYWJfcmVwcEFkdDVMR1JHY2x5eHJqUWc?oc=5",
+        "bias": "RIGHT"
       }
     ],
-    "id": "story-142"
-  },
-  {
-    "title": "Senate passes college sports bill; NCAA calls it 'huge win' for athletes",
-    "category": "Sports",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "The U.S. Senate voted 71-27 early Sunday morning to approve the Protect College Sports Act, sending the bill to President Donald Trump in a move the NCAA hailed as \"a huge win\" for student-athletes.",
-      "Reporting Desk: ESPN Top Stories",
-      "Source Stamp: Sun, 20 Dec 2026 15:22:03 EST"
-    ],
-    "sources": [
-      {
-        "name": "ESPN Top Stories",
-        "url": "https://www.espn.com/college-sports/story/_/id/50835734/senate-passes-protect-college-sports-act-ncaa-calls-huge-win",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-143"
-  },
-  {
-    "title": "Ex-NHL goaltender Niemi, who helped end Blackhawks' Cup drought, dies at 43",
-    "category": "Sports",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Former NHL goaltender Antti Niemi, who backstopped the Blackhawks to their first Stanley Cup title in nearly five decades, has died at age 43.",
-      "Reporting Desk: ESPN Top Stories",
-      "Source Stamp: Sun, 20 Dec 2026 15:22:03 EST"
-    ],
-    "sources": [
-      {
-        "name": "ESPN Top Stories",
-        "url": "https://www.espn.com/nhl/story/_/id/50837060/former-nhl-goaltender-antti-niemi-dies-age-43",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-144"
-  },
-  {
-    "title": "Lower-seeded Texas, Miami favored in CFP quarterfinal games",
-    "category": "Sports",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Georgia and Notre Dame are favored in CFP quarterfinals along with lower-seeded Texas and Miami, which won first-round matchups Saturday.",
-      "Reporting Desk: ESPN Top Stories",
-      "Source Stamp: Sun, 20 Dec 2026 15:22:03 EST"
-    ],
-    "sources": [
-      {
-        "name": "ESPN Top Stories",
-        "url": "https://www.espn.com/college-football/story/_/id/50838316/georgia-notre-dame-texas-miami-favored-cfp-quarters",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-145"
-  },
-  {
-    "title": "Stars expect Rantanen to miss some time after shot puck strikes hand",
-    "category": "Sports",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "The Stars have placed Mikko Rantanen on injured reserve with a hand injury, with the team expecting its star forward to be out for a while.",
-      "Reporting Desk: ESPN Top Stories",
-      "Source Stamp: Sun, 20 Dec 2026 15:22:03 EST"
-    ],
-    "sources": [
-      {
-        "name": "ESPN Top Stories",
-        "url": "https://www.espn.com/nhl/story/_/id/50838955/stars-place-mikko-rantanen-injured-reserve",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-146"
-  },
-  {
-    "title": "👀 Cold weather, bold fashion: CJ Okoye's fur coat leads NFL arrivals",
-    "category": "Sports",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "NFL players set the tone in Week 15 by arriving in style.",
-      "Reporting Desk: ESPN Top Stories",
-      "Source Stamp: Sun, 20 Dec 2026 15:22:03 EST"
-    ],
-    "sources": [
-      {
-        "name": "ESPN Top Stories",
-        "url": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-147"
-  },
-  {
-    "title": "How the Pittsburgh-Louisville rivalry shaped Olivia Babcock",
-    "category": "Sports",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "For Babcock, it's only fitting that the Cardinals stand between Pitt and its first NCAA title. There's history. Lots of history.",
-      "Reporting Desk: ESPN Top Stories",
-      "Source Stamp: Sun, 20 Dec 2026 15:30:35 EST"
-    ],
-    "sources": [
-      {
-        "name": "ESPN Top Stories",
-        "url": "https://www.espn.com/college-sports/story/_/id/50819820/2026-ncaa-volleyball-title-pitt-louisville-olivia-babcock",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-148"
+    "id": "story-128"
   },
   {
     "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
@@ -2977,30 +2577,10 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-149"
+    "id": "story-129"
   },
   {
-    "title": "Ipswich sack manager O'Neil after just six months",
-    "category": "Sports",
-    "country": "United Kingdom",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
-      "Reporting Desk: BBC Sports Desk",
-      "Source Stamp: Sun, 20 Dec 2026 20:18:17 GMT"
-    ],
-    "sources": [
-      {
-        "name": "BBC Sports Desk",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-150"
-  },
-  {
-    "title": "Arsenal edge out five-goal contest to leave Man Utd bottom at Christmas",
+    "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
     "category": "Sports",
     "country": "United Kingdom",
     "leaning": "CENTER",
@@ -3017,7 +2597,47 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-151"
+    "id": "story-130"
+  },
+  {
+    "title": "Ipswich sack manager O'Neil after just six months",
+    "category": "Sports",
+    "country": "United Kingdom",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
+      "Reporting Desk: BBC Sports Desk",
+      "Source Stamp: Sun, 20 Dec 2026 22:54:58 GMT"
+    ],
+    "sources": [
+      {
+        "name": "BBC Sports Desk",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-131"
+  },
+  {
+    "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
+    "category": "Sports",
+    "country": "United Kingdom",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.",
+      "Reporting Desk: BBC Sports Desk",
+      "Source Stamp: Sun, 20 Dec 2026 21:04:39 GMT"
+    ],
+    "sources": [
+      {
+        "name": "BBC Sports Desk",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-132"
   },
   {
     "title": "England still 'miles off' despite SA win - Root",
@@ -3037,7 +2657,47 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-152"
+    "id": "story-133"
+  },
+  {
+    "title": "Greaves makes history with comeback & Littler wins",
+    "category": "Sports",
+    "country": "United Kingdom",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.",
+      "Reporting Desk: BBC Sports Desk",
+      "Source Stamp: Sun, 20 Dec 2026 21:33:46 GMT"
+    ],
+    "sources": [
+      {
+        "name": "BBC Sports Desk",
+        "url": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo?at_medium=RSS&at_campaign=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-134"
+  },
+  {
+    "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
+    "category": "Sports",
+    "country": "United Kingdom",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.",
+      "Reporting Desk: BBC Sports Desk",
+      "Source Stamp: Sun, 20 Dec 2026 21:30:14 GMT"
+    ],
+    "sources": [
+      {
+        "name": "BBC Sports Desk",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-135"
   },
   {
     "title": "Palace squander two-goal lead as Sunderland leave it late to earn point",
@@ -3057,7 +2717,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-153"
+    "id": "story-136"
   },
   {
     "title": "Forest withstand nervy finish to earn win over Everton",
@@ -3077,7 +2737,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-154"
+    "id": "story-137"
   },
   {
     "title": "Brighton dismantle Ipswich to bring O'Neil's reign to an end",
@@ -3097,47 +2757,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-155"
-  },
-  {
-    "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
-    "category": "Sports",
-    "country": "United Kingdom",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
-      "Reporting Desk: BBC Sports Desk",
-      "Source Stamp: Sat, 19 Dec 2026 20:17:15 GMT"
-    ],
-    "sources": [
-      {
-        "name": "BBC Sports Desk",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-156"
-  },
-  {
-    "title": "Spurs make WSL strides as Man Utd seek forward power",
-    "category": "Sports",
-    "country": "United Kingdom",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.",
-      "Reporting Desk: BBC Sports Desk",
-      "Source Stamp: Sun, 20 Dec 2026 18:12:52 GMT"
-    ],
-    "sources": [
-      {
-        "name": "BBC Sports Desk",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o?at_medium=RSS&at_campaign=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-157"
+    "id": "story-138"
   },
   {
     "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
@@ -3157,7 +2777,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-158"
+    "id": "story-139"
   },
   {
     "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
@@ -3177,7 +2797,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-159"
+    "id": "story-140"
   },
   {
     "title": "Schools are rethinking use of technology in schools, limiting screen time",
@@ -3197,7 +2817,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-160"
+    "id": "story-141"
   },
   {
     "title": "EU fines TikTok $2 billion for 'addictive' design",
@@ -3217,7 +2837,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-161"
+    "id": "story-142"
   },
   {
     "title": "A gunman's mosque attack video went viral on X. Experts say years ago, it wouldn't have",
@@ -3237,7 +2857,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-162"
+    "id": "story-143"
   },
   {
     "title": "The EU fines TikTok $2 billion over its 'addictive' design",
@@ -3257,7 +2877,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-163"
+    "id": "story-144"
   },
   {
     "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
@@ -3277,7 +2897,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-164"
+    "id": "story-145"
   },
   {
     "title": "Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
@@ -3297,7 +2917,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-165"
+    "id": "story-146"
   },
   {
     "title": "Four states are suing AI giants. New Mexico's attorney general explains why",
@@ -3317,7 +2937,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-166"
+    "id": "story-147"
   },
   {
     "title": "Former U.S. trade official discusses Lutnick's role in Nvidia and export controls",
@@ -3337,7 +2957,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-167"
+    "id": "story-148"
   },
   {
     "title": "Science has debunked the so-called 'curse of the drummer'",
@@ -3357,7 +2977,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-168"
+    "id": "story-149"
   },
   {
     "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
@@ -3377,7 +2997,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-169"
+    "id": "story-150"
   },
   {
     "title": "Snails are selective with their shell adornments",
@@ -3397,7 +3017,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-170"
+    "id": "story-151"
   },
   {
     "title": "A North Carolina county uses a dog to smell for water pollution",
@@ -3417,7 +3037,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-171"
+    "id": "story-152"
   },
   {
     "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
@@ -3437,7 +3057,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-172"
+    "id": "story-153"
   },
   {
     "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
@@ -3457,7 +3077,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-173"
+    "id": "story-154"
   },
   {
     "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
@@ -3477,7 +3097,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-174"
+    "id": "story-155"
   },
   {
     "title": "Inside one company's plans to mass-produce nuclear power",
@@ -3497,7 +3117,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-175"
+    "id": "story-156"
   },
   {
     "title": "Scientists install sensors in Lake Superior to spot and study 'ghost particles'",
@@ -3517,7 +3137,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-176"
+    "id": "story-157"
   },
   {
     "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
@@ -3537,7 +3157,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-177"
+    "id": "story-158"
   },
   {
     "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
@@ -3557,7 +3177,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-178"
+    "id": "story-159"
   },
   {
     "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
@@ -3577,7 +3197,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-179"
+    "id": "story-160"
   },
   {
     "title": "The US Has a Poop Problem, and Congress Just Made It Worse",
@@ -3597,7 +3217,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-180"
+    "id": "story-161"
   },
   {
     "title": "The Best Aer Deals (2026): 15% Off Travel Backpacks, Slings, and More",
@@ -3617,7 +3237,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-181"
+    "id": "story-162"
   },
   {
     "title": "10 Best Coffee Subscriptions (2026), Tested by Caffeine Hounds",
@@ -3637,7 +3257,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-182"
+    "id": "story-163"
   },
   {
     "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
@@ -3657,7 +3277,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-183"
+    "id": "story-164"
   },
   {
     "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
@@ -3677,7 +3297,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-184"
+    "id": "story-165"
   },
   {
     "title": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
@@ -3697,7 +3317,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-185"
+    "id": "story-166"
   },
   {
     "title": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
@@ -3717,7 +3337,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-186"
+    "id": "story-167"
   },
   {
     "title": "Best AT&T Plan (2026): From Value to Elite",
@@ -3737,7 +3357,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-187"
+    "id": "story-168"
   },
   {
     "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
@@ -3757,7 +3377,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-188"
+    "id": "story-169"
   },
   {
     "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
@@ -3777,7 +3397,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-189"
+    "id": "story-170"
   },
   {
     "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
@@ -3797,7 +3417,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-190"
+    "id": "story-171"
   },
   {
     "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
@@ -3817,7 +3437,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-191"
+    "id": "story-172"
   },
   {
     "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
@@ -3837,7 +3457,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-192"
+    "id": "story-173"
   },
   {
     "title": "NASA Takes Quantum Communications to Skies",
@@ -3857,7 +3477,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-193"
+    "id": "story-174"
   },
   {
     "title": "Space Station Festivities",
@@ -3877,7 +3497,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-194"
+    "id": "story-175"
   },
   {
     "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
@@ -3897,7 +3517,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-195"
+    "id": "story-176"
   },
   {
     "title": "EIC: Earth Science Technology Office",
@@ -3917,7 +3537,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-196"
+    "id": "story-177"
   },
   {
     "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
@@ -3937,7 +3557,47 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-197"
+    "id": "story-178"
+  },
+  {
+    "title": "‘Dune’ director says ‘there’s no AI in the film’",
+    "category": "Tech",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "\"If it replaces human creativity, then there's a problem.\"",
+      "Reporting Desk: TechCrunch",
+      "Source Stamp: Sun, 20 Dec 2026 21:48:42 +0000"
+    ],
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-179"
+  },
+  {
+    "title": "US Senate passes new chip export controls",
+    "category": "Tech",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "The House could take up the bill on Monday.",
+      "Reporting Desk: TechCrunch",
+      "Source Stamp: Sun, 20 Dec 2026 21:05:06 +0000"
+    ],
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-180"
   },
   {
     "title": "The underrated pleasures of an internet radio",
@@ -3957,7 +3617,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-198"
+    "id": "story-181"
   },
   {
     "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
@@ -3977,7 +3637,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-199"
+    "id": "story-182"
   },
   {
     "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
@@ -3997,7 +3657,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-200"
+    "id": "story-183"
   },
   {
     "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
@@ -4017,7 +3677,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-201"
+    "id": "story-184"
   },
   {
     "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
@@ -4037,7 +3697,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-202"
+    "id": "story-185"
   },
   {
     "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -4057,7 +3717,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-203"
+    "id": "story-186"
   },
   {
     "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
@@ -4077,7 +3737,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-204"
+    "id": "story-187"
   },
   {
     "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
@@ -4097,47 +3757,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-205"
-  },
-  {
-    "title": "The best gadgets to make traveling easier this holiday season",
-    "category": "Tech",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
-      "Reporting Desk: TechCrunch",
-      "Source Stamp: Sat, 19 Dec 2026 17:23:18 +0000"
-    ],
-    "sources": [
-      {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-206"
-  },
-  {
-    "title": "Cybersecurity leaders are not alright",
-    "category": "Tech",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-      "Reporting Desk: TechCrunch",
-      "Source Stamp: Sat, 19 Dec 2026 02:45:00 +0000"
-    ],
-    "sources": [
-      {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-207"
+    "id": "story-188"
   },
   {
     "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
@@ -4157,7 +3777,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-208"
+    "id": "story-189"
   },
   {
     "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
@@ -4177,7 +3797,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-209"
+    "id": "story-190"
   },
   {
     "title": "Trump aims to cement lax methane rules for oil and gas",
@@ -4197,7 +3817,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-210"
+    "id": "story-191"
   },
   {
     "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
@@ -4217,7 +3837,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-211"
+    "id": "story-192"
   },
   {
     "title": "PBS station learned “important lessons” after losing access to 50TB of data",
@@ -4237,7 +3857,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-212"
+    "id": "story-193"
   },
   {
     "title": "Mom sues Google, says Gemini urged teen daughter to run away",
@@ -4257,7 +3877,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-213"
+    "id": "story-194"
   },
   {
     "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
@@ -4277,7 +3897,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-214"
+    "id": "story-195"
   },
   {
     "title": "State Department takes systems offline amid cybersecurity investigation",
@@ -4297,7 +3917,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-215"
+    "id": "story-196"
   },
   {
     "title": "Foxfire is the key to this wooden necklace's green glow",
@@ -4317,7 +3937,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-216"
+    "id": "story-197"
   },
   {
     "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
@@ -4337,7 +3957,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-217"
+    "id": "story-198"
   },
   {
     "title": "India Is Turning New Delhi's Sprawling Colonial-Era Government Complex Into the World's Largest Museum, Telling 5,000 Years of History",
@@ -4357,7 +3977,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-218"
+    "id": "story-199"
   },
   {
     "title": "The Eskimo Curlew Was Last Seen 63 Years Ago. Canada Just Declared the Bird Extinct, Marking Its First Avian Extinction Since 1914",
@@ -4377,7 +3997,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-219"
+    "id": "story-200"
   },
   {
     "title": "'Grand Theft Auto VI' Made Video Game History. Now, the French National Library Will Preserve Its Development Materials 'Like a Writer's Drafts'",
@@ -4397,7 +4017,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-220"
+    "id": "story-201"
   },
   {
     "title": "Cut Marks on Neanderthal Bones Hinted to Scientists That Our Extinct Cousins Practiced Cannibalism. Was That Interpretation Wrong?",
@@ -4417,7 +4037,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-221"
+    "id": "story-202"
   },
   {
     "title": "This Magnificent Ankylosaurus Skull Is Among the Most Complete Ever Discovered. It Could Be Key to Revealing Some of the Armored Dinosaur’s Secrets",
@@ -4437,7 +4057,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-222"
+    "id": "story-203"
   },
   {
     "title": "Naked Mole-Rats Just Got Weirder. The Wrinkly, Hairless Critters Can Breathe Partly Through Their Skin Throughout Their Lives",
@@ -4457,7 +4077,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-223"
+    "id": "story-204"
   },
   {
     "title": "The Massive Sandworms From 'Dune' Aren't Real. But Here's How Some of Earth's Actual Animals Became Giants",
@@ -4477,7 +4097,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-224"
+    "id": "story-205"
   },
   {
     "title": "Researchers Went Looking for a Lost Air Force Jet at the Bottom of Lake Superior. They Found a 145-Year-Old Shipwreck Instead",
@@ -4497,7 +4117,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-225"
+    "id": "story-206"
   },
   {
     "title": "Join in All the Reindeer Games With These 15 Glorious Photographs of the Antlered Mammals, Just in Time for Christmas",
@@ -4517,7 +4137,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-226"
+    "id": "story-207"
   },
   {
     "title": "The Ten Best Children's Books of 2026",
@@ -4537,7 +4157,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-227"
+    "id": "story-208"
   },
   {
     "title": "Sunday Puzzle: CA-T!",
@@ -4557,7 +4177,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-228"
+    "id": "story-209"
   },
   {
     "title": "'Wait Wait' for December 19, 2026: With Not My Job guest Freida Pinto",
@@ -4577,7 +4197,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-229"
+    "id": "story-210"
   },
   {
     "title": "Raffi's song 'I Wonder If I'm Growing' celebrates 50 years with a new kids' book",
@@ -4597,7 +4217,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-230"
+    "id": "story-211"
   },
   {
     "title": "All kids want for Christmas …  is a dumpling-shaped squishy",
@@ -4617,7 +4237,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-231"
+    "id": "story-212"
   },
   {
     "title": "'The Intangibles': A memoir that captures the magic of beer league hockey",
@@ -4637,7 +4257,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-232"
+    "id": "story-213"
   },
   {
     "title": "Comedian Kate Berlant says she still feels ruled by fear",
@@ -4657,7 +4277,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-233"
+    "id": "story-214"
   },
   {
     "title": "Italian Americans celebrate the Feast of the Seven Fishes",
@@ -4677,7 +4297,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-234"
+    "id": "story-215"
   },
   {
     "title": "Springsteen's label was about to drop him. Then came 'Born to Run'",
@@ -4697,7 +4317,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-235"
+    "id": "story-216"
   },
   {
     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
@@ -4717,7 +4337,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-236"
+    "id": "story-217"
   },
   {
     "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
@@ -4728,7 +4348,7 @@
     "keyFacts": [
       "Services across the bridge have been suspended as officials inspect the structure for damage.",
       "Reporting Desk: BBC News World",
-      "Source Stamp: Sun, 20 Dec 2026 15:50:30 GMT"
+      "Source Stamp: Sun, 20 Dec 2026 22:19:15 GMT"
     ],
     "sources": [
       {
@@ -4737,7 +4357,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-237"
+    "id": "story-218"
   },
   {
     "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
@@ -4757,7 +4377,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-238"
+    "id": "story-219"
   },
   {
     "title": "Serbia seeks international help to investigate factory explosion",
@@ -4777,7 +4397,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-239"
+    "id": "story-220"
   },
   {
     "title": "Maldives says it has documents showing historic claim to Chagos Islands",
@@ -4797,7 +4417,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-240"
+    "id": "story-221"
   },
   {
     "title": "Jordan executes three men over deadly church shooting",
@@ -4817,7 +4437,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-241"
+    "id": "story-222"
   },
   {
     "title": "Iran bans sale of GTA 6 over violence and nudity",
@@ -4837,7 +4457,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-242"
+    "id": "story-223"
   },
   {
     "title": "Vance calls out hecklers as he's booed at conservative conference",
@@ -4857,7 +4477,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-243"
+    "id": "story-224"
   },
   {
     "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
@@ -4877,7 +4497,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-244"
+    "id": "story-225"
   },
   {
     "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
@@ -4897,7 +4517,127 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-245"
+    "id": "story-226"
+  },
+  {
+    "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+    "category": "World",
+    "country": "International",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
+      "Reporting Desk: Al Jazeera English",
+      "Source Stamp: Sun, 20 Dec 2026 23:32:15 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-227"
+  },
+  {
+    "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+    "category": "World",
+    "country": "International",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Re-elected Brazilian president appoints three other cabinet members, all of whom are current ministers.",
+      "Reporting Desk: Al Jazeera English",
+      "Source Stamp: Sun, 20 Dec 2026 23:31:06 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-228"
+  },
+  {
+    "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+    "category": "World",
+    "country": "International",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
+      "Reporting Desk: Al Jazeera English",
+      "Source Stamp: Sun, 20 Dec 2026 22:28:58 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-229"
+  },
+  {
+    "title": "What will the end of the UN mission in Lebanon mean?",
+    "category": "World",
+    "country": "International",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
+      "Reporting Desk: Al Jazeera English",
+      "Source Stamp: Sun, 20 Dec 2026 21:16:55 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-230"
+  },
+  {
+    "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+    "category": "World",
+    "country": "International",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Jerusalem&#039;s Latin Patriarch Cardinal Pizzaballa led Gaza&#039;s pre-Christmas Mass.",
+      "Reporting Desk: Al Jazeera English",
+      "Source Stamp: Sun, 20 Dec 2026 20:47:08 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-231"
+  },
+  {
+    "title": "Local New York governments sue Trump over Lake Ontario name change",
+    "category": "World",
+    "country": "International",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
+      "Reporting Desk: Al Jazeera English",
+      "Source Stamp: Sun, 20 Dec 2026 20:40:02 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-232"
   },
   {
     "title": "Who is Iran’s new oil minister, Hamid Bovard?",
@@ -4917,7 +4657,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-246"
+    "id": "story-233"
   },
   {
     "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
@@ -4937,7 +4677,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-247"
+    "id": "story-234"
   },
   {
     "title": "Beirut shooting leaves one person dead after Hezbollah rally",
@@ -4957,7 +4697,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-248"
+    "id": "story-235"
   },
   {
     "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
@@ -4977,127 +4717,27 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-249"
+    "id": "story-236"
   },
   {
-    "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+    "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
     "category": "World",
-    "country": "International",
+    "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Arsenal beat Manchester United 3-2 for a six-point lead at the top of the league as Pochettino&#039;s side sink.",
-      "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Sun, 20 Dec 2026 18:33:17 +0000"
+      "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
+      "Reporting Desk: NPR World News",
+      "Source Stamp: Sun, 20 Dec 2026 17:28:46 -0500"
     ],
     "sources": [
       {
-        "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
+        "name": "NPR World News",
+        "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
         "bias": "CENTER"
       }
     ],
-    "id": "story-250"
-  },
-  {
-    "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
-    "category": "World",
-    "country": "International",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.",
-      "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Sun, 20 Dec 2026 18:25:29 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-251"
-  },
-  {
-    "title": "Chile suspends Anglo American copper mine after toxic river spill",
-    "category": "World",
-    "country": "International",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Chile ordered Anglo American&#039;s Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.",
-      "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Sun, 20 Dec 2026 18:09:55 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-252"
-  },
-  {
-    "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
-    "category": "World",
-    "country": "International",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.",
-      "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Sun, 20 Dec 2026 17:55:17 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-253"
-  },
-  {
-    "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
-    "category": "World",
-    "country": "International",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "The remarks come as speculation grows Washington is planning a military operation to overthrow Cuban government.",
-      "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Sun, 20 Dec 2026 17:46:07 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-254"
-  },
-  {
-    "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-    "category": "World",
-    "country": "International",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.",
-      "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Sun, 20 Dec 2026 17:39:17 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-255"
+    "id": "story-237"
   },
   {
     "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
@@ -5117,7 +4757,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-256"
+    "id": "story-238"
   },
   {
     "title": "As in-laws take their property, these widows have no time to mourn",
@@ -5137,7 +4777,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-257"
+    "id": "story-239"
   },
   {
     "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
@@ -5157,7 +4797,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-258"
+    "id": "story-240"
   },
   {
     "title": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
@@ -5177,7 +4817,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-259"
+    "id": "story-241"
   },
   {
     "title": "Data centers are booming in Brazil. A climate fight is brewing",
@@ -5197,7 +4837,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-260"
+    "id": "story-242"
   },
   {
     "title": "After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'",
@@ -5217,27 +4857,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-261"
-  },
-  {
-    "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
-    "category": "World",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected \"Senate of the Nations and Regions.\"",
-      "Reporting Desk: NPR World News",
-      "Source Stamp: Fri, 18 Dec 2026 04:06:24 -0500"
-    ],
-    "sources": [
-      {
-        "name": "NPR World News",
-        "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-262"
+    "id": "story-243"
   },
   {
     "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
@@ -5257,7 +4877,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-263"
+    "id": "story-244"
   },
   {
     "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
@@ -5277,7 +4897,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-264"
+    "id": "story-245"
   },
   {
     "title": "Companies exploit lack of labor rights for remote workers in Pakistan",
@@ -5297,7 +4917,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-265"
+    "id": "story-246"
   },
   {
     "title": "Austrian aid group supports Romania's poorest children",
@@ -5317,7 +4937,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-266"
+    "id": "story-247"
   },
   {
     "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
@@ -5337,7 +4957,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-267"
+    "id": "story-248"
   },
   {
     "title": "Sudan war still world's largest humanitarian crisis",
@@ -5357,7 +4977,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-268"
+    "id": "story-249"
   },
   {
     "title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
@@ -5377,7 +4997,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-269"
+    "id": "story-250"
   },
   {
     "title": "Viktor Orban weaved a repressive web of state surveillance in Hungary",
@@ -5397,7 +5017,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-270"
+    "id": "story-251"
   },
   {
     "title": "What will happen to Epstein files after Congress overrides Trump veto?",
@@ -5417,7 +5037,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-271"
+    "id": "story-252"
   },
   {
     "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
@@ -5437,7 +5057,207 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-272"
+    "id": "story-253"
+  },
+  {
+    "title": "Macron expected to visit French UN peacekeepers in Lebanon on Monday",
+    "category": "World",
+    "country": "France",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "France's President Emmanuel Macron is expected to travel to Lebanon on Monday to visit French soldiers serving the UNIFIL peacekeeping force, according to a source familiar with the matter. The trip, which has not been officially confirmed, comes aft...",
+      "Reporting Desk: France 24",
+      "Source Stamp: Sun, 20 Dec 2026 20:05:02 GMT"
+    ],
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-254"
+  },
+  {
+    "title": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+    "category": "World",
+    "country": "France",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Drone strikes on a displacement camp near the Sudanese city of Nyala reportedly killed dozens of people, including several children, the United Nations said on Sunday. Nyala, the capital of Sudan's South Darfur state, is controlled by the paramilitar...",
+      "Reporting Desk: France 24",
+      "Source Stamp: Sun, 20 Dec 2026 17:53:47 GMT"
+    ],
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-255"
+  },
+  {
+    "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+    "category": "World",
+    "country": "France",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Shots fired at Hezbollah supporters returning from a mass protest against Lebanon's authorities in Beirut killed at least one person on Sunday.",
+      "Reporting Desk: France 24",
+      "Source Stamp: Sun, 20 Dec 2026 15:37:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-256"
+  },
+  {
+    "title": "France holds teens on terror charges over suspected plot against hard-left",
+    "category": "World",
+    "country": "France",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "French prosecutors have charged two teenagers with terror offences over a suspected plot to attack targets including the headquarters of the hard-left France Unbowed (LFI) party, a judicial source said on Sunday.",
+      "Reporting Desk: France 24",
+      "Source Stamp: Sun, 20 Dec 2026 15:35:27 GMT"
+    ],
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-257"
+  },
+  {
+    "title": "Tops and flops: Which AI predictions came true in 2026?",
+    "category": "World",
+    "country": "France",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Genius machines, mass unemployment, the end of the world: AI has no shortage of prophets, some selling hype, some selling fear. For the last Tech 24 of the year, Peter O'Brien takes stock of who got 2026 right.",
+      "Reporting Desk: France 24",
+      "Source Stamp: Sun, 20 Dec 2026 14:58:21 GMT"
+    ],
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/tops-and-flops-which-ai-predictions-came-true-in-2026",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-258"
+  },
+  {
+    "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+    "category": "World",
+    "country": "France",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "The US Senate on Sunday confirmed more than 100 of President Donald Trump’s executive branch nominees, as Republicans rush to fill posts before losing control of the chamber to Democrats in January of next year. Democrats have so far been largely qui...",
+      "Reporting Desk: France 24",
+      "Source Stamp: Sun, 20 Dec 2026 14:28:03 GMT"
+    ],
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-259"
+  },
+  {
+    "title": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
+    "category": "World",
+    "country": "France",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Direct headline coverage from bureau wire.",
+      "Reporting Desk: France 24",
+      "Source Stamp: Sun, 20 Dec 2026 13:44:40 GMT"
+    ],
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-260"
+  },
+  {
+    "title": "Christmas cheer in Indonesia masks fears for religious freedom",
+    "category": "World",
+    "country": "France",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Hijab-clad women sell tinsel and Santa hats for Christmas at a market in Jakarta -- a show of religious tolerance in the world's largest Muslim-majority country that critics say hides a painful reality.",
+      "Reporting Desk: France 24",
+      "Source Stamp: Sun, 20 Dec 2026 13:33:48 GMT"
+    ],
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/christmas-cheer-in-indonesia-masks-fears-for-religious-freedom",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-261"
+  },
+  {
+    "title": "Foiled attack targeted political figures and media outlets, French interior minister Nuñez says",
+    "category": "World",
+    "country": "France",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Two teenagers were placed under formal investigation on suspicion of planning an attack against several targets, Interior Minister Laurent Nuñez confirmed to France Inter on Sunday. The youths were arrested on November 18 after an alleged plot target...",
+      "Reporting Desk: France 24",
+      "Source Stamp: Sun, 20 Dec 2026 13:32:18 GMT"
+    ],
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-262"
+  },
+  {
+    "title": "US Vice President JD Vance booed and heckled during his speech",
+    "category": "World",
+    "country": "France",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Vice President JD Vance fought through boos and heckles on Saturday at Turning Point USA’s annual convention as he acknowledged young conservatives' simmering disappointment, dismissed his critics as “a few ankle biters\" and encouraged Republicans to...",
+      "Reporting Desk: France 24",
+      "Source Stamp: Sun, 20 Dec 2026 13:31:31 GMT"
+    ],
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/us-vice-president-jd-vance-booed-and-heckled-during-his-speech",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-263"
   },
   {
     "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
@@ -5457,7 +5277,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-273"
+    "id": "story-264"
   },
   {
     "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
@@ -5477,7 +5297,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-274"
+    "id": "story-265"
   },
   {
     "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
@@ -5497,7 +5317,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-275"
+    "id": "story-266"
   },
   {
     "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
@@ -5517,7 +5337,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-276"
+    "id": "story-267"
   },
   {
     "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
@@ -5537,7 +5357,27 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-277"
+    "id": "story-268"
+  },
+  {
+    "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+    "category": "World",
+    "country": "United Kingdom",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived nameTwo local governments in upstate New York are challenging what they call the Trump administration’s “petty and unlawful” renaming of Lake Ontar...",
+      "Reporting Desk: The Guardian",
+      "Source Stamp: Sun, 20 Dec 2026 23:07:02 GMT"
+    ],
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-269"
   },
   {
     "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
@@ -5557,7 +5397,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-278"
+    "id": "story-270"
   },
   {
     "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
@@ -5577,7 +5417,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-279"
+    "id": "story-271"
   },
   {
     "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
@@ -5597,7 +5437,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-280"
+    "id": "story-272"
   },
   {
     "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
@@ -5617,27 +5457,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-281"
-  },
-  {
-    "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-    "category": "World",
-    "country": "United Kingdom",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year careerGeneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsess...",
-      "Reporting Desk: The Guardian",
-      "Source Stamp: Fri, 18 Dec 2026 20:48:02 GMT"
-    ],
-    "sources": [
-      {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-282"
+    "id": "story-273"
   },
   {
     "title": "The courage to speak out and defend human rights",
@@ -5657,7 +5477,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-283"
+    "id": "story-274"
   },
   {
     "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
@@ -5677,7 +5497,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-284"
+    "id": "story-275"
   },
   {
     "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
@@ -5697,7 +5517,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-285"
+    "id": "story-276"
   },
   {
     "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
@@ -5717,7 +5537,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-286"
+    "id": "story-277"
   },
   {
     "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
@@ -5737,7 +5557,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-287"
+    "id": "story-278"
   },
   {
     "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
@@ -5757,7 +5577,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-288"
+    "id": "story-279"
   },
   {
     "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
@@ -5777,7 +5597,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-289"
+    "id": "story-280"
   },
   {
     "title": "Anti-migrant sentiment growing worldwide: IOM chief",
@@ -5797,7 +5617,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-290"
+    "id": "story-281"
   },
   {
     "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
@@ -5817,7 +5637,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-291"
+    "id": "story-282"
   },
   {
     "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
@@ -5837,6 +5657,6 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-292"
+    "id": "story-283"
   }
 ]
