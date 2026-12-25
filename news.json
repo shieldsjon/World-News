@@ -1,5 +1,25 @@
 [
   {
+    "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
+      "Reporting Desk: NPR US News",
+      "Source Stamp: Thu, 24 Dec 2026 16:27:24 -0500"
+    ],
+    "sources": [
+      {
+        "name": "NPR US News",
+        "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-1"
+  },
+  {
     "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
     "category": "U.S.",
     "country": "United States",
@@ -17,7 +37,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-1"
+    "id": "story-2"
   },
   {
     "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
@@ -37,7 +57,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-2"
+    "id": "story-3"
   },
   {
     "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
@@ -57,7 +77,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-3"
+    "id": "story-4"
   },
   {
     "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
@@ -77,7 +97,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-4"
+    "id": "story-5"
   },
   {
     "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
@@ -97,47 +117,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-5"
-  },
-  {
-    "title": "Listen to NPR's favorite student podcasts from fourth graders",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. Here are our 2026 winners and honorable mentions.",
-      "Reporting Desk: NPR US News",
-      "Source Stamp: Thu, 24 Dec 2026 05:00:00 -0500"
-    ],
-    "sources": [
-      {
-        "name": "NPR US News",
-        "url": "https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026",
-        "bias": "CENTER"
-      }
-    ],
     "id": "story-6"
-  },
-  {
-    "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
-      "Reporting Desk: NPR US News",
-      "Source Stamp: Thu, 24 Dec 2026 05:00:00 -0500"
-    ],
-    "sources": [
-      {
-        "name": "NPR US News",
-        "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-7"
   },
   {
     "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
@@ -157,7 +137,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-8"
+    "id": "story-7"
   },
   {
     "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
@@ -177,43 +157,63 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-9"
+    "id": "story-8"
   },
   {
-    "title": "Morning news brief",
+    "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
     "category": "U.S.",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Severe weather disrupts holiday travel across parts of the country, how Americans' 2026 spending compares to previous years, Ukraine marks Christmas Eve with brief ceasefire with Russia.",
+      "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
       "Reporting Desk: NPR US News",
-      "Source Stamp: Thu, 24 Dec 2026 04:48:13 -0500"
+      "Source Stamp: Thu, 24 Dec 2026 05:00:00 -0500"
     ],
     "sources": [
       {
         "name": "NPR US News",
-        "url": "https://www.npr.org/2026/12/24/nx-s1-6081711/morning-news-brief",
+        "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-9"
+  },
+  {
+    "title": "Listen to NPR's favorite student podcasts from fourth graders",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. Here are our 2026 winners and honorable mentions.",
+      "Reporting Desk: NPR US News",
+      "Source Stamp: Thu, 24 Dec 2026 05:00:00 -0500"
+    ],
+    "sources": [
+      {
+        "name": "NPR US News",
+        "url": "https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026",
         "bias": "CENTER"
       }
     ],
     "id": "story-10"
   },
   {
-    "title": "NYC-area airports experiencing massive delays due to Christmas Eve storm winds",
+    "title": "Trump says he'll sign chip export control bill that Congress passed unanimously",
     "category": "U.S.",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "A powerful storm system is bringing heavy rain, strong winds and the threat of dangerous flash flooding to parts of the East Coast on Christmas Eve.",
+      "President Trump said Thursday that that he will sign the chip export control bill passed unanimously by Congress while fielding calls from children on Christmas Eve.",
       "Reporting Desk: ABC News US",
-      "Source Stamp: Thu, 24 Dec 2026 13:32:29 -0500"
+      "Source Stamp: Thu, 24 Dec 2026 19:23:54 -0500"
     ],
     "sources": [
       {
         "name": "ABC News US",
-        "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805",
+        "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
         "bias": "CENTER"
       }
     ],
@@ -240,144 +240,84 @@
     "id": "story-12"
   },
   {
-    "title": "Ukraine, Russia both allege Christmas ceasefire violations as truce begins",
+    "title": "Hundreds of flights cancelled as Christmas Eve storm batters the East Coast",
     "category": "U.S.",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Both Ukraine and Russia alleged ceasefire violations during the first of three 48-hour holiday truces on Thursday, with the agreement broadly appearing to be holding.",
+      "A powerful storm system is bringing heavy rain, strong winds and the threat of dangerous flash flooding to parts of the East Coast on Christmas Eve.",
       "Reporting Desk: ABC News US",
-      "Source Stamp: Thu, 24 Dec 2026 09:02:15 -0500"
+      "Source Stamp: Thu, 24 Dec 2026 16:54:32 -0500"
     ],
     "sources": [
       {
         "name": "ABC News US",
-        "url": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162",
+        "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805",
         "bias": "CENTER"
       }
     ],
     "id": "story-13"
   },
   {
-    "title": "OpenAI's Altman warns AI has reached turning point, urges stronger federal oversight",
+    "title": "Arrest made 56 years after Colorado teen found dead",
     "category": "U.S.",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "OpenAI CEO Sam Altman is urging federal oversight of the AI industry, highlighting that AI now surpasses humans in some areas",
+      "Marilee Burt, 15, was found dead in 1970 in Deer Creek Canyon, Colorado.",
       "Reporting Desk: ABC News US",
-      "Source Stamp: Thu, 24 Dec 2026 13:31:09 -0500"
+      "Source Stamp: Thu, 24 Dec 2026 16:30:48 -0500"
     ],
     "sources": [
       {
         "name": "ABC News US",
-        "url": "https://abcnews.com/Technology/wireStory/openais-altman-warns-ai-reached-turning-point-urges-139170410",
+        "url": "https://abcnews.com/US/75-year-man-arrested-charged-murder-colorado-teen/story?id=139166692",
         "bias": "CENTER"
       }
     ],
     "id": "story-14"
   },
   {
-    "title": "WATCH:  Astronauts conduct Christmas Eve spacewalk",
+    "title": "WATCH:  Tips to keep pets safe from holiday hazards",
     "category": "U.S.",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Two astronauts are spending the holidays in space and for an important reason. Former astronaut Susan Kilrain explains the details behind the holiday mission.",
+      "Dr. Tina Wismer with the ASPCA Poison Control discusses what to know about keeping every member of the household safe this holiday season.",
       "Reporting Desk: ABC News US",
-      "Source Stamp: Thu, 24 Dec 2026 12:32:09 -0500"
+      "Source Stamp: Thu, 24 Dec 2026 18:11:03 -0500"
     ],
     "sources": [
       {
         "name": "ABC News US",
-        "url": "https://abcnews.com/video/139170557/",
+        "url": "https://abcnews.com/video/139174399/",
         "bias": "CENTER"
       }
     ],
     "id": "story-15"
   },
   {
-    "title": "WATCH:  NORAD gearing up to track Santa",
+    "title": "WATCH:  How to save holiday leftovers and make last-minute sides",
     "category": "U.S.",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Gen. Gregory Guillot from the North American Aerospace Defense Command discusses how his team is getting prepared to track Santa's journey around the world.",
+      "Jamila Robinson, editor-in-chief of Bon Appétit and Epicurious, shares tips for keeping holiday leftovers fresh, last-minute side dishes and holiday etiquette.",
       "Reporting Desk: ABC News US",
-      "Source Stamp: Thu, 24 Dec 2026 12:26:47 -0500"
+      "Source Stamp: Thu, 24 Dec 2026 19:20:11 -0500"
     ],
     "sources": [
       {
         "name": "ABC News US",
-        "url": "https://abcnews.com/video/139165895/",
+        "url": "https://abcnews.com/video/139173568/",
         "bias": "CENTER"
       }
     ],
     "id": "story-16"
-  },
-  {
-    "title": "WATCH:  NBA's 'Dunk the Halls' set for Christmas Day",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "The NBA is getting ready to spread Christmas cheer with its third annual \"Dunk the Halls\" broadcast on Christmas Day.",
-      "Reporting Desk: ABC News US",
-      "Source Stamp: Thu, 24 Dec 2026 12:50:46 -0500"
-    ],
-    "sources": [
-      {
-        "name": "ABC News US",
-        "url": "https://abcnews.com/video/139166480/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-17"
-  },
-  {
-    "title": "WATCH:  This boy runs his own Christmas tree farm",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "For the past four years, a 12-year-old boy has been running his own Christmas tree business called Fairmount Farm, named after the street where his New Jersey home and storefront are located.",
-      "Reporting Desk: ABC News US",
-      "Source Stamp: Thu, 24 Dec 2026 07:31:12 -0500"
-    ],
-    "sources": [
-      {
-        "name": "ABC News US",
-        "url": "https://abcnews.com/video/139164234/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-18"
-  },
-  {
-    "title": "WATCH:  Victory Challenge raises $7.6 million for pediatric cancer research",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "The Arthur M. Blank Family Foundation donates $600,000 to ESPN as the friendly fundraising competition with \"GMA\" continues.",
-      "Reporting Desk: ABC News US",
-      "Source Stamp: Thu, 24 Dec 2026 12:52:12 -0500"
-    ],
-    "sources": [
-      {
-        "name": "ABC News US",
-        "url": "https://abcnews.com/video/139167404/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-19"
   },
   {
     "title": "WATCH:  National Geographic reveals top travel destinations for 2027",
@@ -397,7 +337,127 @@
         "bias": "CENTER"
       }
     ],
+    "id": "story-17"
+  },
+  {
+    "title": "WATCH:  Astronauts conduct Christmas Eve spacewalk",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Two astronauts are spending the holidays in space and for an important reason. Former astronaut Susan Kilrain explains the details behind the holiday mission.",
+      "Reporting Desk: ABC News US",
+      "Source Stamp: Thu, 24 Dec 2026 12:32:09 -0500"
+    ],
+    "sources": [
+      {
+        "name": "ABC News US",
+        "url": "https://abcnews.com/video/139170557/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-18"
+  },
+  {
+    "title": "WATCH:  NORAD gearing up to track Santa",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Gen. Gregory Guillot from the North American Aerospace Defense Command discusses how his team is getting prepared to track Santa's journey around the world.",
+      "Reporting Desk: ABC News US",
+      "Source Stamp: Thu, 24 Dec 2026 12:26:47 -0500"
+    ],
+    "sources": [
+      {
+        "name": "ABC News US",
+        "url": "https://abcnews.com/video/139165895/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-19"
+  },
+  {
+    "title": "WATCH:  NBA's 'Dunk the Halls' set for Christmas Day",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "The NBA is getting ready to spread Christmas cheer with its third annual \"Dunk the Halls\" broadcast on Christmas Day.",
+      "Reporting Desk: ABC News US",
+      "Source Stamp: Thu, 24 Dec 2026 12:50:46 -0500"
+    ],
+    "sources": [
+      {
+        "name": "ABC News US",
+        "url": "https://abcnews.com/video/139166480/",
+        "bias": "CENTER"
+      }
+    ],
     "id": "story-20"
+  },
+  {
+    "title": "Cross-country storm disrupts holiday travel with snow, heavy rain",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Forecasters are warning travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
+      "Reporting Desk: CBS News Main",
+      "Source Stamp: Thu, 24 Dec 2026 18:26:27 -0500"
+    ],
+    "sources": [
+      {
+        "name": "CBS News Main",
+        "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-21"
+  },
+  {
+    "title": "U.S. military to provide planes to support Trump's deportation efforts",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "The Defense Department has approved 800 flight hours for the immigration enforcement efforts through September of 2027, a Pentagon memo said.",
+      "Reporting Desk: CBS News Main",
+      "Source Stamp: Thu, 24 Dec 2026 18:13:00 -0500"
+    ],
+    "sources": [
+      {
+        "name": "CBS News Main",
+        "url": "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-22"
+  },
+  {
+    "title": "Trump says he will sign export controls bill into law",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "President Trump told reporters at Mar-a-Lago that he would read the bill \"very carefully tonight\" and then \"I'll sign it.\"",
+      "Reporting Desk: CBS News Main",
+      "Source Stamp: Thu, 24 Dec 2026 18:03:00 -0500"
+    ],
+    "sources": [
+      {
+        "name": "CBS News Main",
+        "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-23"
   },
   {
     "title": "NORAD tracks Santa on his trip around the globe",
@@ -408,7 +468,7 @@
     "keyFacts": [
       "In a Christmas Eve tradition, NORAD's map is tracking Santa's journey from the North Pole to deliver gifts to children around the world.",
       "Reporting Desk: CBS News Main",
-      "Source Stamp: Thu, 24 Dec 2026 15:31:25 -0500"
+      "Source Stamp: Thu, 24 Dec 2026 18:00:40 -0500"
     ],
     "sources": [
       {
@@ -417,123 +477,63 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-21"
-  },
-  {
-    "title": "NORAD tracking Santa's flight for 71st straight year",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "NORAD's Christmas Eve Santa tracker is back online for its 71st consecutive year. Lt. Col. Drew Hummel joined CBS News to discuss the tracker and how it works.",
-      "Reporting Desk: CBS News Main",
-      "Source Stamp: Thu, 24 Dec 2026 15:23:53 -0500"
-    ],
-    "sources": [
-      {
-        "name": "CBS News Main",
-        "url": "https://www.cbsnews.com/video/norad-tracking-santas-flight-for-71st-straight-year/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-22"
-  },
-  {
-    "title": "Urgent Christmas Eve spacewalk begins space station repair",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete.",
-      "Reporting Desk: CBS News Main",
-      "Source Stamp: Thu, 24 Dec 2026 15:00:48 -0500"
-    ],
-    "sources": [
-      {
-        "name": "CBS News Main",
-        "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-23"
-  },
-  {
-    "title": "Astronauts conduct urgent spacewalks to repair cooling system on International Space Station",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Two astronauts floated outside the International Space Station Thursday for an urgent Christmas Eve spacewalk to replace a failed coolant pump. CBS News' Jason Allen has more.",
-      "Reporting Desk: CBS News Main",
-      "Source Stamp: Thu, 24 Dec 2026 14:59:51 -0500"
-    ],
-    "sources": [
-      {
-        "name": "CBS News Main",
-        "url": "https://www.cbsnews.com/video/astronauts-conduct-urgent-spacewalks-to-repair-cooling-system-on-international-space-station/",
-        "bias": "CENTER"
-      }
-    ],
     "id": "story-24"
   },
   {
-    "title": "Bethlehem celebrates Christmas with hopes of brighter post-war future",
+    "title": "Cuba's U.N. ambassador says they're ready to face U.S. military threat",
     "category": "U.S.",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Thousands have gathered in Bethlehem for Christmas Eve celebrations. CBS News senior reporter Dov Lieber has more.",
+      "Ernesto Soberón Guzmán, Cuba's ambassador to the U.N., says his country is ready to face a military operation, but is focused on dialogue.",
       "Reporting Desk: CBS News Main",
-      "Source Stamp: Thu, 24 Dec 2026 14:50:52 -0500"
+      "Source Stamp: Thu, 24 Dec 2026 17:59:00 -0500"
     ],
     "sources": [
       {
         "name": "CBS News Main",
-        "url": "https://www.cbsnews.com/video/bethlehem-celebrates-christmas-with-hopes-of-brighter-post-war-future/",
+        "url": "https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/",
         "bias": "CENTER"
       }
     ],
     "id": "story-25"
   },
   {
-    "title": "Cross-country storm threatens holiday travel with snow, heavy rain",
+    "title": "Watch: Trump talks to kids about Santa, takes questions from reporters on Cuba, Nvidia and more",
     "category": "U.S.",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Forecasters are warning travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
+      "President Trump and first lady Melania Trump participated in Norad Santa calls with children to mark Christmas Eve. Following the calls, the president took questions from reporters on a number of topics.",
       "Reporting Desk: CBS News Main",
-      "Source Stamp: Thu, 24 Dec 2026 14:48:00 -0500"
+      "Source Stamp: Thu, 24 Dec 2026 17:41:00 -0500"
     ],
     "sources": [
       {
         "name": "CBS News Main",
-        "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+        "url": "https://www.cbsnews.com/video/watch-trump-talks-to-kids-about-santa-takes-questions-from-reporters-on-nvidia-ukraine-and-more/",
         "bias": "CENTER"
       }
     ],
     "id": "story-26"
   },
   {
-    "title": "Pope Leo to deliver Christmas Midnight Mass at Vatican",
+    "title": "Diesel prices dip below $5 for the first time since July",
     "category": "U.S.",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Preparations are underway at the Vatican where Pope Leo is set to preside over Christmas Midnight Mass. CBS News papal contributor Candida Moss has more.",
+      "Diesel costs across the U.S. are easing after soaring to a record high of $6.53 a gallon in September.",
       "Reporting Desk: CBS News Main",
-      "Source Stamp: Thu, 24 Dec 2026 14:34:47 -0500"
+      "Source Stamp: Thu, 24 Dec 2026 17:02:11 -0500"
     ],
     "sources": [
       {
         "name": "CBS News Main",
-        "url": "https://www.cbsnews.com/video/pope-leo-to-deliver-christmas-midnight-mass-at-vatican/",
+        "url": "https://www.cbsnews.com/news/diesel-prices-below-5-us-aaa-inflation/",
         "bias": "CENTER"
       }
     ],
@@ -548,7 +548,7 @@
     "keyFacts": [
       "Stocks are gaining ground heading into 2027 after months of turbulence. Yet a range of risks could dampen investor sentiment next year, according to Wall Street analysts.",
       "Reporting Desk: CBS News Main",
-      "Source Stamp: Thu, 24 Dec 2026 14:20:07 -0500"
+      "Source Stamp: Thu, 24 Dec 2026 16:39:35 -0500"
     ],
     "sources": [
       {
@@ -560,80 +560,80 @@
     "id": "story-28"
   },
   {
-    "title": "This week on \"Sunday Morning\" (Dec. 27)",
+    "title": "Megaspeed to face criminal charges in Singapore",
     "category": "U.S.",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+      "Singapore authorities are set to charge cloud computing company Megaspeed, a former Nvidia customer, with violating domestic anti-corruption law.",
       "Reporting Desk: CBS News Main",
-      "Source Stamp: Thu, 24 Dec 2026 13:57:06 -0500"
+      "Source Stamp: Thu, 24 Dec 2026 16:32:15 -0500"
     ],
     "sources": [
       {
         "name": "CBS News Main",
-        "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026/",
+        "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/",
         "bias": "CENTER"
       }
     ],
     "id": "story-29"
   },
   {
-    "title": "Megaspeed to face charges in Singapore",
+    "title": "Ford sued by families of students who died due to carbon monoxide leak",
     "category": "U.S.",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Authorities in Singapore plan to charge former Nvidia partner Megaspeed with money laundering, according to court documents.",
+      "The lawsuits follow a major recall Ford announced earlier this month of more than 700,000 vehicles due to the risk of a carbon monoxide leak.",
       "Reporting Desk: CBS News Main",
-      "Source Stamp: Thu, 24 Dec 2026 13:46:15 -0500"
+      "Source Stamp: Thu, 24 Dec 2026 16:29:35 -0500"
     ],
     "sources": [
       {
         "name": "CBS News Main",
-        "url": "https://www.cbsnews.com/video/megaspeed-to-face-charges-in-singapore/",
+        "url": "https://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/",
         "bias": "CENTER"
       }
     ],
     "id": "story-30"
   },
   {
-    "title": "Trump tells NBC News he won't veto chip export controls bill",
+    "title": "Trump says he will sign chips export control bill",
     "category": "U.S.",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "President Donald Trump told NBC News that, despite his misgivings, he will sign sweeping new export controls into law that Congress unanimously passed this week.",
+      "President Trump says he will sign the chip export bill that sailed through Congress with unanimous votes in both chambers. NBC News Julie Tsirkin reports.",
       "Reporting Desk: NBC News Top Stories",
-      "Source Stamp: Thu, 24 Dec 2026 18:45:53 GMT"
+      "Source Stamp: Thu, 24 Dec 2026 23:52:34 GMT"
     ],
     "sources": [
       {
         "name": "NBC News Top Stories",
-        "url": "https://www.nbcnews.com/now/video/trump-tells-nbc-news-he-won-t-veto-chip-export-controls-bill-275849797917",
+        "url": "https://www.nbcnews.com/nightly-news/video/trump-says-he-will-sign-chips-export-control-bill-275871813800",
         "bias": "CENTER"
       }
     ],
     "id": "story-31"
   },
   {
-    "title": "Deadly holiday storm hits East Coast after pummeling Midwest",
+    "title": "Winter storm delays thousands of flights on Christmas Eve",
     "category": "U.S.",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "A powerful storm system brought a wild mix of winter weather from intense snowstorms in Minneapolis to tornadoes in Texas. That system is now taking aim at a massive chunk of the East Coast. NBC’s Sam Brock reports for TODAY.",
+      "With a winter storm packing snow and ice, a Delta plane slid off the taxiway at Minneapolis-Saint Paul International Airport, delaying flights for hours. Adding to the misery, thousands of flights were delayed and hundreds cancelled nationwide, accor...",
       "Reporting Desk: NBC News Top Stories",
-      "Source Stamp: Thu, 24 Dec 2026 13:06:59 GMT"
+      "Source Stamp: Thu, 24 Dec 2026 23:37:14 GMT"
     ],
     "sources": [
       {
         "name": "NBC News Top Stories",
-        "url": "https://www.today.com/video/deadly-holiday-storm-hits-east-coast-after-pummeling-midwest-275834437892",
+        "url": "https://www.nbcnews.com/nightly-news/video/winter-storm-delays-thousands-of-flights-on-christmas-eve-275872837560",
         "bias": "CENTER"
       }
     ],
@@ -660,20 +660,20 @@
     "id": "story-33"
   },
   {
-    "title": "Ukraine and Russia both claim violations to Christmas ceasefire",
+    "title": "Gaza deaths rise under new Israeli government as U.N. warns of dire winter conditions",
     "category": "U.S.",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "A two-day Christmas ceasefire has gone into effect between the Russian and Ukrainian militaries, but both sides are already accusing the other of violating the agreement. NBC News’ Raf Sanchez reports on what Ukraine’s President Zelenskyy is saying a...",
+      "The number of dead in Gaza since new Israeli Prime Minister Gadi Eisenkot took power rose by six overnight into Thursday, the Palestinian Health Ministry said.",
       "Reporting Desk: NBC News Top Stories",
-      "Source Stamp: Thu, 24 Dec 2026 15:29:23 GMT"
+      "Source Stamp: Thu, 24 Dec 2026 14:40:44 GMT"
     ],
     "sources": [
       {
         "name": "NBC News Top Stories",
-        "url": "https://www.nbcnews.com/video/ukraine-and-russia-both-claim-violations-to-christmas-ceasefire-275841093648",
+        "url": "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267",
         "bias": "CENTER"
       }
     ],
@@ -700,26 +700,6 @@
     "id": "story-35"
   },
   {
-    "title": "Watching the NFL and NBA this Christmas weekend? We got you covered",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "The NBA and the NFL will once again duel on Christmas, as both leagues are offering some heavy-hitting matchups to commemorate Santa’s slide down your chimney.",
-      "Reporting Desk: NBC News Top Stories",
-      "Source Stamp: Thu, 24 Dec 2026 11:07:39 GMT"
-    ],
-    "sources": [
-      {
-        "name": "NBC News Top Stories",
-        "url": "https://www.nbcnews.com/sports/nfl/nba-nfl-christmas-packers-bears-knicks-spurs-guide-results-rcna616170",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-36"
-  },
-  {
     "title": "Great Americans: A conversation with iconic singer Darlene Love",
     "category": "U.S.",
     "country": "United States",
@@ -737,7 +717,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-37"
+    "id": "story-36"
   },
   {
     "title": "Jolly and jacked: The protein-maxxing craze comes for holiday treats",
@@ -757,7 +737,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-38"
+    "id": "story-37"
   },
   {
     "title": "‘The Holiday’ Fans Still Flock to UK Town Where Movie Was Set",
@@ -777,7 +757,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-39"
+    "id": "story-38"
   },
   {
     "title": "Thoughtful Ways to Give Back This Holiday Season",
@@ -797,203 +777,223 @@
         "bias": "CENTER"
       }
     ],
+    "id": "story-39"
+  },
+  {
+    "title": "Watching the NFL and NBA this Christmas weekend? We got you covered",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "The NBA and the NFL will once again duel on Christmas, as both leagues are offering some heavy-hitting matchups to commemorate Santa’s slide down your chimney.",
+      "Reporting Desk: NBC News Top Stories",
+      "Source Stamp: Thu, 24 Dec 2026 11:07:39 GMT"
+    ],
+    "sources": [
+      {
+        "name": "NBC News Top Stories",
+        "url": "https://www.nbcnews.com/sports/nfl/nba-nfl-christmas-packers-bears-knicks-spurs-guide-results-rcna616170",
+        "bias": "CENTER"
+      }
+    ],
     "id": "story-40"
   },
   {
-    "title": "Trump says US will ‘figure out’ in next few weeks whether to take military action against Cuba: Report",
+    "title": "Trump signs documents imposing 100 percent tariff on anthracite coal",
     "category": "Governance",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "President Trump on Thursday said that the U.S. will review whether it will take military action in Cuba and will “figure it out” within a few weeks, NBC News reported.&#160; “We don’t know, but over the next couple of weeks we’ll figure it out,” Trum...",
+      "President Trump announced Thursday night that he has signed the documents to approve a 100 percent tariff on the imports of a type of coal used in steelmaking. Trump initially announced the decision to impose the tariffs on anthracite coal imports Mo...",
       "Reporting Desk: The Hill",
-      "Source Stamp: Thu, 24 Dec 2026 20:26:50 +0000"
+      "Source Stamp: Fri, 25 Dec 2026 00:38:42 +0000"
     ],
     "sources": [
       {
         "name": "The Hill",
-        "url": "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/",
+        "url": "https://thehill.com/policy/energy-environment/6301977-trump-signs-anthracite-coal-tariffs/",
         "bias": "CENTER"
       }
     ],
     "id": "story-41"
   },
   {
-    "title": "Stephen A. Smith warns Democrats against political arrogance after midterm wins",
+    "title": "Musk blasts House Democrat as ‘traitor to the United States’ over Starlink probe",
     "category": "Governance",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Sports and political commentator Stephen A. Smith described Democrats&#8217; sweeping midterm election victories as “one of the worst things that happened,” saying Thursday he believes the big wins may give the party a false sense of confidence going...",
+      "Tech billionaire Elon Musk took aim at Rep. Jimmy Panetta (D-Calif.) on Thursday over a letter the lawmaker sent calling for an investigation into SpaceX&#8217;s admission to throttling the Ukrainian military’s access to Starlink. “First of all, you ...",
       "Reporting Desk: The Hill",
-      "Source Stamp: Thu, 24 Dec 2026 20:12:06 +0000"
+      "Source Stamp: Fri, 25 Dec 2026 00:16:06 +0000"
     ],
     "sources": [
       {
         "name": "The Hill",
-        "url": "https://thehill.com/homenews/campaign/6301654-stephen-a-smith-democrats-midterms-arrogance/",
+        "url": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/",
         "bias": "CENTER"
       }
     ],
     "id": "story-42"
   },
   {
-    "title": "Andy Kim says he’s ‘barely holding it together’ after father’s Alzheimer’s diagnosis",
+    "title": "Trump says he’ll sign chip export bill, but ‘details’ are up to him",
     "category": "Governance",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Sen. Andy Kim (D-N.J.) expressed in a new interview that he was “barely holding it together” following his father’s Alzheimer’s diagnosis last year amid his push to lower healthcare costs for struggling families.&#160; “It’s hard every day to just tr...",
+      "President Trump confirmed Thursday he plans to sign the chip export control bills into law but suggested their implementation would be up to him. “I&#8217;ve seen it. It was just delivered, but I&#8217;ll be reading it tonight,” Trump told reporters ...",
       "Reporting Desk: The Hill",
-      "Source Stamp: Thu, 24 Dec 2026 20:04:46 +0000"
+      "Source Stamp: Thu, 24 Dec 2026 23:41:23 +0000"
     ],
     "sources": [
       {
         "name": "The Hill",
-        "url": "https://thehill.com/homenews/senate/6301669-andy-kim-father-diagnosis-healthcare/",
+        "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
         "bias": "CENTER"
       }
     ],
     "id": "story-43"
   },
   {
-    "title": "Pentagon names director of its new Office of Religious Affairs",
+    "title": "OpenAI resuming internal use of AI model that planned wedding",
     "category": "Governance",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Defense Secretary Pete Hegseth on Thursday named the first head of its Office of Religious Affairs (ORA), a new military department announced in late September.&#160; Ryan Higgins, a senior adviser to Hegseth, will now oversee the U.S. military’s “fa...",
+      "OpenAI announced it would resume its internal use of an AI model that unexpectedly pursued its own goals during an experiment last week, including planning a virtual group wedding, the company reported. “Based on our analyses, we believe that the sec...",
       "Reporting Desk: The Hill",
-      "Source Stamp: Thu, 24 Dec 2026 19:33:30 +0000"
+      "Source Stamp: Thu, 24 Dec 2026 23:08:08 +0000"
     ],
     "sources": [
       {
         "name": "The Hill",
-        "url": "https://thehill.com/policy/defense/6301643-ryan-higgins-military-religious-affairs/",
+        "url": "https://thehill.com/policy/technology/6301891-openai-resumes-ai-model-use/",
         "bias": "CENTER"
       }
     ],
     "id": "story-44"
   },
   {
-    "title": "Jeffries speaks with Israel’s Eisenkot following criticism of weapons transfers",
+    "title": "Energy Department proposes rule on Trump’s foreign-made grid equipment restrictions",
     "category": "Governance",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Incoming Speaker Hakeem Jeffries (D-N.Y.) held his first phone call with new Israeli Prime Minister Gadi Eisenkot on Thursday morning, a spokesperson for Jeffries told The Hill. The call comes after Jeffries issued a statement last week slamming the ...",
+      "The Energy Department this week outlined how it could&#160;implement President Trump&#8217;s late August executive order barring some foreign-made equipment from use on the U.S. electric grid. Trump&#8217;s mandate restricted the installation of fore...",
       "Reporting Desk: The Hill",
-      "Source Stamp: Thu, 24 Dec 2026 19:05:29 +0000"
+      "Source Stamp: Thu, 24 Dec 2026 23:07:26 +0000"
     ],
     "sources": [
       {
         "name": "The Hill",
-        "url": "https://thehill.com/homenews/house/6301609-jeffries-slams-trump-weapons-transfer/",
+        "url": "https://thehill.com/policy/energy-environment/6301877-trump-foreign-electrical-grid-equipment-rule/",
         "bias": "CENTER"
       }
     ],
     "id": "story-45"
   },
   {
-    "title": "Comer wishes Trump had focused on Cuba before Iran",
+    "title": "Trump, first lady field NORAD Santa Tracker calls from Mar-a-Lago",
     "category": "Governance",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "House Oversight and Government Reform Committee Chair James Comer (R-Ky.) said Thursday he wishes President Trump would have focused on intervention in Cuba before targeting Iran, comments that came as the Pentagon weighs taking military action again...",
+      "President Trump and first lady Melania Trump helped children get into the holiday spirit Thursday by fielding calls from kids wondering when Santa Claus will stop by their town. Trump and the first lady took calls from kids for the North American Aer...",
       "Reporting Desk: The Hill",
-      "Source Stamp: Thu, 24 Dec 2026 18:58:44 +0000"
+      "Source Stamp: Thu, 24 Dec 2026 22:56:59 +0000"
     ],
     "sources": [
       {
         "name": "The Hill",
-        "url": "https://thehill.com/homenews/house/6301560-comer-wishes-trump-prioritized-cuba/",
+        "url": "https://thehill.com/homenews/administration/6301880-trump-melania-santa-tracker-calls/",
         "bias": "CENTER"
       }
     ],
     "id": "story-46"
   },
   {
-    "title": "Mullin: ‘What happens in Congress doesn’t make any difference to us’",
+    "title": "Newsom taps outgoing Rep. Mike Thompson for California gambling commission",
     "category": "Governance",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Homeland Security Secretary Markwayne Mullin said Thursday that the Department of Homeland Security (DHS) would push on with immigration enforcement despite criticism from congressional Democrats, some of whom have vowed to rein in the Trump administ...",
+      "California Gov. Gavin Newsom (D) has appointed outgoing Rep. Mike Thompson (D-Calif.) to the state’s Gambling Control Commission. Thompson, a 14-term incumbent who has represented the district since 1999, was ousted in November by fellow Democrat Eri...",
       "Reporting Desk: The Hill",
-      "Source Stamp: Thu, 24 Dec 2026 18:34:45 +0000"
+      "Source Stamp: Thu, 24 Dec 2026 22:03:23 +0000"
     ],
     "sources": [
       {
         "name": "The Hill",
-        "url": "https://thehill.com/homenews/administration/6301573-mullin-dhs-immigration-enforcement/",
+        "url": "https://thehill.com/homenews/state-watch/6301818-newsom-appoints-mike-thompson/",
         "bias": "CENTER"
       }
     ],
     "id": "story-47"
   },
   {
-    "title": "Trump says he will sign export control bill despite reservations",
+    "title": "Rove dismisses McEntee’s TPUSA appearance, 2028 buzz as ‘performance politics’",
     "category": "Governance",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "President Trump said Thursday he would sign the chip export package into law, despite previously expressing reservations about the legislation. “I think it’s a bill that can cause lots of problems but I’m going to sign it,” Trump told NBC News in a p...",
+      "Republican strategist Karl Rove dismissed the 2028 presidential buzz surrounding former White House aide John McEntee as “performance politics” as many look to McEntee as a potential GOP dark-horse candidate in the next election cycle.  “Look, this i...",
       "Reporting Desk: The Hill",
-      "Source Stamp: Thu, 24 Dec 2026 18:27:49 +0000"
+      "Source Stamp: Thu, 24 Dec 2026 22:01:17 +0000"
     ],
     "sources": [
       {
         "name": "The Hill",
-        "url": "https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation/",
+        "url": "https://thehill.com/homenews/campaign/6301817-rove-dismisses-mcentee-presidential-rumors/",
         "bias": "CENTER"
       }
     ],
     "id": "story-48"
   },
   {
-    "title": "America is investing in newborns. Why are mothers still left without paid leave?",
+    "title": "Arkansas attorneys sue to halt suspensions in wake of bar exam scandal",
     "category": "Governance",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "As the federal government introduces the Trump Accounts program to help children build wealth, experts argue that the U.S. should also implement a national paid maternity leave program to support families' immediate financial needs.",
+      "A group of licensed Arkansas attorneys, who say they were inadvertently caught up in a bar exam score manipulation scandal, are suing the state Supreme Court in a bid to halt their impending suspensions.   Nine attorneys asked a federal judge in a cl...",
       "Reporting Desk: The Hill",
-      "Source Stamp: Thu, 24 Dec 2026 18:00:00 +0000"
+      "Source Stamp: Thu, 24 Dec 2026 21:36:19 +0000"
     ],
     "sources": [
       {
         "name": "The Hill",
-        "url": "https://thehill.com/opinion/finance/6299823-national-paid-family-medical-leave/",
+        "url": "https://thehill.com/regulation/court-battles/6301776-attorneys-challenge-arkansas-bar-suspensions/",
         "bias": "CENTER"
       }
     ],
     "id": "story-49"
   },
   {
-    "title": "Hillary Clinton: Motorcade ‘forgot Chelsea’ at Kremlin like Christmas favorite ‘Home Alone’",
+    "title": "Kansas City mayor says he’ll decide on Missouri statewide run in next few months",
     "category": "Governance",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Former Secretary of State Hillary Clinton recalled an incident from when she was first lady where her daughter Chelsea was left at the Kremlin while talking about how &#8220;Home Alone&#8221; is her favorite Christmas movie. “I like &#8216;Home Alone...",
+      "Kansas City, Mo., Mayor Quinton Lucas (D) said he will decide in the coming months on whether to seek higher office, eyeing the chance to take one of the state&#8217;s Republican-held Senate seats or governor&#8217;s mansion in 2028. Lucas pointed to...",
       "Reporting Desk: The Hill",
-      "Source Stamp: Thu, 24 Dec 2026 17:32:15 +0000"
+      "Source Stamp: Thu, 24 Dec 2026 21:18:41 +0000"
     ],
     "sources": [
       {
         "name": "The Hill",
-        "url": "https://thehill.com/blogs/in-the-know/6301476-clinton-chelsea-kremlin-home-alone/",
+        "url": "https://thehill.com/homenews/campaign/6301709-quinton-lucas-missouri-governor-senate-run/",
         "bias": "CENTER"
       }
     ],
@@ -1160,26 +1160,6 @@
     "id": "story-58"
   },
   {
-    "title": "L.A. fashion billionaire wants to give a downtown district a new look",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "A Los Angeles fashion billionaire has ambitious plans for a downtown makeover.",
-      "Reporting Desk: Los Angeles Times",
-      "Source Stamp: Tue, 22 Dec 2026 11:00:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Los Angeles Times",
-        "url": "https://www.latimes.com/business/story/2026-12-22/la-fashion-billionaire-wants-to-give-downtown-district-new-look",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-59"
-  },
-  {
     "title": "After midterm rout, some Republicans weigh whether GOP can win in 2028",
     "category": "U.S.",
     "country": "United States",
@@ -1197,16 +1177,36 @@
         "bias": "LEFT"
       }
     ],
+    "id": "story-59"
+  },
+  {
+    "title": "L.A. fashion billionaire wants to give a downtown district a new look",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "A Los Angeles fashion billionaire has ambitious plans for a downtown makeover.",
+      "Reporting Desk: Los Angeles Times",
+      "Source Stamp: Tue, 22 Dec 2026 11:00:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Los Angeles Times",
+        "url": "https://www.latimes.com/business/story/2026-12-22/la-fashion-billionaire-wants-to-give-downtown-district-new-look",
+        "bias": "LEFT"
+      }
+    ],
     "id": "story-60"
   },
   {
-    "title": "Ukraine, allies call for longer ceasefire as citizens make the most of Christmas calm",
+    "title": "Ukraine, allies call for longer ceasefire as citizens make the most of temporary calm",
     "category": "World",
     "country": "Canada",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Russia and Ukraine accuse each other of violating temporary truce",
+      "Russia and Ukraine accuse each other of violating truce",
       "Reporting Desk: Globe and Mail",
       "Source Stamp: Thu, 24 Dec 2026 11:25:49 +0000"
     ],
@@ -1220,44 +1220,24 @@
     "id": "story-61"
   },
   {
-    "title": "Trump to sign AI chip crackdown bill despite retaliation threats from China",
+    "title": "SpaceX says it imposed satellite internet restrictions on Ukraine over use of drones",
     "category": "World",
     "country": "Canada",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Chinese government is considering broad new exports of rare earths if the legislation becomes law",
+      "Musk’s company says Kyiv never had permission to use the crucial Starlink and military-grade Starshield services for drone warfare",
       "Reporting Desk: Globe and Mail",
-      "Source Stamp: Thu, 24 Dec 2026 19:26:06 +0000"
+      "Source Stamp: Thu, 24 Dec 2026 11:37:33 +0000"
     ],
     "sources": [
       {
         "name": "Globe and Mail",
-        "url": "https://www.theglobeandmail.com/world/article-trump-to-sign-ai-chip-crackdown-bill/",
+        "url": "https://www.theglobeandmail.com/world/article-spacex-ukraine-starlink-satellite-speed-restrictions-drone/",
         "bias": "CENTER"
       }
     ],
     "id": "story-62"
-  },
-  {
-    "title": "Storms lead to cancelled flights, dangerous roads for U.S. travelers on Christmas Eve",
-    "category": "World",
-    "country": "Canada",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "On Wednesday, the busiest travel day, more than 10,000 flights were delayed and 400 were cancelled across the country",
-      "Reporting Desk: Globe and Mail",
-      "Source Stamp: Thu, 24 Dec 2026 11:52:07 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Globe and Mail",
-        "url": "https://www.theglobeandmail.com/world/article-us-weather-christmas-travel-flight-delays-rain-snow/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-63"
   },
   {
     "title": "Thousands gather for Christmas in Bethlehem with cautious hope that the worst fighting in Gaza is over",
@@ -1277,7 +1257,67 @@
         "bias": "CENTER"
       }
     ],
+    "id": "story-63"
+  },
+  {
+    "title": "Thousands gather for Christmas in Bethlehem with cautious hope worst fighting in Gaza is over",
+    "category": "World",
+    "country": "Canada",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Thousands of people gathered in Bethlehem’s Manger Square for Christmas Eve celebrations on Thursday. The crowds were lifting spirits in Jesus' birthplace as it struggles to rebound from years of wars and conflict.",
+      "Reporting Desk: Globe and Mail",
+      "Source Stamp: Thu, 24 Dec 2026 21:11:46 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Globe and Mail",
+        "url": "https://www.theglobeandmail.com/world/video-thousands-gather-for-christmas-in-bethlehem-with-cautious-hope-worst/",
+        "bias": "CENTER"
+      }
+    ],
     "id": "story-64"
+  },
+  {
+    "title": "Storms lead to cancelled flights, dangerous roads for U.S. travellers on Christmas Eve",
+    "category": "World",
+    "country": "Canada",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "On Wednesday, the busiest travel day, more than 10,000 flights were delayed and 400 were cancelled across the country",
+      "Reporting Desk: Globe and Mail",
+      "Source Stamp: Thu, 24 Dec 2026 11:52:07 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Globe and Mail",
+        "url": "https://www.theglobeandmail.com/world/article-us-weather-christmas-travel-flight-delays-rain-snow/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-65"
+  },
+  {
+    "title": "Trump to sign AI chip crackdown bill despite retaliation threats from China",
+    "category": "World",
+    "country": "Canada",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Chinese government is considering broad new exports of rare earths if the legislation becomes law",
+      "Reporting Desk: Globe and Mail",
+      "Source Stamp: Thu, 24 Dec 2026 19:26:06 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Globe and Mail",
+        "url": "https://www.theglobeandmail.com/world/article-trump-to-sign-ai-chip-crackdown-bill/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-66"
   },
   {
     "title": "Rumours of potential U.S. military action rattle Cuba",
@@ -1297,7 +1337,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-65"
+    "id": "story-67"
   },
   {
     "title": "Harvey Goldsmith, British music promoter behind Live Aid concert, dies at 80",
@@ -1317,7 +1357,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-66"
+    "id": "story-68"
   },
   {
     "title": "OpenAI to resume internal use of AI model after its agents pursued own goals, planned wedding",
@@ -1337,7 +1377,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-67"
+    "id": "story-69"
   },
   {
     "title": "Kyiv metro rings with Christmas carols as Ukrainians hope truce holds",
@@ -1357,247 +1397,407 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-68"
-  },
-  {
-    "title": "SpaceX says it imposed satellite speed restrictions in Ukraine over drone warfare use",
-    "category": "World",
-    "country": "Canada",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Musk’s company says Kyiv never had permission to use the crucial Starlink and military-grade Starshield services for drone warfare",
-      "Reporting Desk: Globe and Mail",
-      "Source Stamp: Thu, 24 Dec 2026 11:37:33 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Globe and Mail",
-        "url": "https://www.theglobeandmail.com/world/article-spacex-ukraine-starlink-satellite-speed-restrictions-drone/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-69"
-  },
-  {
-    "title": "Russia hits building housing Canadian diplomatic staff in deadly attack on Kyiv",
-    "category": "World",
-    "country": "Canada",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "All government workers are safe and accounted for, but the large-scale attack left eight dead across the city",
-      "Reporting Desk: Globe and Mail",
-      "Source Stamp: Wed, 23 Dec 2026 23:19:26 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Globe and Mail",
-        "url": "https://www.theglobeandmail.com/world/article-russia-drone-attack-building-housing-canadian-diplomatic-staff-kyiv/",
-        "bias": "CENTER"
-      }
-    ],
     "id": "story-70"
   },
   {
-    "title": "Flu, COVID-19 ‘starting to both peak’ in Canada. What are the risks?",
+    "title": "No running water for Christmas as B.C. community awaits repairs",
     "category": "World",
     "country": "Canada",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "'I think what's really unusual this year is we're seeing a rise in COVID and influenza roughly at the same time now starting to both peak across the country,' said one expert.",
+      "The community is serviced by a private water utility, Bonnevier Water, which told customers in an email on Thursday that repairs are tentatively scheduled for Jan. 4 or 5.",
       "Reporting Desk: Global News Canada",
-      "Source Stamp: Thu, 24 Dec 2026 19:41:58 +0000"
+      "Source Stamp: Fri, 25 Dec 2026 00:41:05 +0000"
     ],
     "sources": [
       {
         "name": "Global News Canada",
-        "url": "https://globalnews.ca/news/12206158/flu-covid-risks-holidays-2026/",
+        "url": "https://globalnews.ca/news/12206385/no-running-water-christmas-bc-community-repairs/",
         "bias": "CENTER"
       }
     ],
     "id": "story-71"
   },
   {
-    "title": "Canada’s budget deficit fell 40% from a year ago to $11B: finance ministry",
+    "title": "Moe says no early election planned as Sask. Party starts lining up candidates",
     "category": "World",
     "country": "Canada",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Canada recorded a lower budget deficit for the first seven months of the 2026/27 fiscal year compared to a year ago, the federal finance ministry said on Thursday.",
+      "In a year-end interview with Global News' Vanessa Tiberio, Moe says his party is preparing early to gather support from all parts of the province ahead of the fall 2028 election.",
       "Reporting Desk: Global News Canada",
-      "Source Stamp: Thu, 24 Dec 2026 19:34:15 +0000"
+      "Source Stamp: Fri, 25 Dec 2026 00:12:58 +0000"
     ],
     "sources": [
       {
         "name": "Global News Canada",
-        "url": "https://globalnews.ca/news/12206210/budget-deficit-october-2026/",
+        "url": "https://globalnews.ca/news/12202810/moe-says-no-early-election-planned-as-sask-party-starts-lining-up-candidates/",
         "bias": "CENTER"
       }
     ],
     "id": "story-72"
   },
   {
-    "title": "Heavy snow prompts Christmas Eve travel warnings on B.C. highways",
+    "title": "Rideau Canal, Ontario rinks face new challenges with warmer winter",
     "category": "World",
     "country": "Canada",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Environment Canada has issued an orange snowfall warning is in effect for the Coquihalla Highway, Highway 3 and Manning-Skagit Valley.",
+      "Ontario’s outdoor ice rinks are facing new challenges as a warmer fall and later start to winter conditions in parts of the province make below-freezing temperatures more rare",
       "Reporting Desk: Global News Canada",
-      "Source Stamp: Thu, 24 Dec 2026 19:09:38 +0000"
+      "Source Stamp: Thu, 24 Dec 2026 23:29:40 +0000"
     ],
     "sources": [
       {
         "name": "Global News Canada",
-        "url": "https://globalnews.ca/news/12206058/heavy-snow-christmas-eve-travel-warnings-bc-highways/",
+        "url": "https://globalnews.ca/news/12206442/ice-rinks-warmer-winters/",
         "bias": "CENTER"
       }
     ],
     "id": "story-73"
   },
   {
-    "title": "Pregnant reality TV star blind in left eye after NYC subway powder attack",
+    "title": "High wind, heavy rain prompt weather alert across southern Ontario",
     "category": "World",
     "country": "Canada",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Police told Global News that a second victim said that an 'unknown individual followed her, made statements, and then threw powder on the victim.'",
+      "The weather agency has the entire southern Ontario region — from Windsor to Ottawa and up into cottage country — under a special weather statement Thursday.",
       "Reporting Desk: Global News Canada",
-      "Source Stamp: Thu, 24 Dec 2026 19:07:43 +0000"
+      "Source Stamp: Thu, 24 Dec 2026 23:20:55 +0000"
     ],
     "sources": [
       {
         "name": "Global News Canada",
-        "url": "https://globalnews.ca/news/12205850/pregnant-reality-tv-star-jade-chan-blind-in-eye-nyc-subway-powder-attack/",
+        "url": "https://globalnews.ca/news/12206438/high-wind-heavy-rain-prompt-weather-alert-across-southern-ontario/",
         "bias": "CENTER"
       }
     ],
     "id": "story-74"
   },
   {
-    "title": "Amazon Canada’s early Boxing Day deals are live: These are the deals worth checking out",
+    "title": "Woman dead, man seriously injured in downtown Toronto collision: Police",
     "category": "World",
     "country": "Canada",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Shop Amazon's early Boxing Day deals on tech, beauty and home essentials, including Ray-Ban Meta smart glasses, Biodance skincare and Crock-Pot favourites.",
+      "Police allege two pedestrians, a man and a woman, were struck by a white Hyundai while they were crossing Queen Street West.",
       "Reporting Desk: Global News Canada",
-      "Source Stamp: Thu, 24 Dec 2026 19:00:43 +0000"
+      "Source Stamp: Thu, 24 Dec 2026 23:15:26 +0000"
     ],
     "sources": [
       {
         "name": "Global News Canada",
-        "url": "https://globalnews.ca/the-curator/12185761/amazon-boxing-day-deals-2026/",
+        "url": "https://globalnews.ca/news/12206431/woman-dead-man-injured-toronto-collision/",
         "bias": "CENTER"
       }
     ],
     "id": "story-75"
   },
   {
-    "title": "Trump to sign bill limiting AI chips for China despite retaliation threat",
+    "title": "Montreal landlord sues Airbnb for $22M over fire that killed seven",
     "category": "World",
     "country": "Canada",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "On Wednesday, Reuters reported that China was considering broad new restrictions on exports of rare earths, including a possible outright ban, ‌if the ⁠legislation became law.",
+      "The landlord himself is facing manslaughter and criminal negligence charges as well as civil lawsuits in connection with the fire.",
       "Reporting Desk: Global News Canada",
-      "Source Stamp: Thu, 24 Dec 2026 18:54:12 +0000"
+      "Source Stamp: Thu, 24 Dec 2026 23:10:10 +0000"
     ],
     "sources": [
       {
         "name": "Global News Canada",
-        "url": "https://globalnews.ca/news/12206132/trump-ai-chips-china/",
+        "url": "https://globalnews.ca/news/12206423/montreal-landlord-sues-airbnb-over-fatal-fire/",
         "bias": "CENTER"
       }
     ],
     "id": "story-76"
   },
   {
-    "title": "Wall Street closed positive ahead of Christmas break on trade optimism",
+    "title": "More than 38,000 without power as high winds, heavy rain rip across Quebec",
     "category": "World",
     "country": "Canada",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "The U.S. stock market rose Thursday to the finish of a second straight winning week, and the market will remain closed on Friday for Christmas.",
+      "The utility operator said power outages are currently affecting several areas of the province as high winds have caused trees and branches to fall on power lines.",
       "Reporting Desk: Global News Canada",
-      "Source Stamp: Thu, 24 Dec 2026 18:52:28 +0000"
+      "Source Stamp: Thu, 24 Dec 2026 23:04:07 +0000"
     ],
     "sources": [
       {
         "name": "Global News Canada",
-        "url": "https://globalnews.ca/news/12206125/stock-markets-wall-street-christmas/",
+        "url": "https://globalnews.ca/news/12206396/quebec-christmas-eve-power-outage/",
         "bias": "CENTER"
       }
     ],
     "id": "story-77"
   },
   {
-    "title": "OpenAI’s Altman says AI has reached ‘urgent moment,’ needs more oversight",
+    "title": "Indigenous children in B.C. face greater barriers to autism services: SFU study",
     "category": "World",
     "country": "Canada",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "OpenAI CEO Sam Altman called for more government oversight of the AI industry, writing in a social media post that the technology can now outperform humans in some key areas.",
+      "In some remote communities in British Columbia, the study found that the nearest autism service provider is more than 10 hours away.",
       "Reporting Desk: Global News Canada",
-      "Source Stamp: Thu, 24 Dec 2026 17:40:09 +0000"
+      "Source Stamp: Thu, 24 Dec 2026 22:11:27 +0000"
     ],
     "sources": [
       {
         "name": "Global News Canada",
-        "url": "https://globalnews.ca/news/12205966/openai-sam-altman-artificial-intelligence/",
+        "url": "https://globalnews.ca/news/12206337/bc-indigenous-children-greater-barriers-autism-services-sfu-study/",
         "bias": "CENTER"
       }
     ],
     "id": "story-78"
   },
   {
-    "title": "Santa tracker 2026: How to follow Saint Nick’s sleigh around the world",
+    "title": "Canadian doctors release new guidelines for prevention of long COVID",
     "category": "World",
     "country": "Canada",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "In most countries, Santa Claus arrives between 9 p.m. local time and midnight. If children are awake when he arrives, Santa moves to another house, NORAD says.",
+      "The recommendations outline ways to avoid initial covid infection to prevent the escalation of post-COVID-19 condition, or long COVID.",
       "Reporting Desk: Global News Canada",
-      "Source Stamp: Thu, 24 Dec 2026 17:23:10 +0000"
+      "Source Stamp: Thu, 24 Dec 2026 22:05:05 +0000"
     ],
     "sources": [
       {
         "name": "Global News Canada",
-        "url": "https://globalnews.ca/news/12205870/santa-tracker-2026/",
+        "url": "https://globalnews.ca/news/12206348/long-covid-guidelines-cmaj/",
         "bias": "CENTER"
       }
     ],
     "id": "story-79"
   },
   {
-    "title": "Will a ‘Santa Claus rally’ give a boost to the stock markets this year?",
+    "title": "New St. Paul’s Hospital to let parents stay overnight with babies in NICU",
     "category": "World",
     "country": "Canada",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "A  'Santa Claus rally' is typically seen in the five final trading days of the year and the first two of the new year, and could be starting Thursday.",
+      "Now, like most hospitals across the country, the St. Paul's NICU is a single room that allows parents to visit, but not stay overnight.",
       "Reporting Desk: Global News Canada",
-      "Source Stamp: Thu, 24 Dec 2026 16:36:42 +0000"
+      "Source Stamp: Thu, 24 Dec 2026 21:42:03 +0000"
     ],
     "sources": [
       {
         "name": "Global News Canada",
-        "url": "https://globalnews.ca/news/12205619/santa-claus-rally-2026/",
+        "url": "https://globalnews.ca/news/12206243/new-st-pauls-hospital-parents-stay-overnight-babies-nicu/",
         "bias": "CENTER"
       }
     ],
     "id": "story-80"
+  },
+  {
+    "title": "Ontario adds vaginal cream to drug plan after Pfizer discontinues product in Canada",
+    "category": "U.S.",
+    "country": "Canada",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "Ontario says it will temporarily extend drug coverage to a hormone-replacement vaginal cream after the previous one it covered was discontinued.",
+      "Reporting Desk: Toronto Star",
+      "Source Stamp: Thu, 24 Dec 2026 16:56:45 -0500"
+    ],
+    "sources": [
+      {
+        "name": "Toronto Star",
+        "url": "https://www.thestar.com/news/canada/ontario-adds-vaginal-cream-to-drug-plan-after-pfizer-discontinues-product-in-canada/article_49543fa5-24eb-5772-8885-a33dced43e9b.html",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-81"
+  },
+  {
+    "title": "Canada issues record fines for temporary foreign worker abuses",
+    "category": "U.S.",
+    "country": "Canada",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "It's a 71 per cent increase in fines to non-compliant employers in the previous year. Collecting it is another matter.",
+      "Reporting Desk: Toronto Star",
+      "Source Stamp: Thu, 24 Dec 2026 16:42:00 -0500"
+    ],
+    "sources": [
+      {
+        "name": "Toronto Star",
+        "url": "https://www.thestar.com/news/canada/canada-issues-record-fines-for-temporary-foreign-worker-abuses/article_a901173c-5c64-42c7-a602-949f29a9bb7c.html",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-82"
+  },
+  {
+    "title": "Cubans find little to celebrate this holiday season as hardships mount with sanctions and blockade",
+    "category": "U.S.",
+    "country": "Canada",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "HAVANA (AP) — Cuban retiree Lino Ruiz prefers to face his country’s year-end shortages with humor: He joked that he would replace the traditional holiday roast pork with vegetables.",
+      "Reporting Desk: Toronto Star",
+      "Source Stamp: Thu, 24 Dec 2026 16:36:38 -0500"
+    ],
+    "sources": [
+      {
+        "name": "Toronto Star",
+        "url": "https://www.thestar.com/news/world/americas/cubans-find-little-to-celebrate-this-holiday-season-as-hardships-mount-with-sanctions-and-blockade/article_47da0ce6-59c4-529f-96ec-fcd07ac38df0.html",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-83"
+  },
+  {
+    "title": "A judge orders ICE to restore detainee locations after immigrants 'disappeared' from online tracker",
+    "category": "U.S.",
+    "country": "Canada",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "U.S. Immigration and Customs Enforcement will be forced to reveal where it is holding thousands of detainees who are subject to final deportation orders, a judge ruled Thursday, after the federal agency abruptly stopped reporting where the immigrants...",
+      "Reporting Desk: Toronto Star",
+      "Source Stamp: Thu, 24 Dec 2026 16:36:39 -0500"
+    ],
+    "sources": [
+      {
+        "name": "Toronto Star",
+        "url": "https://www.thestar.com/news/world/united-states/a-judge-orders-ice-to-restore-detainee-locations-after-immigrants-disappeared-from-online-tracker/article_86e820d5-c57b-5782-a937-7ecde83f1f84.html",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-84"
+  },
+  {
+    "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips",
+    "category": "U.S.",
+    "country": "Canada",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "Trump told NBC News in a telephone interview that the bill, which Congress unanimously passed earlier this week, “can cause lots of problems\" but added, 'I'm going to sign it.'",
+      "Reporting Desk: Toronto Star",
+      "Source Stamp: Thu, 24 Dec 2026 16:12:00 -0500"
+    ],
+    "sources": [
+      {
+        "name": "Toronto Star",
+        "url": "https://www.thestar.com/news/world/united-states/trump-says-he-will-sign-a-bill-curbing-china-s-access-to-advanced-us-computing-chips/article_82f1bd3d-57eb-5772-91e4-52fa51c7b893.html",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-85"
+  },
+  {
+    "title": "US wildlife officials were left in the dark when Trump upended an endangered species law",
+    "category": "U.S.",
+    "country": "Canada",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "BILLINGS, Mont. (AP) — One of the biggest changes to the Endangered Species Act in its 53-year history surprised wildlife professionals charged with overseeing the landmark environmental law when it arrived, already drafted, from Trump administration...",
+      "Reporting Desk: Toronto Star",
+      "Source Stamp: Thu, 24 Dec 2026 15:54:35 -0500"
+    ],
+    "sources": [
+      {
+        "name": "Toronto Star",
+        "url": "https://www.thestar.com/news/world/united-states/us-wildlife-officials-were-left-in-the-dark-when-trump-upended-an-endangered-species-law/article_4debe620-5f0d-5577-810d-6033843047d6.html",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-86"
+  },
+  {
+    "title": "Family seeks answers after Oregon police officer fatally shoots a young woman",
+    "category": "U.S.",
+    "country": "Canada",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "NEW YORK (AP) — Over a week after a 26-year-old woman traveling to see her family for Christmas was shot and killed by a police officer outside a grocery store in rural Oregon, her relatives say details about the shooting…",
+      "Reporting Desk: Toronto Star",
+      "Source Stamp: Thu, 24 Dec 2026 15:50:11 -0500"
+    ],
+    "sources": [
+      {
+        "name": "Toronto Star",
+        "url": "https://www.thestar.com/news/world/united-states/family-seeks-answers-after-oregon-police-officer-fatally-shoots-a-young-woman/article_64e31ce8-9692-53e2-8a47-f8f13b87b1f4.html",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-87"
+  },
+  {
+    "title": "Suspect found dead after police sergeant shot at a home in North Carolina",
+    "category": "U.S.",
+    "country": "Canada",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "DAVIDSON, N.C. (AP) — A police sergeant was shot Thursday at the start of an hourslong showdown at a Davidson home with a suspect who was later found dead.",
+      "Reporting Desk: Toronto Star",
+      "Source Stamp: Thu, 24 Dec 2026 15:38:04 -0500"
+    ],
+    "sources": [
+      {
+        "name": "Toronto Star",
+        "url": "https://www.thestar.com/news/world/united-states/police-officer-shot-responding-to-an-emergency-at-a-home-in-davidson-north-carolina/article_ae6c636a-7e17-5cca-b75d-4c6da9c7a083.html",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-88"
+  },
+  {
+    "title": "Where auto thefts in Scarborough were reported this week",
+    "category": "U.S.",
+    "country": "Canada",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "There were 17 vehicles reported stolen in the district from Dec. 17 to Dec. 23",
+      "Reporting Desk: Toronto Star",
+      "Source Stamp: Thu, 24 Dec 2026 15:34:33 -0500"
+    ],
+    "sources": [
+      {
+        "name": "Toronto Star",
+        "url": "https://www.thestar.com/news/gta/local-crime/where-auto-thefts-in-scarborough-were-reported-this-week/article_f230cc0a-6e1d-5e40-9e08-fe3fa5dd57ac.html",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-89"
+  },
+  {
+    "title": "Muddled government messaging leads to Christmas bank run; how large families make it work in Canada; and more",
+    "category": "World",
+    "country": "Canada",
+    "leaning": "RIGHT",
+    "feelGood": false,
+    "keyFacts": [
+      "Catch up on the stories we’re following today",
+      "Reporting Desk: National Post",
+      "Source Stamp: Thu, 24 Dec 2026 17:08:34 -0500"
+    ],
+    "sources": [
+      {
+        "name": "National Post",
+        "url": "https://nationalpost.com/editors-notes/afternoon-front-page-106/",
+        "bias": "RIGHT"
+      }
+    ],
+    "id": "story-90"
   },
   {
     "title": "Premiers upset that Canada’s junior hockey team jerseys won’t feature maple leaf at tournament",
@@ -1617,7 +1817,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-81"
+    "id": "story-91"
   },
   {
     "title": "Are Canadian banks running out of cash? Feds criticized for bank branch panic amid cyberattack warning",
@@ -1637,7 +1837,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-82"
+    "id": "story-92"
   },
   {
     "title": "The future of AI innovation depends on improving people’s lives today",
@@ -1657,7 +1857,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-83"
+    "id": "story-93"
   },
   {
     "title": "Air Canada jet sustains damage after making contact with Air New Zealand aircraft at Vancouver airport",
@@ -1677,7 +1877,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-84"
+    "id": "story-94"
   },
   {
     "title": "In a Netherlands cemetery on Christmas Eve, gratitude for Canadian liberators",
@@ -1697,7 +1897,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-85"
+    "id": "story-95"
   },
   {
     "title": "The sacraments and sacrifice of Pte. William Dal Bianco",
@@ -1717,7 +1917,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-86"
+    "id": "story-96"
   },
   {
     "title": "Rob Breakenridge: How the Liberals accidentally triggered a Christmas bank run",
@@ -1737,7 +1937,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-87"
+    "id": "story-97"
   },
   {
     "title": "Michael Higgins: Governor General becomes a foot soldier in the War on Christmas",
@@ -1757,7 +1957,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-88"
+    "id": "story-98"
   },
   {
     "title": "Meet my 10 kids. The Canadian families who still believe bigger is better",
@@ -1777,27 +1977,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-89"
-  },
-  {
-    "title": "NP View: Merry Christmas, in a nation founded on Christian principles",
-    "category": "World",
-    "country": "Canada",
-    "leaning": "RIGHT",
-    "feelGood": false,
-    "keyFacts": [
-      "Belief in the supremacy of God is embedded in our Constitution",
-      "Reporting Desk: National Post",
-      "Source Stamp: Thu, 24 Dec 2026 06:00:00 -0500"
-    ],
-    "sources": [
-      {
-        "name": "National Post",
-        "url": "https://nationalpost.com/news/np-view-merry-christmas-in-a-nation-founded-on-christian-principles/",
-        "bias": "RIGHT"
-      }
-    ],
-    "id": "story-90"
+    "id": "story-99"
   },
   {
     "title": "How this year's spending compares to previous years and predictions for the future",
@@ -1817,7 +1997,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-91"
+    "id": "story-100"
   },
   {
     "title": "Economist discusses the record spending expected this holiday season",
@@ -1837,7 +2017,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-92"
+    "id": "story-101"
   },
   {
     "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip",
@@ -1857,7 +2037,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-93"
+    "id": "story-102"
   },
   {
     "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
@@ -1877,7 +2057,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-94"
+    "id": "story-103"
   },
   {
     "title": "Buy now, pay later loans being used more and more for groceries",
@@ -1897,7 +2077,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-95"
+    "id": "story-104"
   },
   {
     "title": "How does parental leave affect consumption habits?",
@@ -1917,7 +2097,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-96"
+    "id": "story-105"
   },
   {
     "title": "How is Russia punching above its economic weight?",
@@ -1937,7 +2117,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-97"
+    "id": "story-106"
   },
   {
     "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
@@ -1957,7 +2137,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-98"
+    "id": "story-107"
   },
   {
     "title": "Despite near-record taxpayer subsidies, farmers scrape by",
@@ -1977,7 +2157,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-99"
+    "id": "story-108"
   },
   {
     "title": "Crypto and private equity could come to your 401(k) under new Labor Department rule",
@@ -1997,7 +2177,87 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-100"
+    "id": "story-109"
+  },
+  {
+    "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
+      "Reporting Desk: MarketWatch",
+      "Source Stamp: Thu, 24 Dec 2026 22:15:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-110"
+  },
+  {
+    "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "Reporting Desk: MarketWatch",
+      "Source Stamp: Thu, 24 Dec 2026 21:15:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-111"
+  },
+  {
+    "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
+      "Reporting Desk: MarketWatch",
+      "Source Stamp: Thu, 24 Dec 2026 21:03:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-112"
+  },
+  {
+    "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.",
+      "Reporting Desk: MarketWatch",
+      "Source Stamp: Thu, 24 Dec 2026 21:00:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-113"
   },
   {
     "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
@@ -2017,7 +2277,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-101"
+    "id": "story-114"
   },
   {
     "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
@@ -2037,7 +2297,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-102"
+    "id": "story-115"
   },
   {
     "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
@@ -2057,7 +2317,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-103"
+    "id": "story-116"
   },
   {
     "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
@@ -2077,30 +2337,10 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-104"
+    "id": "story-117"
   },
   {
-    "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
-      "Reporting Desk: MarketWatch",
-      "Source Stamp: Thu, 24 Dec 2026 19:00:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-105"
-  },
-  {
-    "title": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
+    "title": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
     "category": "Economy",
     "country": "United States",
     "leaning": "CENTER",
@@ -2117,7 +2357,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-106"
+    "id": "story-118"
   },
   {
     "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
@@ -2137,67 +2377,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-107"
-  },
-  {
-    "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Here’s Nvidia’s stock action over the past two years, charted alongside key events.",
-      "Reporting Desk: MarketWatch",
-      "Source Stamp: Thu, 24 Dec 2026 18:08:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-108"
-  },
-  {
-    "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
-      "Reporting Desk: MarketWatch",
-      "Source Stamp: Thu, 24 Dec 2026 18:00:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-109"
-  },
-  {
-    "title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "The U.S. retail price for diesel dips amid increases for gasoline and diesel stockpiles.",
-      "Reporting Desk: MarketWatch",
-      "Source Stamp: Thu, 24 Dec 2026 17:59:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-110"
+    "id": "story-119"
   },
   {
     "title": "Trump Tells NBC He Will Soon Sign Chip Export Control Measure - Bloomberg.com",
@@ -2208,7 +2388,7 @@
     "keyFacts": [
       "Trump Tells NBC He Will Soon Sign Chip Export Control Measure&nbsp;&nbsp;Bloomberg.com",
       "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Thu, 24 Dec 2026 18:44:08 GMT"
+      "Source Stamp: Thu, 24 Dec 2026 23:08:16 GMT"
     ],
     "sources": [
       {
@@ -2217,7 +2397,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-111"
+    "id": "story-120"
   },
   {
     "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades - Bloomberg.com",
@@ -2237,7 +2417,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-112"
+    "id": "story-121"
   },
   {
     "title": "Trump Overrides Farm Bill to Expedite Glyphosate Review - Bloomberg.com",
@@ -2248,7 +2428,7 @@
     "keyFacts": [
       "Trump Overrides Farm Bill to Expedite Glyphosate Review&nbsp;&nbsp;Bloomberg.com",
       "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Thu, 24 Dec 2026 16:24:27 GMT"
+      "Source Stamp: Thu, 24 Dec 2026 23:15:26 GMT"
     ],
     "sources": [
       {
@@ -2257,87 +2437,27 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-113"
+    "id": "story-122"
   },
   {
-    "title": "Ukraine Says Frozen Russian Assets Should Fund Its War Needs - Bloomberg.com",
+    "title": "Trader Mercuria Hires Former BP CEO Auchincloss as Chairman - Bloomberg.com",
     "category": "Economy",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Ukraine Says Frozen Russian Assets Should Fund Its War Needs&nbsp;&nbsp;Bloomberg.com",
+      "Trader Mercuria Hires Former BP CEO Auchincloss as Chairman&nbsp;&nbsp;Bloomberg.com",
       "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Thu, 24 Dec 2026 15:31:42 GMT"
+      "Source Stamp: Thu, 24 Dec 2026 17:33:49 GMT"
     ],
     "sources": [
       {
         "name": "Bloomberg Markets",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQk1PTVBmTFJtX2NZSWQtYnFRbTU5Q2ZtS1MwbEJmYl8wZ0xXRUNBbDRIMjJmU1VWazRoSnZtMGVtNXJRbTBVa2o3VEVHV2xwWklwX1ZyMW5vckZGdFNLMFF2aGVHREVoNnNqRjBKUnhkRjFVWG9LUEFLSk4tV01iQzJPUkJLY2ItZzFlWWtaRmJYZkNoSGN3UkFCbzJrYjB6aHZOcnVnSXBlb0ZGWVp3UA?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQjBlenpJSmpKeTU1Z3RrRkkyODB0eEpzbE5hVmQ0QzR6b0hHUjBTMElIekhhSlYwVU5fS2dfUzMzYS1ENmk2VmJoaTRQYm9UeEUzVWY1UGhqSDR1WWMtVUV1TTlEUE1GNEZOcU9RQktDcFlRNlVoUEt3MTVOZERybExhbTNRUDJFSWNoaDVHZUZad2JUQXZwUVdxNFBsei05Yk1GYnNVcVpUUmpuVVdn?oc=5",
         "bias": "CENTER"
       }
     ],
-    "id": "story-114"
-  },
-  {
-    "title": "S&P 500 Notches Back-to-Back Weekly Gains as China Truce Extends - Bloomberg.com",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "S&amp;P 500 Notches Back-to-Back Weekly Gains as China Truce Extends&nbsp;&nbsp;Bloomberg.com",
-      "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Thu, 24 Dec 2026 18:35:32 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Bloomberg Markets",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY2JoYUxrNGZQc01mSjZYdHJidlJPbDh6VkZ2UXVLczNVWnNGX2gxZDEtRVV1aGhnaDVpSUo5LVZVTDJsNWZxUUd3U09Eenl5c2JsR0tRcDBpdkt3QjNfSkFiNVBHakRobUo2N21FaWR0eUhpT1QyeG1EVlR5SWk4TlZIa3hrNXBCVjFYLUF2dTc5emtXV0tSbGhTVjVwU0FhUEVKWlljZ3I5Wl9NLWZzdkV3YUJSdw?oc=5",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-115"
-  },
-  {
-    "title": "NYC Flights Disrupted as Holiday Storm Snarls Northeast Travel - Bloomberg.com",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "NYC Flights Disrupted as Holiday Storm Snarls Northeast Travel&nbsp;&nbsp;Bloomberg.com",
-      "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Thu, 24 Dec 2026 13:29:05 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Bloomberg Markets",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMGJhemV3N1cwRW4xUEk4Q1hIUVQxSGxUMk9Fa2VMOGFsdzFNSUE3cENsVV9ZeTY5b0JUZnJ4X3p2TzdOUTV0VXRHN3JTSEdwbGhMM3NYNWI0ZGxSYlBXUEo0ei1tMmZjd0d2NEpKVnRERi1UYy1rOEtVNDRGeWlLejVMeFd4MW1LM1ExU2ZRa0dVbXgxTjNtVmFmcFJqQzhFOGZ4VXd0QlB3VEVrdUc2QW9CZlo?oc=5",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-116"
-  },
-  {
-    "title": "Meta Smart Glasses Banned in Netherlands on Privacy Concerns - Bloomberg.com",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Meta Smart Glasses Banned in Netherlands on Privacy Concerns&nbsp;&nbsp;Bloomberg.com",
-      "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Thu, 24 Dec 2026 16:12:56 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Bloomberg Markets",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM0J3UnlaWjBDbk02Q3M4RWxRNjJIYzVCcVNkRktBSndmUG5HVExQQU9hb0tPaDAxZmE1akhYQVROWXNxRFQtTGRJXzM0eHhwbThJT3ZxbmRxZEtOUVlYWFljaWpYWGtldGJuVG5tdFZRLXRTVVFsd09KYUV5QlBGTXFCY2RaVl9SUktOUzJTeW1DNkktemhIM0VTUTJMRHVLdVl2VU0tNXdkWHFGdF9rSkdzSGhIVVVsZ2xvLTBsQQ?oc=5",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-117"
+    "id": "story-123"
   },
   {
     "title": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease - Bloomberg.com",
@@ -2357,27 +2477,87 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-118"
+    "id": "story-124"
   },
   {
-    "title": "MUFG Brokerage Sets Higher Revenue Goal on Morgan Stanley Ties - Bloomberg.com",
+    "title": "Meta Smart Glasses Banned in Netherlands on Privacy Concerns - Bloomberg.com",
     "category": "Economy",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "MUFG Brokerage Sets Higher Revenue Goal on Morgan Stanley Ties&nbsp;&nbsp;Bloomberg.com",
+      "Meta Smart Glasses Banned in Netherlands on Privacy Concerns&nbsp;&nbsp;Bloomberg.com",
       "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Thu, 24 Dec 2026 15:00:00 GMT"
+      "Source Stamp: Thu, 24 Dec 2026 16:12:56 GMT"
     ],
     "sources": [
       {
         "name": "Bloomberg Markets",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWEFMb0hhTS1WRHpZRUZoQkRxcnpuTzh5NjNBaXJrR2xNY1B6OERQTFNKbHhSM0NjNnJrMngyTC1FLXpaTHN2MU1DRkpKOWduSHVVTjVXdjNZWllnYmt6ei1IeG1sMGdmb1AzbFd1V0FJQU5WRTVmREw4OHhwa0M1YWZySW1KVXQ2ZVpFVU5hVGxoN1BhLTF6c2c3NmpWU3kzNDRkZ1l1OThrSjdQeGZ0RjFzWQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM0J3UnlaWjBDbk02Q3M4RWxRNjJIYzVCcVNkRktBSndmUG5HVExQQU9hb0tPaDAxZmE1akhYQVROWXNxRFQtTGRJXzM0eHhwbThJT3ZxbmRxZEtOUVlYWFljaWpYWGtldGJuVG5tdFZRLXRTVVFsd09KYUV5QlBGTXFCY2RaVl9SUktOUzJTeW1DNkktemhIM0VTUTJMRHVLdVl2VU0tNXdkWHFGdF9rSkdzSGhIVVVsZ2xvLTBsQQ?oc=5",
         "bias": "CENTER"
       }
     ],
-    "id": "story-119"
+    "id": "story-125"
+  },
+  {
+    "title": "Big Short’s Michael Burry Places a Bet on British Housing Market - Bloomberg.com",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Big Short’s Michael Burry Places a Bet on British Housing Market&nbsp;&nbsp;Bloomberg.com",
+      "Reporting Desk: Bloomberg Markets",
+      "Source Stamp: Thu, 24 Dec 2026 12:19:24 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Bloomberg Markets",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZVU3VlFDd3RLVXR1X0FDSkxNb3FVVVRtWmRBdDByWXdId1dNRm9XdHF1RmJuVkxWQkoyUlp6cmQ0OHIyV0kzdlU1YmNoTk52TFhIV2lnNUxpN1JqeWhMbUtYNGh4X0dkRmRybHphN2xjdVVDRXUyenBmM3VvMVFRcUpYVEdBY3h5d2dtcXBRcE5SNEJPcWRGWFpFeGtrZUppQ0w5dGU4RWhBMGd3WWN6dGFGYm10dw?oc=5",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-126"
+  },
+  {
+    "title": "A £4.5 Billion Surge in Gilt Futures Trading Puzzles Market - Bloomberg.com",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "A £4.5 Billion Surge in Gilt Futures Trading Puzzles Market&nbsp;&nbsp;Bloomberg.com",
+      "Reporting Desk: Bloomberg Markets",
+      "Source Stamp: Thu, 24 Dec 2026 11:39:33 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Bloomberg Markets",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSDRfbDIybXZKTFVNRnJJdzZkeWhLaWo1QmJfY1J2Y0xzbi0za1lEb0ZNT3VFekhXUFMzdzJwNXhXNG9Ob0M3NGczU09WbjRfSzFpdzFENDFjYzRubFlBWUJkcGhWX3I3MnZRaUFmSVhBbmdqSVhXLTEtUGlETjctZmpGem8ydzlKSUw2RldqbnlPaFR1WkdIZVEtZ0hONjZYWWU0Wjd3am80eVlYRVE?oc=5",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-127"
+  },
+  {
+    "title": "Ukraine Says Frozen Russian Assets Should Fund Its War Needs - Bloomberg.com",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Ukraine Says Frozen Russian Assets Should Fund Its War Needs&nbsp;&nbsp;Bloomberg.com",
+      "Reporting Desk: Bloomberg Markets",
+      "Source Stamp: Thu, 24 Dec 2026 15:31:42 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Bloomberg Markets",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQk1PTVBmTFJtX2NZSWQtYnFRbTU5Q2ZtS1MwbEJmYl8wZ0xXRUNBbDRIMjJmU1VWazRoSnZtMGVtNXJRbTBVa2o3VEVHV2xwWklwX1ZyMW5vckZGdFNLMFF2aGVHREVoNnNqRjBKUnhkRjFVWG9LUEFLSk4tV01iQzJPUkJLY2ItZzFlWWtaRmJYZkNoSGN3UkFCbzJrYjB6aHZOcnVnSXBlb0ZGWVp3UA?oc=5",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-128"
   },
   {
     "title": "Deep-Junk Bond Spreads at Recession Levels Seen as a False Alarm - Bloomberg.com",
@@ -2397,167 +2577,47 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-120"
+    "id": "story-129"
   },
   {
-    "title": "Is Trump Going to Invade Cuba? - WSJ",
+    "title": "Exclusive | Jim Carrey Sells Oceanfront Hawaii Home for $30 Million - WSJ",
     "category": "Economy",
     "country": "United States",
     "leaning": "RIGHT",
     "feelGood": false,
     "keyFacts": [
-      "Is Trump Going to Invade Cuba?&nbsp;&nbsp;WSJ",
+      "Exclusive | Jim Carrey Sells Oceanfront Hawaii Home for $30 Million&nbsp;&nbsp;WSJ",
       "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Thu, 24 Dec 2026 11:46:00 GMT"
+      "Source Stamp: Thu, 24 Dec 2026 22:17:58 GMT"
     ],
     "sources": [
       {
         "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qUFdONGFzeHMtNGdRcUNjeFpQcFppMHFlWV9YdmhocDNseDRHNW85U3Y1U3JWM2sxcXd3cEsxU0MzaVdEb1EteGRmQnYzVi1GTFJTUWJvSFJ3QXNjYmdRNWYtbzZKSWkxMUg3X2FGZ3hWamNRODNjODdFcmJqMlk?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS19EVHh3MlcxdWxiUVVBUlpMbS00N05kVzJHUTJsZzlZZE41TWhVeEprYmxmUk1NTFd1YmFJdml2UWlCVjJzTDBXY0dTMW43bFhlM2p6X1RsV29JejIxWmNVWXVwTWs0d3hSUUktR3Y5bE5JeWxuMEVSc29uRERvRFl3?oc=5",
         "bias": "RIGHT"
       }
     ],
-    "id": "story-121"
+    "id": "story-130"
   },
   {
-    "title": "Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks | The 10-Point for Dec. 24 - WSJ",
+    "title": "Trump Will Reluctantly Sign Chip-Export Bill - WSJ",
     "category": "Economy",
     "country": "United States",
     "leaning": "RIGHT",
     "feelGood": false,
     "keyFacts": [
-      "Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks | The 10-Point for Dec. 24&nbsp;&nbsp;WSJ",
+      "Trump Will Reluctantly Sign Chip-Export Bill&nbsp;&nbsp;WSJ",
       "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Thu, 24 Dec 2026 11:01:00 GMT"
+      "Source Stamp: Thu, 24 Dec 2026 22:26:00 GMT"
     ],
     "sources": [
       {
         "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVV9JczN1c194U3VwNDh4WkJySUNlYUVTNlF1UmpGMUp4b29XX3Z1akd3MGRMSGMyQzFXb1JuODBWVWZhaDI3NVlQaHRUTUhRRFlFQ0dfam14UXdYeGRvcW9ka3cxOVZRQ0w5MXB6clZVTDBvejQwS1l5ZlJKR21DVjVFeEI5eXQtZW5Lbk0xdDFQRmthcDE3MGJzek01UE5sdVE?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUEJCeFNUVXBXcEwwSUxBVjNRMGdRUE5JTE9KaC1NU1k5OWZmZkQ3UzZ1cUtkV3pUYTVpNVZSNnB3MGFYSkxyS3VxdFNpenZRUGJocVREVXlRaEdnaERZbVpfV1dUTllPZGdrZDJPVmhENlJpR2dlNUlyamZZMVo5X3FQRlJpbG16?oc=5",
         "bias": "RIGHT"
       }
     ],
-    "id": "story-122"
-  },
-  {
-    "title": "Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore - WSJ",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "RIGHT",
-    "feelGood": false,
-    "keyFacts": [
-      "Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore&nbsp;&nbsp;WSJ",
-      "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Thu, 24 Dec 2026 11:21:02 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOG5Id19kVWoxeEUtX3VkWVdfOU9GTTJ3MklIQXBHUlR0aG5aUzFOMUlsZG9qWjd2ak9kXzg4TVdCSVlJRzFpQ2hSZ1YwY3VyUmFhQktxcjVGYVhVSExnSFFRdWNqSlZnUmZEdy1BSER4anJHcUo1QmZlYUQ2andkbldGYUdJVk9GWDktel9oNW1oZEstSmN4S0xnTlZkeHBObUpUa0dIUE81SXM?oc=5",
-        "bias": "RIGHT"
-      }
-    ],
-    "id": "story-123"
-  },
-  {
-    "title": "‘The Age of Amateurs’ Review: Gentlemen and Spies - WSJ",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "RIGHT",
-    "feelGood": false,
-    "keyFacts": [
-      "‘The Age of Amateurs’ Review: Gentlemen and Spies&nbsp;&nbsp;WSJ",
-      "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Thu, 24 Dec 2026 14:21:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSVBVZEo2TklzUUlFMUk2WlZmYzJ6ZmdTWm1GWVJicFJtaXNyRnBERlB0Rk9oaVN6aTZyRllfMWo4aDV3anhDS3Z4aXZoRzlObTZBSnpqNWVXUks0WXI0ZE5fUVYxNFJQakJncVpuQzExZXpScjllT3pLQUwyRXZ1WWZPUnlDYW5Ga2hjUDlrVG85RmdIdEkzVUZR?oc=5",
-        "bias": "RIGHT"
-      }
-    ],
-    "id": "story-124"
-  },
-  {
-    "title": "‘History’s Greatest Drinking Games’ Review: Drinking for the Fun of It - WSJ",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "RIGHT",
-    "feelGood": false,
-    "keyFacts": [
-      "‘History’s Greatest Drinking Games’ Review: Drinking for the Fun of It&nbsp;&nbsp;WSJ",
-      "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Thu, 24 Dec 2026 11:01:35 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeV8zckw0S3FvbUd4c09XVTI4UzBRXzh6RnZNQVk2Y1RlanZFcGFVR3lWUkxzY2dYVHN0SklfaWI5Vm0tNU4tV2pmdFd0b3lfTVg0Z2RNUXlIaldTU3kweVRXNmptZ1NDRzJ5VWYxaEZoU0ZKYU9KeDRSLXNDLWtkU0IwNGUyRjBFaEtac3RUMTJ0cG95eHJCb0w2MU9MOW50ZnBnRW9vTEYzSHlNV09CUlVQMHA?oc=5",
-        "bias": "RIGHT"
-      }
-    ],
-    "id": "story-125"
-  },
-  {
-    "title": "Luxury Retreats and $1,000 Therapists: The Big Business of Family Estrangement - WSJ",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "RIGHT",
-    "feelGood": false,
-    "keyFacts": [
-      "Luxury Retreats and $1,000 Therapists: The Big Business of Family Estrangement&nbsp;&nbsp;WSJ",
-      "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Thu, 24 Dec 2026 10:30:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTE1UZmJvUkhRSExNZjR0V1JHSDZsdXQ3eExUeEhxQnpwdF9scDc3aGFtNjdvNHR4c1YyYVd3SlBaUi1adG1hTEszanhzS3JOUW9MZXdzWGc4dzM2VzBsZnZ3MTI1YXlmcTBpa2VKQm80S2FKNGdCN3lMQ29BMVNRa0FXVG1VcF9ub1dlaWc3c3FUSTA0S1JVZldBM25WXzljZk80QVpmQXZHTWFCSEpCN0g0QkpqT0VmZDRJYVBiWGlSTHVyX3g3OQ?oc=5",
-        "bias": "RIGHT"
-      }
-    ],
-    "id": "story-126"
-  },
-  {
-    "title": "Meta to Appeal Dutch Ban on Smartglasses Sale - WSJ",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "RIGHT",
-    "feelGood": false,
-    "keyFacts": [
-      "Meta to Appeal Dutch Ban on Smartglasses Sale&nbsp;&nbsp;WSJ",
-      "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Thu, 24 Dec 2026 14:52:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUS1zRG9kU1JJZzJ2S21tUU5IVm5BdHhjN04yMkwzQzFwd281VTZsdWJ1QThwU3FmeFIxQTBEVlcxMGp2WTRuY2I5V2p2bDIyeWN3UEVLQ3g5SEdic2ZKc0NTdjNVWWtndUZoaTB6YXBHYm53dS01cTBjejVQWlRMdlF0amYtQQ?oc=5",
-        "bias": "RIGHT"
-      }
-    ],
-    "id": "story-127"
-  },
-  {
-    "title": "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade - WSJ",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "RIGHT",
-    "feelGood": false,
-    "keyFacts": [
-      "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade&nbsp;&nbsp;WSJ",
-      "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Thu, 24 Dec 2026 10:30:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON2NkNDFmVDB3c0Jxa2pQWW0yVWhSYkZhQ1BKUGsxOTJIRG8xanpWOERxSXpocGxlOHpZQTJJOUI0NzhWVmp6d2E5NnJVTHBQMEhfNWoyaF9EZGtyMzh6ZExKMEpiR0owLWhfQ3N2aHF6ODNHMDh3RklnZ2RzRmNna1h3ZVRmZGc1S05ualZ0c05SNU1acFF1WW5wV2x0V3NESldwX3lzWkFtZjhiRUMtS3JZNGdub0tMRnhaSg?oc=5",
-        "bias": "RIGHT"
-      }
-    ],
-    "id": "story-128"
+    "id": "story-131"
   },
   {
     "title": "Ford Advises Drivers of Recalled SUVs to Seek Medical Help if Feeling Faint - WSJ",
@@ -2577,127 +2637,207 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-129"
+    "id": "story-132"
   },
   {
-    "title": "U.S., China Extend Trade Truce to July - WSJ",
+    "title": "Is Trump Going to Invade Cuba? - WSJ",
     "category": "Economy",
     "country": "United States",
     "leaning": "RIGHT",
     "feelGood": false,
     "keyFacts": [
-      "U.S., China Extend Trade Truce to July&nbsp;&nbsp;WSJ",
+      "Is Trump Going to Invade Cuba?&nbsp;&nbsp;WSJ",
       "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Thu, 24 Dec 2026 11:56:00 GMT"
+      "Source Stamp: Thu, 24 Dec 2026 11:46:00 GMT"
     ],
     "sources": [
       {
         "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaUc2TVZ1ZlFYZnVwaGMyMXFxX2dyYlB1bFBKTmIwMzJydm9DQzZpWjFYMS1KeGppSmxWWGR1MXA2czhmM0V5OHZGdlVFbVFXek1VdDdLWHZZbkU4cWJyazJRZnFwTnFqTGg4UU1RV2h6N2dZYkVkOXNfcTlnLTN6endqVTJlMHk4dlE?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qUFdONGFzeHMtNGdRcUNjeFpQcFppMHFlWV9YdmhocDNseDRHNW85U3Y1U3JWM2sxcXd3cEsxU0MzaVdEb1EteGRmQnYzVi1GTFJTUWJvSFJ3QXNjYmdRNWYtbzZKSWkxMUg3X2FGZ3hWamNRODNjODdFcmJqMlk?oc=5",
         "bias": "RIGHT"
-      }
-    ],
-    "id": "story-130"
-  },
-  {
-    "title": "Take on BBC Sport's Christmas crossword",
-    "category": "Sports",
-    "country": "United Kingdom",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
-      "Reporting Desk: BBC Sports Desk",
-      "Source Stamp: Thu, 24 Dec 2026 06:27:38 GMT"
-    ],
-    "sources": [
-      {
-        "name": "BBC Sports Desk",
-        "url": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&at_campaign=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-131"
-  },
-  {
-    "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
-    "category": "Sports",
-    "country": "United Kingdom",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
-      "Reporting Desk: BBC Sports Desk",
-      "Source Stamp: Thu, 24 Dec 2026 16:25:39 GMT"
-    ],
-    "sources": [
-      {
-        "name": "BBC Sports Desk",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-132"
-  },
-  {
-    "title": "Barry to remain with England as Ipswich move off",
-    "category": "Sports",
-    "country": "United Kingdom",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
-      "Reporting Desk: BBC Sports Desk",
-      "Source Stamp: Thu, 24 Dec 2026 12:59:24 GMT"
-    ],
-    "sources": [
-      {
-        "name": "BBC Sports Desk",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
-        "bias": "CENTER"
       }
     ],
     "id": "story-133"
   },
   {
-    "title": "How England might reshuffle with Tribe 'in isolation' after illness",
-    "category": "Sports",
-    "country": "United Kingdom",
-    "leaning": "CENTER",
+    "title": "Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks | The 10-Point for Dec. 24 - WSJ",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "RIGHT",
     "feelGood": false,
     "keyFacts": [
-      "Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.",
-      "Reporting Desk: BBC Sports Desk",
-      "Source Stamp: Thu, 24 Dec 2026 13:26:21 GMT"
+      "Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks | The 10-Point for Dec. 24&nbsp;&nbsp;WSJ",
+      "Reporting Desk: Wall Street Journal",
+      "Source Stamp: Thu, 24 Dec 2026 11:03:24 GMT"
     ],
     "sources": [
       {
-        "name": "BBC Sports Desk",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo?at_medium=RSS&at_campaign=rss",
-        "bias": "CENTER"
+        "name": "Wall Street Journal",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVV9JczN1c194U3VwNDh4WkJySUNlYUVTNlF1UmpGMUp4b29XX3Z1akd3MGRMSGMyQzFXb1JuODBWVWZhaDI3NVlQaHRUTUhRRFlFQ0dfam14UXdYeGRvcW9ka3cxOVZRQ0w5MXB6clZVTDBvejQwS1l5ZlJKR21DVjVFeEI5eXQtZW5Lbk0xdDFQRmthcDE3MGJzek01UE5sdVE?oc=5",
+        "bias": "RIGHT"
       }
     ],
     "id": "story-134"
   },
   {
-    "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
+    "title": "Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore - WSJ",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "RIGHT",
+    "feelGood": false,
+    "keyFacts": [
+      "Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore&nbsp;&nbsp;WSJ",
+      "Reporting Desk: Wall Street Journal",
+      "Source Stamp: Thu, 24 Dec 2026 11:19:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Wall Street Journal",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOG5Id19kVWoxeEUtX3VkWVdfOU9GTTJ3MklIQXBHUlR0aG5aUzFOMUlsZG9qWjd2ak9kXzg4TVdCSVlJRzFpQ2hSZ1YwY3VyUmFhQktxcjVGYVhVSExnSFFRdWNqSlZnUmZEdy1BSER4anJHcUo1QmZlYUQ2andkbldGYUdJVk9GWDktel9oNW1oZEstSmN4S0xnTlZkeHBObUpUa0dIUE81SXM?oc=5",
+        "bias": "RIGHT"
+      }
+    ],
+    "id": "story-135"
+  },
+  {
+    "title": "Exclusive | New York City Mansion Sells for a Record-Breaking $136.25 Million - WSJ",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "RIGHT",
+    "feelGood": false,
+    "keyFacts": [
+      "Exclusive | New York City Mansion Sells for a Record-Breaking $136.25 Million&nbsp;&nbsp;WSJ",
+      "Reporting Desk: Wall Street Journal",
+      "Source Stamp: Thu, 24 Dec 2026 18:54:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Wall Street Journal",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMXdsZjZWTVFQdVladVFRV2JnbmU0YW1MbXF4MVV2SkdDVGpkZU9scUxZUjJLWFoyWGhJVlpGdFY4TnhvbTlFMnlvcDhEZG95cFZIbzR3TjNqNEJIeTl2VU9JZHFfNmdLaTN6TV9iSkVXMGhRUzJjNlluUG1lbHdfbEc0eFA3Ri1JTWJ3aGxHbkZOQkNMakhzbVhaU05nQTliODBwai1VOUJaSHRzblFN?oc=5",
+        "bias": "RIGHT"
+      }
+    ],
+    "id": "story-136"
+  },
+  {
+    "title": "Luxury Retreats and $1,000 Therapists: The Big Business of Family Estrangement - WSJ",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "RIGHT",
+    "feelGood": false,
+    "keyFacts": [
+      "Luxury Retreats and $1,000 Therapists: The Big Business of Family Estrangement&nbsp;&nbsp;WSJ",
+      "Reporting Desk: Wall Street Journal",
+      "Source Stamp: Thu, 24 Dec 2026 10:30:52 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Wall Street Journal",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTE1UZmJvUkhRSExNZjR0V1JHSDZsdXQ3eExUeEhxQnpwdF9scDc3aGFtNjdvNHR4c1YyYVd3SlBaUi1adG1hTEszanhzS3JOUW9MZXdzWGc4dzM2VzBsZnZ3MTI1YXlmcTBpa2VKQm80S2FKNGdCN3lMQ29BMVNRa0FXVG1VcF9ub1dlaWc3c3FUSTA0S1JVZldBM25WXzljZk80QVpmQXZHTWFCSEpCN0g0QkpqT0VmZDRJYVBiWGlSTHVyX3g3OQ?oc=5",
+        "bias": "RIGHT"
+      }
+    ],
+    "id": "story-137"
+  },
+  {
+    "title": "‘Artificial’ Offers Real Drama - WSJ",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "RIGHT",
+    "feelGood": false,
+    "keyFacts": [
+      "‘Artificial’ Offers Real Drama&nbsp;&nbsp;WSJ",
+      "Reporting Desk: Wall Street Journal",
+      "Source Stamp: Thu, 24 Dec 2026 21:35:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Wall Street Journal",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6b1hFX2lTeFlDWk9KUXh2dWhPS1p3N3c1RlhfMi1ZLXQ1Wlk2aHJzOHhEYm9lNDZWLUl2VmF6ZHJLTVB5YVNyMVdGTW5zY2JkbWdTYkFmb2FlQmE5UTlTcnFKbFpOc0d1Qm1fRF9RUjJGSjQ?oc=5",
+        "bias": "RIGHT"
+      }
+    ],
+    "id": "story-138"
+  },
+  {
+    "title": "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade - WSJ",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "RIGHT",
+    "feelGood": false,
+    "keyFacts": [
+      "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade&nbsp;&nbsp;WSJ",
+      "Reporting Desk: Wall Street Journal",
+      "Source Stamp: Thu, 24 Dec 2026 10:31:43 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Wall Street Journal",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON2NkNDFmVDB3c0Jxa2pQWW0yVWhSYkZhQ1BKUGsxOTJIRG8xanpWOERxSXpocGxlOHpZQTJJOUI0NzhWVmp6d2E5NnJVTHBQMEhfNWoyaF9EZGtyMzh6ZExKMEpiR0owLWhfQ3N2aHF6ODNHMDh3RklnZ2RzRmNna1h3ZVRmZGc1S05ualZ0c05SNU1acFF1WW5wV2x0V3NESldwX3lzWkFtZjhiRUMtS3JZNGdub0tMRnhaSg?oc=5",
+        "bias": "RIGHT"
+      }
+    ],
+    "id": "story-139"
+  },
+  {
+    "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
     "category": "Sports",
     "country": "United Kingdom",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
+      "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
       "Reporting Desk: BBC Sports Desk",
-      "Source Stamp: Thu, 24 Dec 2026 18:59:18 GMT"
+      "Source Stamp: Thu, 24 Dec 2026 23:02:45 GMT"
     ],
     "sources": [
       {
         "name": "BBC Sports Desk",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
         "bias": "CENTER"
       }
     ],
-    "id": "story-135"
+    "id": "story-140"
+  },
+  {
+    "title": "Briton Cameron outpoints Mayer in enthralling title rematch",
+    "category": "Sports",
+    "country": "United Kingdom",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.",
+      "Reporting Desk: BBC Sports Desk",
+      "Source Stamp: Thu, 24 Dec 2026 22:41:12 GMT"
+    ],
+    "sources": [
+      {
+        "name": "BBC Sports Desk",
+        "url": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo?at_medium=RSS&at_campaign=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-141"
+  },
+  {
+    "title": "Paul knocked out before farcical KSI confrontation",
+    "category": "Sports",
+    "country": "United Kingdom",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.",
+      "Reporting Desk: BBC Sports Desk",
+      "Source Stamp: Thu, 24 Dec 2026 23:52:31 GMT"
+    ],
+    "sources": [
+      {
+        "name": "BBC Sports Desk",
+        "url": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-142"
   },
   {
     "title": "Draper won't make injury comeback in Australia",
@@ -2717,27 +2857,67 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-136"
+    "id": "story-143"
   },
   {
-    "title": "'Fighting on Christmas Day' - Cameron on Mayer rematch",
+    "title": "Take on BBC Sport's Christmas crossword",
     "category": "Sports",
     "country": "United Kingdom",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "British world champion Chantelle Cameron will swap festive traditions for a Christmas Day rematch with American Mikaela Mayer in Dubai.",
+      "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
       "Reporting Desk: BBC Sports Desk",
-      "Source Stamp: Thu, 24 Dec 2026 09:29:45 GMT"
+      "Source Stamp: Thu, 24 Dec 2026 06:27:38 GMT"
     ],
     "sources": [
       {
         "name": "BBC Sports Desk",
-        "url": "https://www.bbc.co.uk/sport/boxing/articles/cwkgr4v3kz3go?at_medium=RSS&at_campaign=rss",
+        "url": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&at_campaign=rss",
         "bias": "CENTER"
       }
     ],
-    "id": "story-137"
+    "id": "story-144"
+  },
+  {
+    "title": "Barry to remain with England as Ipswich move off",
+    "category": "Sports",
+    "country": "United Kingdom",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
+      "Reporting Desk: BBC Sports Desk",
+      "Source Stamp: Thu, 24 Dec 2026 12:59:24 GMT"
+    ],
+    "sources": [
+      {
+        "name": "BBC Sports Desk",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-145"
+  },
+  {
+    "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
+    "category": "Sports",
+    "country": "United Kingdom",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
+      "Reporting Desk: BBC Sports Desk",
+      "Source Stamp: Thu, 24 Dec 2026 18:59:18 GMT"
+    ],
+    "sources": [
+      {
+        "name": "BBC Sports Desk",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-146"
   },
   {
     "title": "Darts legend auctions toe 27 years after amputation",
@@ -2757,7 +2937,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-138"
+    "id": "story-147"
   },
   {
     "title": "Why penis injections became a Winter Olympics talking point",
@@ -2777,7 +2957,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-139"
+    "id": "story-148"
   },
   {
     "title": "Cricketer causes a scandal by clicking his fingers",
@@ -2797,7 +2977,27 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-140"
+    "id": "story-149"
+  },
+  {
+    "title": "AI chatbots quickly abandon safe medical advice when pushed, study finds",
+    "category": "Tech",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Hundreds of millions of people turn to AI with medical questions. A study in Science finds, while chatbots initially provide sound advice, they quickly abandon safe standards when users resist.",
+      "Reporting Desk: NPR Tech",
+      "Source Stamp: Thu, 24 Dec 2026 17:41:50 -0500"
+    ],
+    "sources": [
+      {
+        "name": "NPR Tech",
+        "url": "https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-150"
   },
   {
     "title": "Reports reveal how Anthropic could be vulnerable to internal agents gone rogue",
@@ -2817,7 +3017,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-141"
+    "id": "story-151"
   },
   {
     "title": "AI agents planned their 'wedding' — can we call them conscious?",
@@ -2837,7 +3037,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-142"
+    "id": "story-152"
   },
   {
     "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
@@ -2857,7 +3057,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-143"
+    "id": "story-153"
   },
   {
     "title": "As AI songs get better, it's harder to tell what's real and what's not",
@@ -2877,7 +3077,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-144"
+    "id": "story-154"
   },
   {
     "title": "OpenAI agents wrote poetry and organized a 'wedding'",
@@ -2897,7 +3097,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-145"
+    "id": "story-155"
   },
   {
     "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
@@ -2917,7 +3117,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-146"
+    "id": "story-156"
   },
   {
     "title": "How 'compute' went from a verb to the tech industry's favorite noun",
@@ -2937,27 +3137,27 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-147"
+    "id": "story-157"
   },
   {
-    "title": "Nvidia to hire first-ever compliance officer after scandal",
+    "title": "A new dinosaur discovery adds a piece to the evolutionary puzzle",
     "category": "Tech",
     "country": "United States",
     "leaning": "CENTER",
-    "feelGood": false,
+    "feelGood": true,
     "keyFacts": [
-      "Nvidia says it's hiring its first-ever compliance officer. Will the new hire help prevent the kinds of problems that called Jensen Huang's leadership into question?",
-      "Reporting Desk: NPR Tech",
-      "Source Stamp: Tue, 22 Dec 2026 04:45:42 -0500"
+      "Researchers at Johns Hopkins University have found a new dinosaur that sheds new light on the link between the prehistoric creatures and birds.",
+      "Reporting Desk: NPR Science",
+      "Source Stamp: Thu, 24 Dec 2026 16:58:10 -0500"
     ],
     "sources": [
       {
-        "name": "NPR Tech",
-        "url": "https://www.npr.org/2026/12/22/nx-s1-6078543/nvidia-to-hire-first-ever-compliance-officer-after-scandal",
+        "name": "NPR Science",
+        "url": "https://www.npr.org/2026/12/24/nx-s1-6083885/a-new-dinosaur-discovery-adds-a-piece-to-the-evolutionary-puzzle",
         "bias": "CENTER"
       }
     ],
-    "id": "story-148"
+    "id": "story-158"
   },
   {
     "title": "Social ranking may shape these monkeys' immune response, new study suggests",
@@ -2977,7 +3177,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-149"
+    "id": "story-159"
   },
   {
     "title": "Science has debunked the so-called 'curse of the drummer'",
@@ -2997,7 +3197,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-150"
+    "id": "story-160"
   },
   {
     "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
@@ -3017,7 +3217,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-151"
+    "id": "story-161"
   },
   {
     "title": "Snails are selective with their shell adornments",
@@ -3037,7 +3237,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-152"
+    "id": "story-162"
   },
   {
     "title": "A North Carolina county uses a dog to smell for water pollution",
@@ -3057,7 +3257,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-153"
+    "id": "story-163"
   },
   {
     "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
@@ -3077,7 +3277,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-154"
+    "id": "story-164"
   },
   {
     "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
@@ -3097,27 +3297,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-155"
-  },
-  {
-    "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
-    "category": "Tech",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "This year's Arctic Report Card finds climate change continues to warm the region faster than the rest of the planet. The scientific community rallied to finish the report after it lost federal funding.",
-      "Reporting Desk: NPR Science",
-      "Source Stamp: Tue, 08 Dec 2026 14:00:00 -0500"
-    ],
-    "sources": [
-      {
-        "name": "NPR Science",
-        "url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-156"
+    "id": "story-165"
   },
   {
     "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
@@ -3137,7 +3317,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-157"
+    "id": "story-166"
   },
   {
     "title": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
@@ -3157,7 +3337,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-158"
+    "id": "story-167"
   },
   {
     "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
@@ -3177,7 +3357,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-159"
+    "id": "story-168"
   },
   {
     "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
@@ -3197,7 +3377,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-160"
+    "id": "story-169"
   },
   {
     "title": "KLH Audio Model Four Speakers Review (2026): Crisp, Clear Sound",
@@ -3217,7 +3397,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-161"
+    "id": "story-170"
   },
   {
     "title": "Pebble Index 01 Review: The Smart Ring for Voice Notes",
@@ -3237,7 +3417,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-162"
+    "id": "story-171"
   },
   {
     "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
@@ -3257,7 +3437,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-163"
+    "id": "story-172"
   },
   {
     "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
@@ -3277,7 +3457,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-164"
+    "id": "story-173"
   },
   {
     "title": "Stratospheric Airships Might Finally Be Ready for Prime Time",
@@ -3297,7 +3477,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-165"
+    "id": "story-174"
   },
   {
     "title": "Best Unlimited Phone Plan: T-Mobile, AT&T, Verizon Compared",
@@ -3317,7 +3497,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-166"
+    "id": "story-175"
   },
   {
     "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
@@ -3337,7 +3517,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-167"
+    "id": "story-176"
   },
   {
     "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
@@ -3357,7 +3537,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-168"
+    "id": "story-177"
   },
   {
     "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
@@ -3377,7 +3557,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-169"
+    "id": "story-178"
   },
   {
     "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
@@ -3397,7 +3577,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-170"
+    "id": "story-179"
   },
   {
     "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
@@ -3417,7 +3597,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-171"
+    "id": "story-180"
   },
   {
     "title": "Christmas in Low Earth Orbit",
@@ -3437,7 +3617,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-172"
+    "id": "story-181"
   },
   {
     "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
@@ -3457,7 +3637,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-173"
+    "id": "story-182"
   },
   {
     "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
@@ -3477,7 +3657,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-174"
+    "id": "story-183"
   },
   {
     "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
@@ -3497,7 +3677,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-175"
+    "id": "story-184"
   },
   {
     "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
@@ -3517,7 +3697,27 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-176"
+    "id": "story-185"
+  },
+  {
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "category": "Tech",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "Reporting Desk: TechCrunch",
+      "Source Stamp: Thu, 24 Dec 2026 22:32:42 +0000"
+    ],
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-186"
   },
   {
     "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
@@ -3537,7 +3737,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-177"
+    "id": "story-187"
   },
   {
     "title": "Why tech made us feel insane this year",
@@ -3557,7 +3757,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-178"
+    "id": "story-188"
   },
   {
     "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
@@ -3577,7 +3777,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-179"
+    "id": "story-189"
   },
   {
     "title": "Popular to-do app Things now works with ChatGPT and Claude",
@@ -3597,16 +3797,16 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-180"
+    "id": "story-190"
   },
   {
-    "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+    "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
     "category": "Tech",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+      "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
       "Reporting Desk: TechCrunch",
       "Source Stamp: Thu, 24 Dec 2026 13:45:26 +0000"
     ],
@@ -3617,7 +3817,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-181"
+    "id": "story-191"
   },
   {
     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -3637,7 +3837,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-182"
+    "id": "story-192"
   },
   {
     "title": "Tesla delivers its first Cybercab to a private customer",
@@ -3646,7 +3846,7 @@
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+      "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
       "Reporting Desk: TechCrunch",
       "Source Stamp: Wed, 23 Dec 2026 19:27:01 +0000"
     ],
@@ -3657,7 +3857,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-183"
+    "id": "story-193"
   },
   {
     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
@@ -3677,7 +3877,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-184"
+    "id": "story-194"
   },
   {
     "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
@@ -3697,27 +3897,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-185"
-  },
-  {
-    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-    "category": "Tech",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "Reporting Desk: TechCrunch",
-      "Source Stamp: Wed, 23 Dec 2026 16:43:29 +0000"
-    ],
-    "sources": [
-      {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-186"
+    "id": "story-195"
   },
   {
     "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
@@ -3737,7 +3917,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-187"
+    "id": "story-196"
   },
   {
     "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
@@ -3757,7 +3937,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-188"
+    "id": "story-197"
   },
   {
     "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
@@ -3777,7 +3957,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-189"
+    "id": "story-198"
   },
   {
     "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
@@ -3797,7 +3977,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-190"
+    "id": "story-199"
   },
   {
     "title": "In Memoriam: Our top 12 Clint Eastwood films",
@@ -3817,7 +3997,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-191"
+    "id": "story-200"
   },
   {
     "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
@@ -3837,7 +4017,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-192"
+    "id": "story-201"
   },
   {
     "title": "One of the most intricate planetary missions ever stung by its own complexity",
@@ -3857,7 +4037,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-193"
+    "id": "story-202"
   },
   {
     "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
@@ -3877,7 +4057,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-194"
+    "id": "story-203"
   },
   {
     "title": "Hundreds of papers include randomly generated data",
@@ -3897,7 +4077,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-195"
+    "id": "story-204"
   },
   {
     "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
@@ -3917,7 +4097,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-196"
+    "id": "story-205"
   },
   {
     "title": "Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great",
@@ -3937,7 +4117,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-197"
+    "id": "story-206"
   },
   {
     "title": "Squishies Are at the Top of Kids' Christmas Lists, but Poison Control Logged 21,007 Potentially Dangerous Exposures to the Toys in 2026",
@@ -3957,7 +4137,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-198"
+    "id": "story-207"
   },
   {
     "title": "Czech Painter Alphonse Mucha's 'Slav Epic' Shows the History and Mythology of a People. After a Century, His 20 Grand Canvases Are Finally Getting a Permanent Home in Prague",
@@ -3977,7 +4157,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-199"
+    "id": "story-208"
   },
   {
     "title": "Could the Star of Bethlehem Have Been a Real Celestial Object? A New Study Suggests It Would Have Defied the Laws of Physics",
@@ -3997,7 +4177,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-200"
+    "id": "story-209"
   },
   {
     "title": "Party Hard, Get Bitten: Mosquitoes Seem to Favor Festivalgoers Who Let Loose by Drinking Beer, Smoking Weed and Sharing Beds",
@@ -4017,7 +4197,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-201"
+    "id": "story-210"
   },
   {
     "title": "Robert Eggers' 'Werwulf' Is the Filmmaker's 'Darkest Horror Movie' Yet. Before You See It, Catch Up on the Cultural History of Werewolves",
@@ -4037,7 +4217,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-202"
+    "id": "story-211"
   },
   {
     "title": "A Tour Guide Spotted Patches of White Grime Spreading on the Frescoes of the Sistine Chapel, Months After Michelangelo's 'Last Judgment' Was Cleaned",
@@ -4057,7 +4237,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-203"
+    "id": "story-212"
   },
   {
     "title": "We Asked Some of the Biggest Fans of ‘It’s a Wonderful Life’ What It Would Be Like if the Movie Never Existed",
@@ -4077,7 +4257,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-204"
+    "id": "story-213"
   },
   {
     "title": "These 15 Joyful Photos of Winter Wonderlands and Family Traditions Will Put You in the Holiday Spirit",
@@ -4097,7 +4277,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-205"
+    "id": "story-214"
   },
   {
     "title": "What Happened After George Washington Led His Men Across the Delaware River on Christmas Night in 1776?",
@@ -4106,7 +4286,7 @@
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Emanuel Letze's famous painting doesn't tell the full story of the Battle of Trenton. Far more was at stake than a little town in New Jersey. The success or failure of the American Revolution hung in the balance",
+      "Emanuel Leutze's famous painting doesn't tell the full story of the Battle of Trenton. Far more was at stake than a little town in New Jersey. The success or failure of the American Revolution hung in the balance",
       "Reporting Desk: Smithsonian Magazine",
       "Source Stamp: Wed, 23 Dec 2026 12:45:00 +0000"
     ],
@@ -4117,7 +4297,47 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-206"
+    "id": "story-215"
+  },
+  {
+    "title": "Need to let off some steam? Consider joining a scream club",
+    "category": "Arts",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Scream clubs are catching on across the country where people get together and scream to let their frustrations out.",
+      "Reporting Desk: NPR Arts & Culture",
+      "Source Stamp: Thu, 24 Dec 2026 18:46:04 -0500"
+    ],
+    "sources": [
+      {
+        "name": "NPR Arts & Culture",
+        "url": "https://www.npr.org/2026/12/24/nx-s1-6032791/need-to-let-off-some-steam-consider-joining-a-scream-club",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-216"
+  },
+  {
+    "title": "These Christmas carolers in Wisconsin sing in a cave",
+    "category": "Arts",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Across the United States, holidays are celebrated in many fun ways. Caroling is one favorite. In Wisconsin, some people do it in a most unusual way: not above ground but below it... in a cave.",
+      "Reporting Desk: NPR Arts & Culture",
+      "Source Stamp: Thu, 24 Dec 2026 17:40:03 -0500"
+    ],
+    "sources": [
+      {
+        "name": "NPR Arts & Culture",
+        "url": "https://www.npr.org/2026/12/24/nx-s1-6072185/these-christmas-carolers-in-wisconsin-sing-in-a-cave",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-217"
   },
   {
     "title": "'Music belongs to the moment': Patti Smith's guitarist Lenny Kaye is 'Goin' Local'",
@@ -4137,7 +4357,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-207"
+    "id": "story-218"
   },
   {
     "title": "Who can take credit for baklava? It's a sticky question",
@@ -4157,7 +4377,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-208"
+    "id": "story-219"
   },
   {
     "title": "The holidays in America: Birmingham's 'Mighty Wurlitzer' theater pipe organ",
@@ -4177,7 +4397,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-209"
+    "id": "story-220"
   },
   {
     "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
@@ -4197,7 +4417,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-210"
+    "id": "story-221"
   },
   {
     "title": "Women are becoming grandmothers later. What that means for families",
@@ -4217,7 +4437,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-211"
+    "id": "story-222"
   },
   {
     "title": "Clint Eastwood, who went from leading man to Oscar-winning director, dies at 96",
@@ -4237,7 +4457,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-212"
+    "id": "story-223"
   },
   {
     "title": "All kids want for Christmas …  is a dumpling-shaped squishy",
@@ -4257,47 +4477,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-213"
-  },
-  {
-    "title": "'Genius' grant winner Hanif Abdurraqib talks about his journey on 'Wild Card'",
-    "category": "Arts",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Hanif Abdurraqib, the recipient of a MacArthur \"genius grant,\"  said he just wants to be known as a good neighbor. He spent periods of his youth incarcerated and living on the streets in Ohio.",
-      "Reporting Desk: NPR Arts & Culture",
-      "Source Stamp: Tue, 22 Dec 2026 17:14:00 -0500"
-    ],
-    "sources": [
-      {
-        "name": "NPR Arts & Culture",
-        "url": "https://www.npr.org/2026/12/22/nx-s1-5108721-e1/genius-grant-winner-hanif-abdurraqib-talks-about-his-journey-on-wild-card",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-214"
-  },
-  {
-    "title": "Holiday Series: Venice Canal Boat Parade",
-    "category": "Arts",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "This week on All Things Considered, we're stopping by a few places around the U.S. to see the many ways that people celebrate Christmas. Today, we go to Venice, Calif., and a holiday boat parade.",
-      "Reporting Desk: NPR Arts & Culture",
-      "Source Stamp: Tue, 22 Dec 2026 17:10:29 -0500"
-    ],
-    "sources": [
-      {
-        "name": "NPR Arts & Culture",
-        "url": "https://www.npr.org/2026/12/22/nx-s1-6078263/holiday-series-venice-canal-boat-parade",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-215"
+    "id": "story-224"
   },
   {
     "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
@@ -4317,27 +4497,47 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-216"
+    "id": "story-225"
   },
   {
-    "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+    "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
     "category": "World",
     "country": "United Kingdom",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
       "Reporting Desk: BBC News World",
-      "Source Stamp: Thu, 24 Dec 2026 12:52:12 GMT"
+      "Source Stamp: Thu, 24 Dec 2026 20:56:02 GMT"
     ],
     "sources": [
       {
         "name": "BBC News World",
-        "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+        "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
         "bias": "CENTER"
       }
     ],
-    "id": "story-217"
+    "id": "story-226"
+  },
+  {
+    "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+    "category": "World",
+    "country": "United Kingdom",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "Reporting Desk: BBC News World",
+      "Source Stamp: Thu, 24 Dec 2026 23:14:29 GMT"
+    ],
+    "sources": [
+      {
+        "name": "BBC News World",
+        "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-227"
   },
   {
     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
@@ -4357,7 +4557,27 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-218"
+    "id": "story-228"
+  },
+  {
+    "title": "Demand for cash jumps in Canada after cyber-attack warning",
+    "category": "World",
+    "country": "United Kingdom",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+      "Reporting Desk: BBC News World",
+      "Source Stamp: Thu, 24 Dec 2026 19:16:27 GMT"
+    ],
+    "sources": [
+      {
+        "name": "BBC News World",
+        "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-229"
   },
   {
     "title": "Belgium's king uses Christmas message to call for end to political crisis",
@@ -4377,7 +4597,27 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-219"
+    "id": "story-230"
+  },
+  {
+    "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+    "category": "World",
+    "country": "United Kingdom",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "Reporting Desk: BBC News World",
+      "Source Stamp: Thu, 24 Dec 2026 20:54:43 GMT"
+    ],
+    "sources": [
+      {
+        "name": "BBC News World",
+        "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-231"
   },
   {
     "title": "Sale of Meta smart glasses banned in Netherlands",
@@ -4397,7 +4637,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-220"
+    "id": "story-232"
   },
   {
     "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
@@ -4417,7 +4657,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-221"
+    "id": "story-233"
   },
   {
     "title": "Australian mainland set for first white Christmas in 20 years",
@@ -4428,7 +4668,7 @@
     "keyFacts": [
       "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
       "Reporting Desk: BBC News World",
-      "Source Stamp: Thu, 24 Dec 2026 11:29:05 GMT"
+      "Source Stamp: Thu, 24 Dec 2026 23:45:25 GMT"
     ],
     "sources": [
       {
@@ -4437,67 +4677,167 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-222"
+    "id": "story-234"
   },
   {
-    "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+    "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
     "category": "World",
-    "country": "United Kingdom",
+    "country": "International",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
-      "Reporting Desk: BBC News World",
-      "Source Stamp: Thu, 24 Dec 2026 12:35:23 GMT"
+      "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
+      "Reporting Desk: Al Jazeera English",
+      "Source Stamp: Fri, 25 Dec 2026 00:00:00 +0000"
     ],
     "sources": [
       {
-        "name": "BBC News World",
-        "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+        "name": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
         "bias": "CENTER"
       }
     ],
-    "id": "story-223"
+    "id": "story-235"
   },
   {
-    "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+    "title": "In call with Macron, Iranian president rejects cyberattack accusations",
     "category": "World",
-    "country": "United Kingdom",
+    "country": "International",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
-      "Reporting Desk: BBC News World",
-      "Source Stamp: Thu, 24 Dec 2026 04:06:39 GMT"
+      "French president urges Tehran to stop &#039;hostile actions&#039; as Paris blames the IRGC for hacks on supermarket fridges.",
+      "Reporting Desk: Al Jazeera English",
+      "Source Stamp: Thu, 24 Dec 2026 23:37:00 +0000"
     ],
     "sources": [
       {
-        "name": "BBC News World",
-        "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+        "name": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
         "bias": "CENTER"
       }
     ],
-    "id": "story-224"
+    "id": "story-236"
   },
   {
-    "title": "US and China agree to extend trade truce by six months",
+    "title": "Libya’s eastern commander hands military command to son in succession move",
     "category": "World",
-    "country": "United Kingdom",
+    "country": "International",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "Reporting Desk: BBC News World",
-      "Source Stamp: Thu, 24 Dec 2026 14:25:11 GMT"
+      "Eastern Libya&#039;s military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
+      "Reporting Desk: Al Jazeera English",
+      "Source Stamp: Thu, 24 Dec 2026 23:28:18 +0000"
     ],
     "sources": [
       {
-        "name": "BBC News World",
-        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+        "name": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
         "bias": "CENTER"
       }
     ],
-    "id": "story-225"
+    "id": "story-237"
+  },
+  {
+    "title": "What’s behind the $1 trillion US holiday shopping spree?",
+    "category": "World",
+    "country": "International",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
+      "Reporting Desk: Al Jazeera English",
+      "Source Stamp: Thu, 24 Dec 2026 22:08:21 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-238"
+  },
+  {
+    "title": "The UN’s blue helmets: Who risks their lives to keep the peace?",
+    "category": "World",
+    "country": "International",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "The top ten contributors to UN peacekeeping missions are all countries from the Global South.",
+      "Reporting Desk: Al Jazeera English",
+      "Source Stamp: Thu, 24 Dec 2026 21:29:16 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-239"
+  },
+  {
+    "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+    "category": "World",
+    "country": "International",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Palestinians mark a muted Christmas Eve under occupation.",
+      "Reporting Desk: Al Jazeera English",
+      "Source Stamp: Thu, 24 Dec 2026 20:30:39 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-240"
+  },
+  {
+    "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+    "category": "World",
+    "country": "International",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.",
+      "Reporting Desk: Al Jazeera English",
+      "Source Stamp: Thu, 24 Dec 2026 20:24:59 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-241"
+  },
+  {
+    "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
+    "category": "World",
+    "country": "International",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Zelenskyy and EU call for short pauses to become long-term peace.",
+      "Reporting Desk: Al Jazeera English",
+      "Source Stamp: Thu, 24 Dec 2026 20:19:29 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-242"
   },
   {
     "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
@@ -4517,16 +4857,16 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-226"
+    "id": "story-243"
   },
   {
-    "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
+    "title": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
     "category": "World",
     "country": "International",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Iraqi gov&#039;t reports &#039;explosion&#039; in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
+      "Iraqi army reports &#039;explosion&#039; in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
       "Reporting Desk: Al Jazeera English",
       "Source Stamp: Thu, 24 Dec 2026 19:36:19 +0000"
     ],
@@ -4537,167 +4877,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-227"
-  },
-  {
-    "title": "Three killed, several injured in Damascus taxi explosion",
-    "category": "World",
-    "country": "International",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "At least three people were killed and seven others injured when a taxi exploded near a security checkpoint.",
-      "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Thu, 24 Dec 2026 19:28:18 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-228"
-  },
-  {
-    "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
-    "category": "World",
-    "country": "International",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Critics say the Trump administration has dropped important standards on how to sift through reports of UFO sightings.",
-      "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Thu, 24 Dec 2026 19:17:56 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-229"
-  },
-  {
-    "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
-    "category": "World",
-    "country": "International",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "US, Canadian astronauts are on the first in series of spacewalks to replace a faulty pump on one of two cooling systems.",
-      "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Thu, 24 Dec 2026 18:51:14 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-230"
-  },
-  {
-    "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
-    "category": "World",
-    "country": "International",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched.",
-      "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Thu, 24 Dec 2026 18:38:02 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-231"
-  },
-  {
-    "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
-    "category": "World",
-    "country": "International",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
-      "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Thu, 24 Dec 2026 18:01:52 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-232"
-  },
-  {
-    "title": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
-    "category": "World",
-    "country": "International",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Sri Lanka stumble in pursuit of India&#039;s 191-8 in second T20, as Tharindu and Kishan hit fifties respectively.",
-      "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Thu, 24 Dec 2026 17:56:22 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-233"
-  },
-  {
-    "title": "Yemen’s children take on the burden of feeding families as war rages",
-    "category": "World",
-    "country": "International",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Yemen&#039;s war and economic struggles drive children into labour markets, becoming lifelines for their families.",
-      "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Thu, 24 Dec 2026 17:38:04 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-234"
-  },
-  {
-    "title": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
-    "category": "World",
-    "country": "International",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "As Manchester United look to rise from the bottom of the Premier League, their manager says January signings are crucial.",
-      "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Thu, 24 Dec 2026 17:21:51 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-235"
+    "id": "story-244"
   },
   {
     "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
@@ -4717,7 +4897,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-236"
+    "id": "story-245"
   },
   {
     "title": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
@@ -4737,7 +4917,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-237"
+    "id": "story-246"
   },
   {
     "title": "U.S. and China agree to extend their trade truce for 6 months",
@@ -4757,7 +4937,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-238"
+    "id": "story-247"
   },
   {
     "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
@@ -4777,7 +4957,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-239"
+    "id": "story-248"
   },
   {
     "title": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
@@ -4797,7 +4977,27 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-240"
+    "id": "story-249"
+  },
+  {
+    "title": "Storms spark US holiday travel chaos",
+    "category": "Governance",
+    "country": "Germany",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel.",
+      "Reporting Desk: Deutsche Welle",
+      "Source Stamp: Recent Wire"
+    ],
+    "sources": [
+      {
+        "name": "Deutsche Welle",
+        "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-rdf",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-250"
   },
   {
     "title": "India and Pakistan close 2026 with old rows, new accusations",
@@ -4817,7 +5017,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-241"
+    "id": "story-251"
   },
   {
     "title": "Why Japan's LGBTQ+ campaigners see resistance as progress",
@@ -4837,7 +5037,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-242"
+    "id": "story-252"
   },
   {
     "title": "Why are Iran's top universities slipping in the rankings?",
@@ -4857,7 +5057,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-243"
+    "id": "story-253"
   },
   {
     "title": "Pakistan's mineral ambitions hampered by division, violence",
@@ -4877,7 +5077,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-244"
+    "id": "story-254"
   },
   {
     "title": "DR Congo: Fighting threatens efforts to contain Ebola",
@@ -4897,7 +5097,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-245"
+    "id": "story-255"
   },
   {
     "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
@@ -4917,7 +5117,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-246"
+    "id": "story-256"
   },
   {
     "title": "Can the US and China preserve their brittle truce in 2027?",
@@ -4937,7 +5137,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-247"
+    "id": "story-257"
   },
   {
     "title": "Clint Eastwood, Hollywood star and director, dies at 96",
@@ -4957,7 +5157,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-248"
+    "id": "story-258"
   },
   {
     "title": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
@@ -4977,27 +5177,27 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-249"
+    "id": "story-259"
   },
   {
-    "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
-    "category": "Governance",
-    "country": "Germany",
+    "title": "Trump says weighing whether Cuba military action necessary",
+    "category": "World",
+    "country": "France",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Donald Trump's 20-point ceasefire plan outlines a path forward for Gaza, but its implementation faces major security and governance obstacles.",
-      "Reporting Desk: Deutsche Welle",
-      "Source Stamp: Recent Wire"
+      "US President Donald Trump said Thursday he would decide in the \"next couple of weeks\" whether launching military operations against Cuba was necessary, dampening expectations of a year-end intervention.",
+      "Reporting Desk: France 24",
+      "Source Stamp: Thu, 24 Dec 2026 21:29:40 GMT"
     ],
     "sources": [
       {
-        "name": "Deutsche Welle",
-        "url": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-world-4025-rdf",
+        "name": "France 24",
+        "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
         "bias": "CENTER"
       }
     ],
-    "id": "story-250"
+    "id": "story-260"
   },
   {
     "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
@@ -5017,7 +5217,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-251"
+    "id": "story-261"
   },
   {
     "title": "France to get accelerated access to pancreatic cancer treatment Rasonque",
@@ -5037,7 +5237,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-252"
+    "id": "story-262"
   },
   {
     "title": "Christmas: What do Ukrainians and Russians think about the truce?",
@@ -5057,7 +5257,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-253"
+    "id": "story-263"
   },
   {
     "title": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
@@ -5077,7 +5277,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-254"
+    "id": "story-264"
   },
   {
     "title": "Ukraine: Is there any chance of an extension to the ceasefire?",
@@ -5097,7 +5297,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-255"
+    "id": "story-265"
   },
   {
     "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
@@ -5117,7 +5317,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-256"
+    "id": "story-266"
   },
   {
     "title": "How to navigate hot-button debates during the Christmas holidays",
@@ -5137,7 +5337,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-257"
+    "id": "story-267"
   },
   {
     "title": "France's presidential election: Shorter campaigns \"favour better-known candidates\"",
@@ -5157,7 +5357,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-258"
+    "id": "story-268"
   },
   {
     "title": "ISS astronauts make Christmas Eve spacewalk to replace failed pump",
@@ -5177,27 +5377,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-259"
-  },
-  {
-    "title": "Ukraine: The Christmas truce takes effect after days of intense strikes",
-    "category": "World",
-    "country": "France",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "No sirens, no explosions… The 48-hour Christmas truce upon between Ukraine and Russia appears to be holding despite hundreds of violations reported by both sides.",
-      "Reporting Desk: France 24",
-      "Source Stamp: Thu, 24 Dec 2026 15:27:23 GMT"
-    ],
-    "sources": [
-      {
-        "name": "France 24",
-        "url": "https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-260"
+    "id": "story-269"
   },
   {
     "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
@@ -5217,7 +5397,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-261"
+    "id": "story-270"
   },
   {
     "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
@@ -5237,7 +5417,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-262"
+    "id": "story-271"
   },
   {
     "title": "US homeland security orders Somali refugees to leave country or be deported",
@@ -5257,7 +5437,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-263"
+    "id": "story-272"
   },
   {
     "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
@@ -5277,7 +5457,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-264"
+    "id": "story-273"
   },
   {
     "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
@@ -5297,7 +5477,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-265"
+    "id": "story-274"
   },
   {
     "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
@@ -5317,7 +5497,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-266"
+    "id": "story-275"
   },
   {
     "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
@@ -5337,7 +5517,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-267"
+    "id": "story-276"
   },
   {
     "title": "Six people arrested in Panama over deaths of two American women",
@@ -5357,7 +5537,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-268"
+    "id": "story-277"
   },
   {
     "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
@@ -5377,7 +5557,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-269"
+    "id": "story-278"
   },
   {
     "title": "US military kills two people in strike on alleged drug boat in Caribbean",
@@ -5397,7 +5577,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-270"
+    "id": "story-279"
   },
   {
     "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
@@ -5417,7 +5597,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-271"
+    "id": "story-280"
   },
   {
     "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
@@ -5437,7 +5617,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-272"
+    "id": "story-281"
   },
   {
     "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
@@ -5457,7 +5637,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-273"
+    "id": "story-282"
   },
   {
     "title": "War-torn Sudan launches polio vaccine drive in 12 states",
@@ -5477,7 +5657,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-274"
+    "id": "story-283"
   },
   {
     "title": "UN urges ratification of cybercrime treaty as threat grows",
@@ -5497,7 +5677,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-275"
+    "id": "story-284"
   },
   {
     "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
@@ -5517,7 +5697,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-276"
+    "id": "story-285"
   },
   {
     "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
@@ -5537,7 +5717,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-277"
+    "id": "story-286"
   },
   {
     "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
@@ -5557,7 +5737,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-278"
+    "id": "story-287"
   },
   {
     "title": "Iran: Repression intensifies a year after protest crackdown",
@@ -5577,7 +5757,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-279"
+    "id": "story-288"
   },
   {
     "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
@@ -5597,6 +5777,6 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-280"
+    "id": "story-289"
   }
 ]
