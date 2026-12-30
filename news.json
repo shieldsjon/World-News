@@ -1,5 +1,45 @@
 [
   {
+    "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "A series of monster storms forecast to bring several days of soaking rains and extraordinary amounts of snow bore down on California while the East Coast continued to dig out from a nor'easter.",
+      "Reporting Desk: NPR US News",
+      "Source Stamp: Wed, 30 Dec 2026 01:06:05 -0500"
+    ],
+    "sources": [
+      {
+        "name": "NPR US News",
+        "url": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-1"
+  },
+  {
+    "title": "UN Condemns U.S. Strikes while Miami cheers",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
+      "Reporting Desk: NPR US News",
+      "Source Stamp: Tue, 29 Dec 2026 17:11:00 -0500"
+    ],
+    "sources": [
+      {
+        "name": "NPR US News",
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-2"
+  },
+  {
     "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
     "category": "U.S.",
     "country": "United States",
@@ -17,7 +57,47 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-1"
+    "id": "story-3"
+  },
+  {
+    "title": "Texas Landowners push back against the Trump administration's border wall plans",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "The Trump administration wants to build border wall through these landowners' property in south Texas.",
+      "Reporting Desk: NPR US News",
+      "Source Stamp: Tue, 29 Dec 2026 16:46:38 -0500"
+    ],
+    "sources": [
+      {
+        "name": "NPR US News",
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6073039/border-wall-rio-grande-texas-trump",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-4"
+  },
+  {
+    "title": "The last working day for Link, the hospital dog",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "It can be difficult to leave a job, and a retirement can have a huge impact on a working environment. That was especially true for one worker at a children's hospital in Missouri",
+      "Reporting Desk: NPR US News",
+      "Source Stamp: Tue, 29 Dec 2026 16:46:35 -0500"
+    ],
+    "sources": [
+      {
+        "name": "NPR US News",
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6069964/the-last-working-day-for-link-the-hospital-dog",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-5"
   },
   {
     "title": "Life goes on in Havana the day after",
@@ -37,7 +117,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-2"
+    "id": "story-6"
   },
   {
     "title": "Spacewalk to replace faulty pump on ISS successful",
@@ -57,7 +137,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-3"
+    "id": "story-7"
   },
   {
     "title": "8,000-year-old cave art under threat from mining boom in Turkey",
@@ -77,7 +157,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-4"
+    "id": "story-8"
   },
   {
     "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
@@ -97,7 +177,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-5"
+    "id": "story-9"
   },
   {
     "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
@@ -117,103 +197,23 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-6"
-  },
-  {
-    "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
-      "Reporting Desk: NPR US News",
-      "Source Stamp: Tue, 29 Dec 2026 07:28:58 -0500"
-    ],
-    "sources": [
-      {
-        "name": "NPR US News",
-        "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-7"
-  },
-  {
-    "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted \"to protect the American homeland from a growing offensive military threat.\" But even major U.S. allies showed skepticism.",
-      "Reporting Desk: NPR US News",
-      "Source Stamp: Tue, 29 Dec 2026 06:20:54 -0500"
-    ],
-    "sources": [
-      {
-        "name": "NPR US News",
-        "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-8"
-  },
-  {
-    "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return.",
-      "Reporting Desk: NPR US News",
-      "Source Stamp: Tue, 29 Dec 2026 05:00:00 -0500"
-    ],
-    "sources": [
-      {
-        "name": "NPR US News",
-        "url": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-9"
-  },
-  {
-    "title": "In Memoriam 2026: The Musicians We Lost",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Music imprints on us through the people who make it, and the effect lingers after they are gone. We remember the singers, songwriters, instrumentalists and others the world of music lost in 2026.",
-      "Reporting Desk: NPR US News",
-      "Source Stamp: Tue, 29 Dec 2026 05:00:00 -0500"
-    ],
-    "sources": [
-      {
-        "name": "NPR US News",
-        "url": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
-        "bias": "CENTER"
-      }
-    ],
     "id": "story-10"
   },
   {
-    "title": "How Cuban Americans are reacting to US military strike on Cuba",
+    "title": "Cuba live updates: Trump says Rubio has delivered the US 'terms' to Cuba",
     "category": "U.S.",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Cuban Americans are speaking out following a U.S. military strike on Cuba early Monday.",
+      "President Donald Trump said early Monday morning that the U.S. launched \"a precision strike against Cuba to eliminate its offensive drone and missile program.\"",
       "Reporting Desk: ABC News US",
-      "Source Stamp: Tue, 29 Dec 2026 14:45:31 -0500"
+      "Source Stamp: Wed, 30 Dec 2026 00:43:07 -0500"
     ],
     "sources": [
       {
         "name": "ABC News US",
-        "url": "https://abcnews.com/GMA/News/cuban-americans-speak-us-military-strike-cuba/story?id=139234639",
+        "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
         "bias": "CENTER"
       }
     ],
@@ -268,7 +268,7 @@
     "keyFacts": [
       "The hippo, which is still unnamed, was born at the Metro Richmond Zoo, in Moseley, Virginia, on Dec. 21.",
       "Reporting Desk: ABC News US",
-      "Source Stamp: Tue, 29 Dec 2026 17:34:52 -0500"
+      "Source Stamp: Tue, 29 Dec 2026 21:23:39 -0500"
     ],
     "sources": [
       {
@@ -278,6 +278,26 @@
       }
     ],
     "id": "story-14"
+  },
+  {
+    "title": "WATCH:  Baby's hippo's debut at Virginia zoo draws big crowds",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "A rare, endangered baby Pygmy hippopotamus made his debut at the Metro Richmond Zoo. Born just before Christmas, the zoo is now calling on the public to help name him.",
+      "Reporting Desk: ABC News US",
+      "Source Stamp: Wed, 30 Dec 2026 01:20:26 -0500"
+    ],
+    "sources": [
+      {
+        "name": "ABC News US",
+        "url": "https://abcnews.com/video/139246683/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-15"
   },
   {
     "title": "WATCH:  Baby Fever: Animal Edition",
@@ -297,7 +317,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-15"
+    "id": "story-16"
   },
   {
     "title": "WATCH:  Which stars will dominate the Grammys in 2027?",
@@ -317,7 +337,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-16"
+    "id": "story-17"
   },
   {
     "title": "WATCH:  'The Year' celebrates the heroes of 2026",
@@ -337,7 +357,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-17"
+    "id": "story-18"
   },
   {
     "title": "WATCH:  How people are saying 'good riddance' to 2026",
@@ -357,7 +377,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-18"
+    "id": "story-19"
   },
   {
     "title": "WATCH:  A look back at the stories that mattered in 2026",
@@ -377,27 +397,167 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-19"
+    "id": "story-20"
   },
   {
-    "title": "WATCH:  The US and Cuba's complex history",
+    "title": "Officials say storm could force decision on whether to postpone Rose Parade",
     "category": "U.S.",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Since the 1950's the relationship between Cuba and the U.S. has been fraught by political tension, economic sanctions and waves of migration. ABC News' Reena Roy has more.",
-      "Reporting Desk: ABC News US",
-      "Source Stamp: Mon, 28 Dec 2026 13:46:21 -0500"
+      "An incoming winter storm could potentially force the postponement of the New Year's Day Rose Parade in Pasadena for the first time in the event's 138-year history.",
+      "Reporting Desk: CBS News Main",
+      "Source Stamp: Wed, 30 Dec 2026 00:24:00 -0500"
     ],
     "sources": [
       {
-        "name": "ABC News US",
-        "url": "https://abcnews.com/video/139217350/",
+        "name": "CBS News Main",
+        "url": "https://www.cbsnews.com/news/rose-parade-date-change-potential-2027-pasadena-los-angeles-winter-storm/",
         "bias": "CENTER"
       }
     ],
-    "id": "story-20"
+    "id": "story-21"
+  },
+  {
+    "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
+      "Reporting Desk: CBS News Main",
+      "Source Stamp: Tue, 29 Dec 2026 21:58:00 -0500"
+    ],
+    "sources": [
+      {
+        "name": "CBS News Main",
+        "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-22"
+  },
+  {
+    "title": "Paid early access to Trump posts likely unconstitutional, judge says",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "A federal judge says President Trump is likely violating the Constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform before the general public sees them.",
+      "Reporting Desk: CBS News Main",
+      "Source Stamp: Tue, 29 Dec 2026 20:01:42 -0500"
+    ],
+    "sources": [
+      {
+        "name": "CBS News Main",
+        "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-23"
+  },
+  {
+    "title": "New details emerge after woman killed by Oregon police officer",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Katie Timmerman, who was shot and killed by a police officer outside a grocery store in rural Oregon, was unarmed, according to state investigators.",
+      "Reporting Desk: CBS News Main",
+      "Source Stamp: Tue, 29 Dec 2026 19:46:20 -0500"
+    ],
+    "sources": [
+      {
+        "name": "CBS News Main",
+        "url": "https://www.cbsnews.com/news/katie-timmernan-shot-killed-oregon-police-officer-unarmed-investigators-say/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-24"
+  },
+  {
+    "title": "It's the Golden Age of streaming for animal lovers",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "On Zoo Atlanta's Panda Cam, new arrivals Ping Ping and Fu Shuang are a must-see stream for panda-holics. Mark Strassmann has the story.",
+      "Reporting Desk: CBS News Main",
+      "Source Stamp: Tue, 29 Dec 2026 19:41:33 -0500"
+    ],
+    "sources": [
+      {
+        "name": "CBS News Main",
+        "url": "https://www.cbsnews.com/video/its-golden-age-of-streaming-animal-lovers/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-25"
+  },
+  {
+    "title": "Mounting questions over fatal police shooting of unarmed woman in Oregon",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Bystander video appears to show the moments following the fatal police shooting of 26-year-old Katherine Timmerman in Eastern Oregon. Tom Hanson reports.",
+      "Reporting Desk: CBS News Main",
+      "Source Stamp: Tue, 29 Dec 2026 19:36:00 -0500"
+    ],
+    "sources": [
+      {
+        "name": "CBS News Main",
+        "url": "https://www.cbsnews.com/video/mounting-questions-over-fatal-police-shooting-unarmed-woman-oregon/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-26"
+  },
+  {
+    "title": "Nor'easter leaves several dead, while West braces for a cascade of storms",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "2026 is roaring to a close with hard-hitting weather on both coasts. Monday's nor'easter killed at least several people, mostly from falling trees. In the West, a cascade of storms is coming, threatening to unleash floods and snow. Rob Marciano cover...",
+      "Reporting Desk: CBS News Main",
+      "Source Stamp: Tue, 29 Dec 2026 19:29:00 -0500"
+    ],
+    "sources": [
+      {
+        "name": "CBS News Main",
+        "url": "https://www.cbsnews.com/video/noreaster-leaves-several-dead-while-west-braces-cascade-of-storms/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-27"
+  },
+  {
+    "title": "U.S. flu cases on the rise amid holiday gatherings",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Heading into New Year's weekend, health officials are warning that the flu is spreading. Dr. Jon LaPook has more.",
+      "Reporting Desk: CBS News Main",
+      "Source Stamp: Tue, 29 Dec 2026 19:23:21 -0500"
+    ],
+    "sources": [
+      {
+        "name": "CBS News Main",
+        "url": "https://www.cbsnews.com/video/us-flu-cases-on-rise-amid-holiday-gatherings/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-28"
   },
   {
     "title": "Fidel Castro's daughter says Cuba's government needs to be \"pushed out\"",
@@ -417,203 +577,43 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-21"
-  },
-  {
-    "title": "U.N. chief, U.S. allies condemn Cuba strikes at emergency meeting",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
-      "Reporting Desk: CBS News Main",
-      "Source Stamp: Tue, 29 Dec 2026 19:16:50 -0500"
-    ],
-    "sources": [
-      {
-        "name": "CBS News Main",
-        "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-22"
-  },
-  {
-    "title": "Elizabeth Holmes pushes to vacate fraud conviction over data trove",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "A district judge did not make any rulings during a Tuesday status conference on Theranos founder Elizabeth Holmes' attempt to vacate her conviction.",
-      "Reporting Desk: CBS News Main",
-      "Source Stamp: Tue, 29 Dec 2026 18:43:04 -0500"
-    ],
-    "sources": [
-      {
-        "name": "CBS News Main",
-        "url": "https://www.cbsnews.com/news/elizabeth-holmes-fraud-conviction-theranos-lab-data-billy-evans/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-23"
-  },
-  {
-    "title": "Many Cuban Americans celebrate, others express fear for loved ones following U.S. strikes",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "CBS News' Cristian Benavides reports on the reactions among Cuban Americans to the U.S. strikes against the island nation.",
-      "Reporting Desk: CBS News Main",
-      "Source Stamp: Tue, 29 Dec 2026 18:33:42 -0500"
-    ],
-    "sources": [
-      {
-        "name": "CBS News Main",
-        "url": "https://www.cbsnews.com/video/some-cuban-americans-celebrate-others-express-fear-for-loved-ones-following-us-strikes/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-24"
-  },
-  {
-    "title": "Paid early access to Trump posts likely unconstitutional, judge says",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "A federal judge says President Trump is likely violating the Constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform before the general public sees them.",
-      "Reporting Desk: CBS News Main",
-      "Source Stamp: Tue, 29 Dec 2026 18:32:00 -0500"
-    ],
-    "sources": [
-      {
-        "name": "CBS News Main",
-        "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-25"
-  },
-  {
-    "title": "U.N. Security Council holds emergency meeting on U.S. strikes against Cuba",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "The United Nations Security Council held an emergency meeting Tuesday to discuss the United States' strikes on Cuba. U.N. Secretary-General António Guterres denounced the attack, while U.S. Ambassador Mike Waltz insisted that President Trump \"did his...",
-      "Reporting Desk: CBS News Main",
-      "Source Stamp: Tue, 29 Dec 2026 17:56:00 -0500"
-    ],
-    "sources": [
-      {
-        "name": "CBS News Main",
-        "url": "https://www.cbsnews.com/video/united-nations-security-council-holds-emergency-meeting-on-us-strikes-on-cuba/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-26"
-  },
-  {
-    "title": "State of the humanitarian situation in Cuba",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Cuba has seen a massive population loss since 2020. Will Freeman, Latin American studies fellow at the Council on Foreign Relations, joins CBS News to discuss the conditions on the island. And Cristian Benavides reports on the feelings among Cuban-Am...",
-      "Reporting Desk: CBS News Main",
-      "Source Stamp: Tue, 29 Dec 2026 17:46:28 -0500"
-    ],
-    "sources": [
-      {
-        "name": "CBS News Main",
-        "url": "https://www.cbsnews.com/video/state-of-the-humanitarian-situation-in-cuba/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-27"
-  },
-  {
-    "title": "Billy Evans says judge \"is taking this seriously\" as Elizabeth Holmes fights conviction",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Billy Evans, Elizabeth Holmes' partner, told CBS News that he's optimistic after her new legal team appeared in federal court Tuesday in a bid to overturn her fraud conviction. He said the judge \"is taking this seriously,\" while her lawyers argue fil...",
-      "Reporting Desk: CBS News Main",
-      "Source Stamp: Tue, 29 Dec 2026 17:01:45 -0500"
-    ],
-    "sources": [
-      {
-        "name": "CBS News Main",
-        "url": "https://www.cbsnews.com/video/billy-evans-judge-elizabeth-holmes-seeks-overturn-conviction/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-28"
-  },
-  {
-    "title": "Woman shot and killed by police officer in Oregon was unarmed, investigators say",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Oregon state investigators say the woman who was killed by a police officer outside a grocery store earlier this month was unarmed. Katie Timmerman, 26, was traveling to Utah to see her family ahead of the holidays. CBS News' Tom Hanson reports.",
-      "Reporting Desk: CBS News Main",
-      "Source Stamp: Tue, 29 Dec 2026 16:57:18 -0500"
-    ],
-    "sources": [
-      {
-        "name": "CBS News Main",
-        "url": "https://www.cbsnews.com/video/woman-shot-and-killed-by-police-officer-in-oregon-was-unarmed-investigators-say/",
-        "bias": "CENTER"
-      }
-    ],
     "id": "story-29"
   },
   {
-    "title": "Lindsay Clancy to make court appearance ahead of new trial",
+    "title": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
     "category": "U.S.",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Lindsay Clancy will appear in court on Wednesday ahead of her new trial for the killings of her three children, which is set for March. CBS News legal contributor Rebecca Roiphe explains what to expect.",
+      "Alina Fernández, the estranged daughter of Fidel Castro, the late Cuban revolutionary-turned-dictator, shared her message of hope with Cristian Benavides. She also warned not to underestimate the Cuban regime.",
       "Reporting Desk: CBS News Main",
-      "Source Stamp: Tue, 29 Dec 2026 16:54:06 -0500"
+      "Source Stamp: Tue, 29 Dec 2026 19:17:50 -0500"
     ],
     "sources": [
       {
         "name": "CBS News Main",
-        "url": "https://www.cbsnews.com/video/lindsay-clancy-to-make-court-appearance-ahead-of-new-trial-in-march/",
+        "url": "https://www.cbsnews.com/video/fidel-castros-estranged-daughter-warns-us-not-underestimate-cuba/",
         "bias": "CENTER"
       }
     ],
     "id": "story-30"
   },
   {
-    "title": "Amb. Waltz says ‘all options’ remain on the table after U.S. strikes on Cuba",
+    "title": "Trump says weapons in Cuba could have come from Iran",
     "category": "U.S.",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "U.S. ambassador to the United Nations Mike Waltz defends President Trump’s decision to strike Cuba and argues the president could not wait to address growing threats to American interests.",
+      "President Trump said that Cuba could have obtained \"very powerful\" weapons from Iran during remarks at the Shield of Americas leaders meeting. This comes after indicating yesterday that Cuba was being armed by other nations.",
       "Reporting Desk: NBC News Top Stories",
-      "Source Stamp: Tue, 29 Dec 2026 22:14:02 GMT"
+      "Source Stamp: Wed, 30 Dec 2026 02:11:45 GMT"
     ],
     "sources": [
       {
         "name": "NBC News Top Stories",
-        "url": "https://www.nbcnews.com/meet-the-press/video/amb-waltz-says-all-options-remain-on-the-table-after-u-s-strikes-on-cuba-276055621735",
+        "url": "https://www.nbcnews.com/video/trump-says-weapons-in-cuba-could-have-come-from-iran-276067909671",
         "bias": "CENTER"
       }
     ],
@@ -660,20 +660,20 @@
     "id": "story-33"
   },
   {
-    "title": "A year of extreme heat and storms draws to a close, with more El Niño-fueled extremes ahead",
+    "title": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
     "category": "U.S.",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "A powerful combination of climate change and El Niño has made 2026 yet another year of extremes, with record-breaking high temperatures and potent storms.",
+      "California could be walloped by an extended rain event that’ll bring a threat of floods Wednesday through Friday, New Year’s Day, with more likely to come on the weekend, forecasters said.",
       "Reporting Desk: NBC News Top Stories",
-      "Source Stamp: Tue, 29 Dec 2026 11:03:40 GMT"
+      "Source Stamp: Wed, 30 Dec 2026 04:58:03 GMT"
     ],
     "sources": [
       {
         "name": "NBC News Top Stories",
-        "url": "https://www.nbcnews.com/news/us-news/weather-year-in-review-el-nino-2026-rcna612926",
+        "url": "https://www.nbcnews.com/weather/storms/tornado-threat-los-angeles-california-rain-snow-storm-rcna616992",
         "bias": "CENTER"
       }
     ],
@@ -780,24 +780,124 @@
     "id": "story-39"
   },
   {
-    "title": "U.N. Ambassador Mike Waltz declines to say Cuba posed an imminent threat to the U.S.",
-    "category": "U.S.",
+    "title": "Elizabeth Holmes’s new legal team has past ties to Trump",
+    "category": "Governance",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "The U.S. ambassador to the U.N., who will be the new White House press secretary, said President Trump “wasn’t going to wait” for Cuba to take action against the U.S.",
-      "Reporting Desk: NBC News Top Stories",
-      "Source Stamp: Tue, 29 Dec 2026 23:33:45 GMT"
+      "Disgraced Theranos founder Elizabeth Holmes recently replaced her longtime legal team with a new law firm that has ties to President Trump, according to court filings. “Given the Government’s misconduct, as alleged in our motion, the Court should vac...",
+      "Reporting Desk: The Hill",
+      "Source Stamp: Wed, 30 Dec 2026 03:39:52 +0000"
     ],
     "sources": [
       {
-        "name": "NBC News Top Stories",
-        "url": "https://www.nbcnews.com/politics/trump-administration/mike-waltz-declines-say-cuba-posed-imminent-threat-us-rcna616970",
+        "name": "The Hill",
+        "url": "https://thehill.com/policy/technology/6307233-elizabeth-holmes-trump-legal-ties/",
         "bias": "CENTER"
       }
     ],
     "id": "story-40"
+  },
+  {
+    "title": "Haley criticizes President Trump for military strikes against Cuba",
+    "category": "Governance",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Former United Nations Ambassador Nikki Haley criticized President Trump for recent U.S. military strikes on a facility believed to belong to the Cuban armed forces in a social media post Tuesday. “Right now we need to focus on what makes our party st...",
+      "Reporting Desk: The Hill",
+      "Source Stamp: Wed, 30 Dec 2026 02:31:33 +0000"
+    ],
+    "sources": [
+      {
+        "name": "The Hill",
+        "url": "https://thehill.com/homenews/administration/6307217-nikki-haley-criticizes-trump-cuba-strike/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-41"
+  },
+  {
+    "title": "Voters said no to data centers. Now SpaceX is launching them into space.",
+    "category": "Governance",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "No one owns the nighttime sky, but Elon Musk acts as though he does.",
+      "Reporting Desk: The Hill",
+      "Source Stamp: Wed, 30 Dec 2026 02:30:00 +0000"
+    ],
+    "sources": [
+      {
+        "name": "The Hill",
+        "url": "https://thehill.com/opinion/technology/6304721-spacex-starmind-orbital-data-centers/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-42"
+  },
+  {
+    "title": "Trump says Rubio and Cuban government having “extremely good talks”",
+    "category": "Governance",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "President Trump said Tuesday that Secretary of State Marco Rubio is having “extremely good talks” with the Cuban government. “I think I can say that he&#8217;s having extremely good talks. We want to see a free Cuba, and I think it&#8217;s going to h...",
+      "Reporting Desk: The Hill",
+      "Source Stamp: Wed, 30 Dec 2026 02:11:17 +0000"
+    ],
+    "sources": [
+      {
+        "name": "The Hill",
+        "url": "https://thehill.com/homenews/administration/6307201-trump-rubio-cuba-talks/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-43"
+  },
+  {
+    "title": "Meta exec said AI tech will slowly hollow out ‘the entirety of human society’: Report",
+    "category": "Governance",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Meta’s chief AI officer reportedly suggested at a private retreat over the summer that evolving technologies would replace humans in the workforce in the coming years. “We will all recognize that obviously the AI is going to be better at making money...",
+      "Reporting Desk: The Hill",
+      "Source Stamp: Wed, 30 Dec 2026 01:15:37 +0000"
+    ],
+    "sources": [
+      {
+        "name": "The Hill",
+        "url": "https://thehill.com/policy/technology/6307099-meta-executive-alexandr-wang-ai-comments/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-44"
+  },
+  {
+    "title": "Whitmer opts into Trump-backed scholarship tax credit",
+    "category": "Governance",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Outgoing Michigan Gov. Gretchen Whitmer (D) announced Tuesday she is opting her state into President Trump&#8217;s Federal Scholarship Tax Credit program, joining a small group of Democrats to enroll in the initiative despite the intraparty controver...",
+      "Reporting Desk: The Hill",
+      "Source Stamp: Wed, 30 Dec 2026 01:05:57 +0000"
+    ],
+    "sources": [
+      {
+        "name": "The Hill",
+        "url": "https://thehill.com/homenews/state-watch/6307092-whitmer-opts-michigan-trump-federal-scholarship/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-45"
   },
   {
     "title": "Talarico among 4 newcomers on Arms Services panel",
@@ -817,7 +917,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-41"
+    "id": "story-46"
   },
   {
     "title": "Rosario Dawson urges ban of pesticide paraquat as Trump tells EPA to expedite review",
@@ -837,7 +937,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-42"
+    "id": "story-47"
   },
   {
     "title": "Trump holds Shield of the Americas meeting: What to know",
@@ -857,7 +957,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-43"
+    "id": "story-48"
   },
   {
     "title": "Trump’s paid early access to Truth Social posts for Wall Street likely unconstitutional: Judge",
@@ -877,127 +977,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-44"
-  },
-  {
-    "title": "Cuba strikes raise questions for possible Rubio White House bid",
-    "category": "Governance",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "The Trump administration’s decision to strike Cuba this week threatens to become a political liability for Secretary of State Marco Rubio amid speculation he could mount a 2028 bid. The prominent defense hawk and son of Cuban immigrants is engaged in...",
-      "Reporting Desk: The Hill",
-      "Source Stamp: Tue, 29 Dec 2026 22:49:58 +0000"
-    ],
-    "sources": [
-      {
-        "name": "The Hill",
-        "url": "https://thehill.com/homenews/administration/6306985-rubio-trump-cuba-strikes/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-45"
-  },
-  {
-    "title": "FAA loosens flight restrictions over Cuba following US military strikes",
-    "category": "Governance",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "The Federal Aviation Administration (FAA) eased some restrictions Tuesday after it prohibited American commercial flights from flying in Cuban airspace Monday following the U.S. strikes on the island nation. The agency issued restrictions Monday that...",
-      "Reporting Desk: The Hill",
-      "Source Stamp: Tue, 29 Dec 2026 22:48:51 +0000"
-    ],
-    "sources": [
-      {
-        "name": "The Hill",
-        "url": "https://thehill.com/policy/transportation/6306956-faa-eases-cuba-flight-restrictions/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-46"
-  },
-  {
-    "title": "El-Sayed, other incoming Democrats pose for Vanity Fair spread",
-    "category": "Governance",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Sen.-elect Abdul El-Sayed (D-Mich.) posed for a recent Vanity Fair spread alongside other incoming Democratic lawmakers emblematic of this year’s historic election cycle.  El-Sayed was photographed by Vanity Fair on a balcony of his temporary offices...",
-      "Reporting Desk: The Hill",
-      "Source Stamp: Tue, 29 Dec 2026 22:45:24 +0000"
-    ],
-    "sources": [
-      {
-        "name": "The Hill",
-        "url": "https://thehill.com/media/6306893-vanity-fair-historic-lawmakers-spread/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-47"
-  },
-  {
-    "title": "Trump signs sweeping bipartisan health package into law",
-    "category": "Governance",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "President Trump signed into law the bipartisan healthcare package that Congress passed just before leaving Washington for the year, a White House spokesperson said Tuesday.  The Health Care Extenders and Improvement Act is a grab bag of several modes...",
-      "Reporting Desk: The Hill",
-      "Source Stamp: Tue, 29 Dec 2026 22:09:15 +0000"
-    ],
-    "sources": [
-      {
-        "name": "The Hill",
-        "url": "https://thehill.com/policy/healthcare/6306837-trump-signs-healthcare-package/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-48"
-  },
-  {
-    "title": "House Judiciary Democrat: Trump ‘trying to provoke’ impeachment over Cuba strikes",
-    "category": "Governance",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Rep. Hank Johnson (D-Ga.) said he thought President Trump’s decision to strike weapons facilities in Havana was meant to provoke Democrats into impeaching him for a third time — an idea which Johnson, a member of the House Judiciary Committee, endors...",
-      "Reporting Desk: The Hill",
-      "Source Stamp: Tue, 29 Dec 2026 22:04:16 +0000"
-    ],
-    "sources": [
-      {
-        "name": "The Hill",
-        "url": "https://thehill.com/homenews/house/6306866-democrats-impeach-trump-cuba/",
-        "bias": "CENTER"
-      }
-    ],
     "id": "story-49"
-  },
-  {
-    "title": "Which committee assignments did new Senate Democrats land?",
-    "category": "Governance",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Incoming Senate Majority Leader Chuck Schumer (D-N.Y.) unveiled his caucus’s committee assignments for the 120th Congress, handing some incoming first-term senators favorable placements as Democrats prepare to take sizable majorities in both chambers...",
-      "Reporting Desk: The Hill",
-      "Source Stamp: Tue, 29 Dec 2026 21:52:00 +0000"
-    ],
-    "sources": [
-      {
-        "name": "The Hill",
-        "url": "https://thehill.com/the-120/6306695-schumer-unveils-senate-committee-assignments/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-50"
   },
   {
     "title": "Beloved children's retailer shuts some of its California stores",
@@ -1017,7 +997,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-51"
+    "id": "story-50"
   },
   {
     "title": "Global condemnation of Cuba strikes leaves Trump isolated",
@@ -1037,7 +1017,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-52"
+    "id": "story-51"
   },
   {
     "title": "Air taxi company Wisk Aero to lay off hundreds following Archer takeover",
@@ -1054,6 +1034,26 @@
       {
         "name": "Los Angeles Times",
         "url": "https://www.latimes.com/business/story/2026-12-29/air-taxi-company-wisk-aero-to-lay-off-hundreds-following-archer-takeover",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-52"
+  },
+  {
+    "title": "A hidden scanner found in Claude's desktop app raises questions about AI privacy",
+    "category": "U.S.",
+    "country": "United States",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "An Anthropic staffer said the test, called \"Umber Finch,\" was meant to catch account farms and resellers and did not read users' chats.",
+      "Reporting Desk: Los Angeles Times",
+      "Source Stamp: Tue, 29 Dec 2026 11:00:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Los Angeles Times",
+        "url": "https://www.latimes.com/business/technology/story/2026-12-29/hidden-scanner-found-in-claude-app-raises-questions-about-ai-privacy",
         "bias": "LEFT"
       }
     ],
@@ -1100,26 +1100,6 @@
     "id": "story-55"
   },
   {
-    "title": "A hidden scanner found in Claude's desktop app raises questions about AI privacy",
-    "category": "U.S.",
-    "country": "United States",
-    "leaning": "LEFT",
-    "feelGood": false,
-    "keyFacts": [
-      "An Anthropic staffer said the test, called \"Umber Finch,\" was meant to catch account farms and resellers and did not read users' chats.",
-      "Reporting Desk: Los Angeles Times",
-      "Source Stamp: Tue, 29 Dec 2026 11:00:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Los Angeles Times",
-        "url": "https://www.latimes.com/business/technology/story/2026-12-29/hidden-scanner-found-in-claude-app-raises-questions-about-ai-privacy",
-        "bias": "LEFT"
-      }
-    ],
-    "id": "story-56"
-  },
-  {
     "title": "A U.S. attack shakes Cuba — and exposes deep divisions over its future",
     "category": "U.S.",
     "country": "United States",
@@ -1137,7 +1117,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-57"
+    "id": "story-56"
   },
   {
     "title": "Cuba attack deepens congressional clash over Trump's war powers",
@@ -1157,7 +1137,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-58"
+    "id": "story-57"
   },
   {
     "title": "See's Candies shuts three California stores as shoppers pull back on spending",
@@ -1177,7 +1157,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-59"
+    "id": "story-58"
   },
   {
     "title": "U.S. attacks Cuba, saying it had weapons posing a 'direct threat'",
@@ -1197,7 +1177,47 @@
         "bias": "LEFT"
       }
     ],
+    "id": "story-59"
+  },
+  {
+    "title": "Critics see an ulterior motive in Trump’s explanation for Cuba assault",
+    "category": "World",
+    "country": "Canada",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "U.S. President faces backlash for his claims that Cuba posed a threat, with some alleging he instead wants to force a Venezuela-style deal",
+      "Reporting Desk: Globe and Mail",
+      "Source Stamp: Wed, 30 Dec 2026 01:31:43 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Globe and Mail",
+        "url": "https://www.theglobeandmail.com/world/us-politics/article-trump-explanation-cuba-attack-critics/",
+        "bias": "CENTER"
+      }
+    ],
     "id": "story-60"
+  },
+  {
+    "title": "The cycling world says arrivederci to Italian bike maestro Ernesto Colnago",
+    "category": "World",
+    "country": "Canada",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "The founder and pioneering bike maker was a global legend with a flair for technology and branding",
+      "Reporting Desk: Globe and Mail",
+      "Source Stamp: Tue, 29 Dec 2026 20:02:23 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Globe and Mail",
+        "url": "https://www.theglobeandmail.com/world/article-ernesto-colnago-italy-cycling-pioneer-colnago-death/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-61"
   },
   {
     "title": "U.S., Cuban diplomats spar during emergency UN Security Council meeting",
@@ -1217,7 +1237,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-61"
+    "id": "story-62"
   },
   {
     "title": "Roughly $30-million in alleged fraud tied to B.C. student loan program last year, court documents say",
@@ -1234,26 +1254,6 @@
       {
         "name": "Globe and Mail",
         "url": "https://www.theglobeandmail.com/canada/article-bc-student-loans-fraud-court-documents/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-62"
-  },
-  {
-    "title": "The cycling world says arrivederci to Italian bike maestro Ernesto Colnago",
-    "category": "World",
-    "country": "Canada",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "The founder and pioneering bike maker was a global legend with a flair for technology and branding",
-      "Reporting Desk: Globe and Mail",
-      "Source Stamp: Tue, 29 Dec 2026 20:02:23 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Globe and Mail",
-        "url": "https://www.theglobeandmail.com/world/article-ernesto-colnago-italy-cycling-pioneer-colnago-death/",
         "bias": "CENTER"
       }
     ],
@@ -1380,24 +1380,104 @@
     "id": "story-69"
   },
   {
-    "title": "Russia and Ukraine to exchange more prisoners of war this week",
+    "title": "Flames beat Sharks 5-1 to set obscure NHL record",
     "category": "World",
     "country": "Canada",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Kyiv warns that Moscow is preparing a major missile attack before an upcoming ceasefire",
-      "Reporting Desk: Globe and Mail",
-      "Source Stamp: Tue, 29 Dec 2026 17:49:23 +0000"
+      "Setting an obscure NHL record was met with bemusement by the team that achieved it.",
+      "Reporting Desk: Global News Canada",
+      "Source Stamp: Wed, 30 Dec 2026 05:51:49 +0000"
     ],
     "sources": [
       {
-        "name": "Globe and Mail",
-        "url": "https://www.theglobeandmail.com/world/article-russia-ukraine-prisoner-swap/",
+        "name": "Global News Canada",
+        "url": "https://globalnews.ca/news/12209774/flames-beat-sharks-5-1-to-set-obscure-nhl-record/",
         "bias": "CENTER"
       }
     ],
     "id": "story-70"
+  },
+  {
+    "title": "Coronato leads the Flames to a 5-1 victory over San Jose, halting Sharks’ win streak at 7 games",
+    "category": "World",
+    "country": "Canada",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "CALGARY, Alberta (AP) — Matt Coronato scored twice for the Calgary Flames in a 5-1 win over San Jose on Tuesday night, haltimg the Sharks' seven-game win streak.",
+      "Reporting Desk: Global News Canada",
+      "Source Stamp: Wed, 30 Dec 2026 04:15:26 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Global News Canada",
+        "url": "https://globalnews.ca/news/12209705/coronato-leads-the-flames-to-a-5-1-victory-over-san-jose-halting-sharks-win-streak-at-7-games/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-71"
+  },
+  {
+    "title": "Flames beat Sharks 5-1, set obscure NHL record",
+    "category": "World",
+    "country": "Canada",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Matt Coronato scored a pair of goals for the Calgary Flames in a 5-1 win over the visiting San Jose Sharks on Tuesday.",
+      "Reporting Desk: Global News Canada",
+      "Source Stamp: Wed, 30 Dec 2026 03:57:52 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Global News Canada",
+        "url": "https://globalnews.ca/news/12209697/flames-beat-sharks-5-1-set-obscure-nhl-record/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-72"
+  },
+  {
+    "title": "Senators jump on Stars early en route to 5-2 win",
+    "category": "World",
+    "country": "Canada",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Shane Pinto and Claude Giroux each had a goal and an assist as the Ottawa Senators defeated the Dallas Stars 5-2 on Tuesday.",
+      "Reporting Desk: Global News Canada",
+      "Source Stamp: Wed, 30 Dec 2026 02:50:17 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Global News Canada",
+        "url": "https://globalnews.ca/news/12209654/senators-jump-on-stars-early-en-route-to-5-2-win/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-73"
+  },
+  {
+    "title": "Kvasnicka scores in OT, U.S. beats Finland 2-1 in World Junior hockey",
+    "category": "World",
+    "country": "Canada",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Jacob Kvasnicka scored in OT off a feed from teammate Wyatt Cullen to give the United States a 2-1 victory over Finland at the world junior hockey championship on Tuesday.",
+      "Reporting Desk: Global News Canada",
+      "Source Stamp: Wed, 30 Dec 2026 01:00:02 +0000"
+    ],
+    "sources": [
+      {
+        "name": "Global News Canada",
+        "url": "https://globalnews.ca/news/12209568/world-juniors-us-finland-december-29/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-74"
   },
   {
     "title": "Alberta Mountie injured after cruiser rammed near Valleyview",
@@ -1417,7 +1497,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-71"
+    "id": "story-75"
   },
   {
     "title": "Double stabbing at New Westminster park leads to hospital assault",
@@ -1437,7 +1517,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-72"
+    "id": "story-76"
   },
   {
     "title": "$300K in Pokémon cards stolen from Vancouver collectibles shop on Christmas Day",
@@ -1457,7 +1537,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-73"
+    "id": "story-77"
   },
   {
     "title": "Alberta COVID-19 cases surge as doctors warn of mounting pressure on hospitals",
@@ -1477,7 +1557,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-74"
+    "id": "story-78"
   },
   {
     "title": "Paralyzed Ont. man one of 6 Canadians with Elon Musk’s Neuralink brain chip",
@@ -1497,107 +1577,207 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-75"
-  },
-  {
-    "title": "Driver in fatal Montreal collision that killed three was speeding: police",
-    "category": "World",
-    "country": "Canada",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Montreal police spokesperson Manuel Couture says the driver, an 85-year-old man, may have had health issues.",
-      "Reporting Desk: Global News Canada",
-      "Source Stamp: Tue, 29 Dec 2026 22:35:25 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Global News Canada",
-        "url": "https://globalnews.ca/news/12209374/driver-fatal-montreal-collision-ndg-speeding/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-76"
-  },
-  {
-    "title": "Ontario Tech University student killed in Mexico, 3 other Canadians arrested",
-    "category": "World",
-    "country": "Canada",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Authorities in Mexico say three Canadians were arrested on suspicion of murder in the death of a Canadian man Jordan De Leur at a hotel north of Cancun.",
-      "Reporting Desk: Global News Canada",
-      "Source Stamp: Tue, 29 Dec 2026 22:24:51 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Global News Canada",
-        "url": "https://globalnews.ca/news/12209426/mexico-cancun-canadian-death-jordan-de-leur/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-77"
-  },
-  {
-    "title": "Man charged in N.S. protest that saw premier’s vehicle window smashed pleads guilty",
-    "category": "World",
-    "country": "Canada",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Houston and his staff were in Wolfville, N.S. on July 15 when protesters blocked vehicles from leaving a speaking event at Acadia University.",
-      "Reporting Desk: Global News Canada",
-      "Source Stamp: Tue, 29 Dec 2026 21:01:50 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Global News Canada",
-        "url": "https://globalnews.ca/news/12209356/ns-protest-premier-vehicle-pleads-guilty/",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-78"
-  },
-  {
-    "title": "Canadian and U.S. astronauts complete spacewalk to repair broken ISS module",
-    "category": "World",
-    "country": "Canada",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "The six-hour and 27-minute spacewalk followed U.S. spacewalk 102 on Dec. 24 and U.S. spacewalk 103 on Dec. 26, during which crews worked to restore a faulty cooling system.",
-      "Reporting Desk: Global News Canada",
-      "Source Stamp: Tue, 29 Dec 2026 20:41:31 +0000"
-    ],
-    "sources": [
-      {
-        "name": "Global News Canada",
-        "url": "https://globalnews.ca/news/12209139/astronauts-complete-spacewalk-iss-anil-menon-joshua-kutryk/",
-        "bias": "CENTER"
-      }
-    ],
     "id": "story-79"
   },
   {
-    "title": "Winnipeg hospital threat came from outside Canada",
-    "category": "World",
+    "title": "Asian shares are mixed after a pullback in major tech stocks drags Wall St lower",
+    "category": "U.S.",
     "country": "Canada",
-    "leaning": "CENTER",
+    "leaning": "LEFT",
     "feelGood": false,
     "keyFacts": [
-      "Police say what ended up being an unfounded threat of mass violence at a Winnipeg hospital came from a call initiated outside of Canada.",
-      "Reporting Desk: Global News Canada",
-      "Source Stamp: Tue, 29 Dec 2026 20:32:44 +0000"
+      "HONG KONG (AP) — Asian shares were mixed on Wednesday after another pullback in major technology stocks dragged Wall Street lower.",
+      "Reporting Desk: Toronto Star",
+      "Source Stamp: Wed, 30 Dec 2026 00:11:58 -0500"
     ],
     "sources": [
       {
-        "name": "Global News Canada",
-        "url": "https://globalnews.ca/news/12209273/winnipeg-hospital-threat-outside-canada/",
-        "bias": "CENTER"
+        "name": "Toronto Star",
+        "url": "https://www.thestar.com/news/world/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/article_04efbd65-e073-5ce2-84ce-5312b8089aec.html",
+        "bias": "LEFT"
       }
     ],
     "id": "story-80"
+  },
+  {
+    "title": "At Miami’s Our Lady of Charity shrine, cheers for US strikes mix with fears for relatives in Cuba",
+    "category": "U.S.",
+    "country": "Canada",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "MIAMI (AP) — Worshippers gathered at the most revered sanctuary for Cuban Americans in Miami with mixed emotions, supporting U.S. airstrikes on a naval shipyard in Cuba's capital while bearing new worries for their relatives on the communist-run isla...",
+      "Reporting Desk: Toronto Star",
+      "Source Stamp: Wed, 30 Dec 2026 00:02:57 -0500"
+    ],
+    "sources": [
+      {
+        "name": "Toronto Star",
+        "url": "https://www.thestar.com/news/world/united-states/at-miami-s-our-lady-of-charity-shrine-cheers-for-us-strikes-mix-with-fears-for-relatives-in-cuba/article_d6d0e24f-58bd-5633-ae7a-d0a16a5666f4.html",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-81"
+  },
+  {
+    "title": "US envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue",
+    "category": "U.S.",
+    "country": "Canada",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "BEIRUT (AP) — The U.S. envoy to Syria says that Washington is hoping for a “more constructive dialogue” between Damascus and the new Israeli government headed by Prime Minister Gadi Eisenkot though no date has been set yet for a…",
+      "Reporting Desk: Toronto Star",
+      "Source Stamp: Wed, 30 Dec 2026 00:01:46 -0500"
+    ],
+    "sources": [
+      {
+        "name": "Toronto Star",
+        "url": "https://www.thestar.com/news/world/middle-east/us-envoy-says-there-s-no-date-yet-for-next-syria-israel-talks-as-he-pushes-for-constructive-dialogue/article_95b9f41d-91f8-57bc-83ba-d5651ae92533.html",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-82"
+  },
+  {
+    "title": "Social media ban for children under 15 goes into effect in Greece on New Year's Day",
+    "category": "U.S.",
+    "country": "Canada",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "ATHENS, Greece (AP) — Children under 15 in Greece will no longer be able to hold social media accounts as of Jan. 1, with the country set to become the European Union’s first to implement a nationwide social media ban…",
+      "Reporting Desk: Toronto Star",
+      "Source Stamp: Wed, 30 Dec 2026 00:01:31 -0500"
+    ],
+    "sources": [
+      {
+        "name": "Toronto Star",
+        "url": "https://www.thestar.com/news/world/europe/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-year-s-day/article_061eee6b-c161-524c-9c04-4221af76c0ef.html",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-83"
+  },
+  {
+    "title": "New Year’s fireworks can spook many pets. Some European airports and hotels offer a helping paw",
+    "category": "U.S.",
+    "country": "Canada",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "GOTHENBURG, Sweden (AP) — As the world gets ready for fireworks that illuminate the night sky on New Year’s Eve with deafening bangs, a growing number of European airports and nearby hotels are opening their doors to pets and their…",
+      "Reporting Desk: Toronto Star",
+      "Source Stamp: Wed, 30 Dec 2026 00:01:42 -0500"
+    ],
+    "sources": [
+      {
+        "name": "Toronto Star",
+        "url": "https://www.thestar.com/news/world/europe/new-year-s-fireworks-can-spook-many-pets-some-european-airports-and-hotels-offer-a-helping-paw/article_f3760400-4442-541d-88db-5219d397a0a3.html",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-84"
+  },
+  {
+    "title": "Massive storm lands in California as state braces for flooding and blizzard conditions",
+    "category": "U.S.",
+    "country": "Canada",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "LOS ANGELES (AP) — A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast, while mountain areas were expecting…",
+      "Reporting Desk: Toronto Star",
+      "Source Stamp: Wed, 30 Dec 2026 00:02:41 -0500"
+    ],
+    "sources": [
+      {
+        "name": "Toronto Star",
+        "url": "https://www.thestar.com/news/world/united-states/massive-storm-moves-into-california-with-blizzard-conditions-and-heavy-rain-likely/article_8b5634b7-afd8-5f7a-b91b-bcbcc8e42845.html",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-85"
+  },
+  {
+    "title": "PAL Airlines pilots ratify collective agreement reached with airline this month",
+    "category": "U.S.",
+    "country": "Canada",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "ST. JOHN'S - The union for more than 200 pilots at Newfoundland-based PAL Airlines says members have ratified the collective agreement reached earlier this month.",
+      "Reporting Desk: Toronto Star",
+      "Source Stamp: Tue, 29 Dec 2026 22:54:20 -0500"
+    ],
+    "sources": [
+      {
+        "name": "Toronto Star",
+        "url": "https://www.thestar.com/news/canada/pal-airlines-pilots-ratify-collective-agreement-reached-with-airline-this-month/article_0f6d852e-243f-5e20-a140-79945514b62f.html",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-86"
+  },
+  {
+    "title": "Havoc beat Victoire 3-1 for first-ever PWHL regulation win",
+    "category": "U.S.",
+    "country": "Canada",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "LAVAL - Nicole Gosling’s power-play goal early in the third period gave the Hamilton Havoc their first regulation win in franchise history as they beat the reigning Walter Cup champion Montréal Victoire 3-1 at Place Bell on Tuesday.",
+      "Reporting Desk: Toronto Star",
+      "Source Stamp: Tue, 29 Dec 2026 22:06:05 -0500"
+    ],
+    "sources": [
+      {
+        "name": "Toronto Star",
+        "url": "https://www.thestar.com/sports/hockey/pwhl/havoc-beat-victoire-3-1-for-first-ever-pwhl-regulation-win/article_65ed1898-6a1b-5fbe-b6f1-2a9b39d32cb1.html",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-87"
+  },
+  {
+    "title": "Man shot by an ICE officer in San Antonio recently suffered a stroke, his attorney says",
+    "category": "U.S.",
+    "country": "Canada",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "A Honduran man who was shot in San Antonio by a U.S. Immigration and Customs Enforcement officer suffered a stroke in the hospital last week while still recovering from his injuries, his attorney said Tuesday.",
+      "Reporting Desk: Toronto Star",
+      "Source Stamp: Tue, 29 Dec 2026 19:26:39 -0500"
+    ],
+    "sources": [
+      {
+        "name": "Toronto Star",
+        "url": "https://www.thestar.com/news/world/united-states/man-shot-by-an-ice-officer-in-san-antonio-recently-suffered-a-stroke-his-attorney-says/article_30c89ad1-2d86-5bbf-8a12-c0d1eccb3a2e.html",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-88"
+  },
+  {
+    "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+    "category": "U.S.",
+    "country": "Canada",
+    "leaning": "LEFT",
+    "feelGood": false,
+    "keyFacts": [
+      "FORT COLLINS, Colo. (AP) — Another jaguar has roamed into southern Arizona from Mexico, an encouraging sign that the cats might eventually be able to reestablish an enduring presence in the U.S. Southwest.",
+      "Reporting Desk: Toronto Star",
+      "Source Stamp: Tue, 29 Dec 2026 19:08:41 -0500"
+    ],
+    "sources": [
+      {
+        "name": "Toronto Star",
+        "url": "https://www.thestar.com/news/world/united-states/another-jaguar-spotted-in-arizona-raising-hope-for-species-in-us/article_24039f87-0563-55ed-a89e-aaa98486d79e.html",
+        "bias": "LEFT"
+      }
+    ],
+    "id": "story-89"
   },
   {
     "title": "Prisoner who assaulted three inmates has reduced moral blameworthiness, says B.C. judge",
@@ -1617,7 +1797,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-81"
+    "id": "story-90"
   },
   {
     "title": "Ottawa cracks the whip on in-office attendance for federal public servants",
@@ -1637,7 +1817,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-82"
+    "id": "story-91"
   },
   {
     "title": "Afternoon front page: Land acknowledgments headed for space; Carney’s posturing abandons Cuban democracy; and more",
@@ -1657,7 +1837,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-83"
+    "id": "story-92"
   },
   {
     "title": "Tasha Kheiriddin: Carney take notice. Cuba attack shows how much Trump wants to keep China out",
@@ -1677,7 +1857,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-84"
+    "id": "story-93"
   },
   {
     "title": "Terry Newman: Carney plays his Trump card in year-end interview",
@@ -1697,7 +1877,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-85"
+    "id": "story-94"
   },
   {
     "title": "Canadian nuclear engineering student strangled to death in Mexico, 3 other Canadians detained",
@@ -1717,7 +1897,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-86"
+    "id": "story-95"
   },
   {
     "title": "Ottawa spends $437K to broadcast land acknowledgments via satellite",
@@ -1737,7 +1917,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-87"
+    "id": "story-96"
   },
   {
     "title": "David Agren: Carney’s left-wing Latin American alliance throws Cuban democracy under the bus",
@@ -1757,7 +1937,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-88"
+    "id": "story-97"
   },
   {
     "title": "Raymond J. de Souza: Hope beckons for long-suffering Cubans",
@@ -1777,7 +1957,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-89"
+    "id": "story-98"
   },
   {
     "title": "Colby Cosh: The Globe’s notwithstanding-clause fearmongering",
@@ -1797,7 +1977,7 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-90"
+    "id": "story-99"
   },
   {
     "title": "Brookings Institution's David Wessel shares predictions for the U.S. economy in 2027",
@@ -1817,7 +1997,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-91"
+    "id": "story-100"
   },
   {
     "title": "A look at the U.S. economy in 2026",
@@ -1837,7 +2017,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-92"
+    "id": "story-101"
   },
   {
     "title": "The price of oil and gas saw wild fluctuations in 2026",
@@ -1857,7 +2037,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-93"
+    "id": "story-102"
   },
   {
     "title": "How AI companies can avoid paying their fair share",
@@ -1877,7 +2057,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-94"
+    "id": "story-103"
   },
   {
     "title": "How this year's spending compares to previous years and predictions for the future",
@@ -1897,7 +2077,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-95"
+    "id": "story-104"
   },
   {
     "title": "Economist discusses the record spending expected this holiday season",
@@ -1917,7 +2097,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-96"
+    "id": "story-105"
   },
   {
     "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip",
@@ -1937,7 +2117,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-97"
+    "id": "story-106"
   },
   {
     "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
@@ -1957,7 +2137,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-98"
+    "id": "story-107"
   },
   {
     "title": "Buy now, pay later loans being used more and more for groceries",
@@ -1977,7 +2157,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-99"
+    "id": "story-108"
   },
   {
     "title": "How does parental leave affect consumption habits?",
@@ -1997,7 +2177,47 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-100"
+    "id": "story-109"
+  },
+  {
+    "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "“Both of my brothers have struggled with mental illness throughout their lives.”",
+      "Reporting Desk: MarketWatch",
+      "Source Stamp: Wed, 30 Dec 2026 01:45:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-110"
+  },
+  {
+    "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
+      "Reporting Desk: MarketWatch",
+      "Source Stamp: Wed, 30 Dec 2026 01:33:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-111"
   },
   {
     "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
@@ -2017,7 +2237,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-101"
+    "id": "story-112"
   },
   {
     "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
@@ -2037,27 +2257,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-102"
-  },
-  {
-    "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "“Both of my brothers have struggled with mental illness throughout their lives.”",
-      "Reporting Desk: MarketWatch",
-      "Source Stamp: Tue, 29 Dec 2026 23:40:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-103"
+    "id": "story-113"
   },
   {
     "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
@@ -2077,27 +2277,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-104"
-  },
-  {
-    "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
-      "Reporting Desk: MarketWatch",
-      "Source Stamp: Tue, 29 Dec 2026 21:12:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-105"
+    "id": "story-114"
   },
   {
     "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
@@ -2117,7 +2297,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-106"
+    "id": "story-115"
   },
   {
     "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
@@ -2137,7 +2317,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-107"
+    "id": "story-116"
   },
   {
     "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
@@ -2157,7 +2337,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-108"
+    "id": "story-117"
   },
   {
     "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
@@ -2177,7 +2357,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-109"
+    "id": "story-118"
   },
   {
     "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
@@ -2197,207 +2377,227 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-110"
-  },
-  {
-    "title": "Asian Equities Poised to Drop, Treasuries Decline: Markets Wrap - Bloomberg",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Asian Equities Poised to Drop, Treasuries Decline: Markets Wrap&nbsp;&nbsp;Bloomberg",
-      "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Wed, 30 Dec 2026 00:10:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Bloomberg Markets",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-111"
-  },
-  {
-    "title": "Rubio Spoke to Castro Family Member After Strikes on Cuba - Bloomberg",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Rubio Spoke to Castro Family Member After Strikes on Cuba&nbsp;&nbsp;Bloomberg",
-      "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Tue, 29 Dec 2026 22:46:01 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Bloomberg Markets",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZzBLTkthcXBpX3V5MGRzQkRMcUhkVi1jUERHS0cyZ2Zra2I2dFBlc3ZqR2NpcU44c2dsM2RzYWRqekhhQmp3aEhCZzFPckdnSUpqb2ZqSkplSUpGR0p4cTZKcG1ha1lZSlhpUDdvOURHdkVTRHRmbWlzRVkwZGZEaTVMNVc4S2VCNWZySHdtbVFZOGJUc0dqWVBvNlhBdlNTNHlJajZmNmZYYURD?oc=5",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-112"
-  },
-  {
-    "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase - Bloomberg",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase&nbsp;&nbsp;Bloomberg",
-      "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Tue, 29 Dec 2026 20:40:33 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Bloomberg Markets",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYmJpTmZxQ1RnVV9YN0N1SW5ZaGY0Q0EtUDZueFBocjIzbmoxTHN6YTdfLXVYSDRqVVFKSGw3VUtGNUdqYlJhaEtKZ21oTzlGVTFLa28wWFJQWTNIdWF1SDhhNUlSYlpSTENEMzdSaloxYmtsZnVaT1Q5clBDVXpSZlN0dDNfNFVuMVdLZmRDaUtrN2N3TlJTUHdYZnVKeGZFNi00VVM5WGFkMVk?oc=5",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-113"
-  },
-  {
-    "title": "SpaceX Asks to Launch Satellite Network for Moon Communications - Bloomberg",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "SpaceX Asks to Launch Satellite Network for Moon Communications&nbsp;&nbsp;Bloomberg",
-      "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Tue, 29 Dec 2026 16:51:30 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Bloomberg Markets",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRmNYa2o2c3lHZjBRSFF3SnNjcnhmOXotWVVoNXdwck9pS1NBSE4wUTVwWVFYSDM1MGNjeV9hZVcwaE9vMklaa2dqeDh3cGVVWkdiUDBuYkZvekRjZ2FwUTJsVnk1djM0N1R1ZzZodnJpVnMyLW9vbzZtWUE1LW1NaGgwNGlVWkRXZUlhdm9JamhoUFZRYlZ0XzZVZ3BuNTVzTnNNTlBMdGVIT0t2bTNiWlVPMk8?oc=5",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-114"
-  },
-  {
-    "title": "Six Flags Plans to Tear Down Controversial Roller Coaster - Bloomberg",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Six Flags Plans to Tear Down Controversial Roller Coaster&nbsp;&nbsp;Bloomberg",
-      "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Tue, 29 Dec 2026 20:11:34 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Bloomberg Markets",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMkdKYXNiYjRHV1lVQWExYzBrNG55dUE2aEZPWE5lRTlxU0pOc3VrNWowZzllcUY5YUx0VmZyblU3MWlYMVVSRWJLV0tMdUlVX29XZ1p0eEoybWFaYVJzeHVYQmFJVmVwLTdDV1FjODFaZ3Z2QTFSckI2Q3ZkWWpiZWxvaHRWLWdfY0lRaXdnUU41aGFTU2hXQnZLLTZ4R0FIbnd0c1JleHF3R1B5ZnlVZmtnbFFwdw?oc=5",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-115"
-  },
-  {
-    "title": "US Faces Broad Criticism Over Cuba at UN, Leaving Trump Isolated - Bloomberg",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "US Faces Broad Criticism Over Cuba at UN, Leaving Trump Isolated&nbsp;&nbsp;Bloomberg",
-      "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Tue, 29 Dec 2026 19:49:53 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Bloomberg Markets",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPXzQ5YlN4VnBWYThiX2piTGhXbHg3MHpVUFdUS1UwdVY4c2JYY196bk9NVkxZNG5aY0dNX3RrWDZTV0hYbFRKWmh0NWkyaENiWkVpZ3JNY0dpVXc3TnN6eGg4VnJiYVZJb2VNYXlWckJjNDZrT3FQQ1RoZFpsLTRxVEE5M1RVQTdzbjlZSzZIQWtGZ1JiMEN0NGctZGd5ZDU4cWE4S3hEZXRMbUN5S3UwSw?oc=5",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-116"
-  },
-  {
-    "title": "Google System Breached by Hacker Who Stole Gemini AI Model Code - Bloomberg",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Google System Breached by Hacker Who Stole Gemini AI Model Code&nbsp;&nbsp;Bloomberg",
-      "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Tue, 29 Dec 2026 22:53:09 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Bloomberg Markets",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-117"
-  },
-  {
-    "title": "Musk, Altman, Zuckerberg, Amodei to Testify at House AI Hearing - Bloomberg",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Musk, Altman, Zuckerberg, Amodei to Testify at House AI Hearing&nbsp;&nbsp;Bloomberg",
-      "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Tue, 29 Dec 2026 21:18:52 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Bloomberg Markets",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN01NTVlFQWp2WGdYV1MtZ0FFWGRMV2lRVTMxTjB5b1ctS0hjaFlLbnFoLVFsbVpxdjRDaWZDX3FMS0pUUTJRUGdMdDU2ZERocmY0NUVzVG10cXkxSzl6X3hVbzVHUDM3d0ZnRWQxaDhGN1h5V2hpc25HdzdxZ1pWZ09VM0k1TWtTeTJnWHFXRXZfWk5nOG56VGIzeTBoYVNvcHRwUm1ZbDFsX3VU?oc=5",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-118"
-  },
-  {
-    "title": "Ukraine’s Drone Chief Is Getting Worried About AI Use in Warfare - Bloomberg",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Ukraine’s Drone Chief Is Getting Worried About AI Use in Warfare&nbsp;&nbsp;Bloomberg",
-      "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Tue, 29 Dec 2026 16:46:36 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Bloomberg Markets",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYjd3VzFYTHpvUlJ0WFY5TWEyTHRkU0lQbVlzQ3hjRFNCRmlhc05lbXJxTE5CNmdOYXNRbkpIbzJTVF84Q3VlTzZVbHdLc0VFdTNNX1o3ODEtLWxVM3Vodnd4bWc3Z3FKVDdRb2s2bURkUm5aeW9IbmkxaWRnNzJnVGpyUkh0cy1sMUtKUHNNZFBhQ3hsYUt0YXowcWVvZjVua2NQY1RBaEdTWldHQ25nUFlBRTNrMUFjeXN3eGlBZFg1dw?oc=5",
-        "bias": "CENTER"
-      }
-    ],
     "id": "story-119"
   },
   {
-    "title": "Taiwan Rattled as Trump Echoes Xi’s Talking Points, Strikes Cuba - Bloomberg",
+    "title": "Meta AI Chief Apologizes for ‘Totally Dumb’ Remarks to Founders - Bloomberg.com",
     "category": "Economy",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Taiwan Rattled as Trump Echoes Xi’s Talking Points, Strikes Cuba&nbsp;&nbsp;Bloomberg",
+      "Meta AI Chief Apologizes for ‘Totally Dumb’ Remarks to Founders&nbsp;&nbsp;Bloomberg.com",
       "Reporting Desk: Bloomberg Markets",
-      "Source Stamp: Tue, 29 Dec 2026 22:07:16 GMT"
+      "Source Stamp: Wed, 30 Dec 2026 04:29:00 GMT"
     ],
     "sources": [
       {
         "name": "Bloomberg Markets",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV3FRWk14aHhwOW04cmdlQzR1NkVOeVpOeHJhZURDdVV3SDRNM0JXUTF5RnJBNUE2a1lrektyTXlEUzE0QlJXSkYtVGV0UUVYVGpUWFRoMldZckhycFlWR0tMZU1YajZyTjF5VHpydk5lNEU3ZXRyQkQ5SzJ6NXVheThTbzRHbFdzU1c1N0RkVEhMRlIzX1VuaDM5N1BrajBDcktWOWFpN1pNd3ZZY2lUMmJTSEk?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXdnWlNFcHU0V0xyYThMSlhOWGNGRHB4ZVJ6REJ0MnNMRmJOMUU0Y0x0N3Vpd0E5bU1LNlhYWFJaQmpvTWswX3Fwa1BTdFBDbVRQSXFjNEV2WERIaFRlZmxzRUduX1UwTW54WlAzVE5BNUFLUW5XU1RGOFFQcVRVQWFBQ1k1WUdwYTF6S1ZacS1hNi1hVThvSHNES2ZHYnJpdWYxdlVfblBQVEhEM0ROcmZn?oc=5",
         "bias": "CENTER"
       }
     ],
     "id": "story-120"
+  },
+  {
+    "title": "Aluminum Slumps to 18-Month Low on Glut Forecast and AI Jitters - Bloomberg.com",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Aluminum Slumps to 18-Month Low on Glut Forecast and AI Jitters&nbsp;&nbsp;Bloomberg.com",
+      "Reporting Desk: Bloomberg Markets",
+      "Source Stamp: Wed, 30 Dec 2026 04:32:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Bloomberg Markets",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWlTdDN5T1hMaVBla0FlZXJzdnpobEIyemN4X2NYV1J2emM0MmFDUVUwdDJSZVFuanJsN3hYMGVxLUhLU3pCbndhQUU5eEdZRWxOb2NucEh3M0ItaDJxVmY5YW9WbDNNa01nYTlibjU1VmNLTEdDOWZMc2QtbHZzNHZyOGVWTUtaZ0RYaWR1OEplendYa1g4T0kxNVpDR25XdDViZnFvZ2lPRHJGckRiMUFQTEg?oc=5",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-121"
+  },
+  {
+    "title": "Huawei Touts Sales Record and Massive AI Chip Demand - Bloomberg.com",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Huawei Touts Sales Record and Massive AI Chip Demand&nbsp;&nbsp;Bloomberg.com",
+      "Reporting Desk: Bloomberg Markets",
+      "Source Stamp: Wed, 30 Dec 2026 04:03:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Bloomberg Markets",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUWlBV25wNE1YelVxb2VTcXVYQUFZYmlhZ1hTSVZIckxKVlU1MG9QZ1ZBYV9MOXlfQWVsaWc0M3p2cEpIcTJlRkswVlhzZG8xb0tBS2dkaDREdEpES0xSbXRmSy1TVldHUGpqalhjNHFMQS15dVFLR0RuRGhaOUU3eFNjS1pCdUxjNHRTUmpGX3hVeDVtb1lxVDB6dHlYZ0JwcF9sMlVB?oc=5",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-122"
+  },
+  {
+    "title": "China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits - Bloomberg.com",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits&nbsp;&nbsp;Bloomberg.com",
+      "Reporting Desk: Bloomberg Markets",
+      "Source Stamp: Wed, 30 Dec 2026 05:12:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Bloomberg Markets",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbndQajVXemEtWmlHa1dZUE05NnJwWmhuQlYwdUhLMHpPLWFsbEVGSEVSaHJjV0NKZDg2OFRobURfNktNNUNiT0xYams0aU5TZHFkYV8tbGt6T0pFWGFjb21IZ0l0eWhXWVJvUy0yV0NUZGdTVHB4akZYVEE3SklhZGVsTkhZTkI0VzBtMTY4NlVNU3dCYXltWVRLMjdTSTE0cEtjLWJFQWczU1hEdUtmTW9R?oc=5",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-123"
+  },
+  {
+    "title": "Trump Jokes About Panama Canal. Panama’s Leader Begs to Differ - Bloomberg.com",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Trump Jokes About Panama Canal. Panama’s Leader Begs to Differ&nbsp;&nbsp;Bloomberg.com",
+      "Reporting Desk: Bloomberg Markets",
+      "Source Stamp: Wed, 30 Dec 2026 04:05:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Bloomberg Markets",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY3dibm9CMTlYZTJjaWlYMkVVZUhMem1wUWlzVkFXZzh6cFRBU01VdmU1Uk9QcWM4UkdaazM1aExZSXkwTnlrR2dJU2ZGd1JNQlRsVlhKbThTYTkzZk1GdVpyZmJEdkRFUmRLLTRENS1ERk13SGhNemNGVnRJaElpLVFXV0IyWEFXRGlFb3ByRlUxVmZpSU1LdnZaWk56M28zTnFlLTJSdEdEZjlsQ0txYmVR?oc=5",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-124"
+  },
+  {
+    "title": "Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts - Bloomberg.com",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts&nbsp;&nbsp;Bloomberg.com",
+      "Reporting Desk: Bloomberg Markets",
+      "Source Stamp: Wed, 30 Dec 2026 03:03:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Bloomberg Markets",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNamwyMnhkZW9CYTJkZkJua1RqVm0waWowdDRQTFN0WWtxNmNOT1EwUFBzOXdPVHJtMVpjNUxHM1VWQmVMd1FJZkZYaUQ2dFNBSWJnTGJ6TkptbFFqUm9tYmRobHluRXhmcUpHRDN2Yi1tdU1DMFI4NHBfSVRfYy02WDJqWGh5YlY5Wm9FTnlBenkwcUh4MVJOWldwWVZUWWdSOG50QXRZaHVaQ2RhOU01WDVTcWRTQQ?oc=5",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-125"
+  },
+  {
+    "title": "Hong Kong Tech Stocks Tumble as Year-Old IPO Lockups Expire - Bloomberg.com",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Hong Kong Tech Stocks Tumble as Year-Old IPO Lockups Expire&nbsp;&nbsp;Bloomberg.com",
+      "Reporting Desk: Bloomberg Markets",
+      "Source Stamp: Wed, 30 Dec 2026 05:02:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Bloomberg Markets",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY1E0T1BvdzFXQkRUVTFnYmwxZFJ1MlpjYlVYeHh4elJtX3dCbTdLUnBMTTdGcklkdENUSmZ0eVRSYkdyZTBidnAtbHdqV1N4V3loWEJPODlPRGl3VDFHRlZGU3hkSHBZVkVpdmVzUDVSQXVsRFJuWDZzeEFsNGpCS3ZSeUJ0ajJWYVdYSlp1UElBSHpBd20tMXFuZFl2N19IS1czZVBVcEVqU0I3VUd3?oc=5",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-126"
+  },
+  {
+    "title": "Chinese Chip Suppliers Pop More Than 100% in Hong Kong Debuts - Bloomberg.com",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Chinese Chip Suppliers Pop More Than 100% in Hong Kong Debuts&nbsp;&nbsp;Bloomberg.com",
+      "Reporting Desk: Bloomberg Markets",
+      "Source Stamp: Wed, 30 Dec 2026 05:34:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Bloomberg Markets",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa2ZBRTQ3eGlTWXM3R3ZwQWtIRGNPTEVMa3ppRTQ5Sk9qWjM5RHpmNDBnVzBJcG1Zb05jZ1htRTVVTDJEOG95MTJ1ZUtPbWtOMjMyRHh4U2N4b0tsYllZN0R5aUJVS1J3enIydkJBSElveTViV1FXTU4wNzJ0NmltSUh3Rl9QOWxlaVNTcFR3N2E1Zkwtel9mOTNwSmFBcWJPSUpONW4xMkE5dDluTEFLZw?oc=5",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-127"
+  },
+  {
+    "title": "Pentagon Says China’s Military Skills Advance Amid Taiwan Fears - Bloomberg.com",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Pentagon Says China’s Military Skills Advance Amid Taiwan Fears&nbsp;&nbsp;Bloomberg.com",
+      "Reporting Desk: Bloomberg Markets",
+      "Source Stamp: Wed, 30 Dec 2026 01:16:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Bloomberg Markets",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbDhwMmhIel91WEN0emFWX0tESHA3XzVKQVl4OGRsZFZrb0JnVmI2OWQ4dXFUb01xZ3RwNjVjeTVjSXNNNGszY1BqT2pxQUhoRXE0bVNmVlp3YUQtaFJKWVNXS0xROVg0ZGxSdURRd21iQ3plNFgtMXFYTklHRVItXzY3X004aE9ELUx1eHIzVTZjejJwY1Z6bUl0NG1uZ2xUVTRtaFFsZXlKM0ctbUhEck5RTHM?oc=5",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-128"
+  },
+  {
+    "title": "North Korea’s Kim Cites ‘Good’ Trump Feelings, Slams Cuba Strike - Bloomberg.com",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "North Korea’s Kim Cites ‘Good’ Trump Feelings, Slams Cuba Strike&nbsp;&nbsp;Bloomberg.com",
+      "Reporting Desk: Bloomberg Markets",
+      "Source Stamp: Wed, 30 Dec 2026 02:56:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Bloomberg Markets",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQTNiR3ktRy1QdFhfRlNyTm9KTVAtLVBXTFhjZ3ZjTEpwbWtoSUw4ZS0tSEhpd3M2RzlZOS10YlgzNVExODFtSTlfR3R5RkdPTE45a0h4c3NYR3BQS3drTW1ta0dfMDRpbV9hY0Z6M2c4a3VrelFxTFhxbEFIRnpXVXpWbEtzNnVDZDBKei1UX0tlNm5fd0RESS00RkZEbGJpY2hidmVGa2Utc2JV?oc=5",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-129"
+  },
+  {
+    "title": "How Elon Musk Became a One-Man Superpower in the Ukraine War - WSJ",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "RIGHT",
+    "feelGood": false,
+    "keyFacts": [
+      "How Elon Musk Became a One-Man Superpower in the Ukraine War&nbsp;&nbsp;WSJ",
+      "Reporting Desk: Wall Street Journal",
+      "Source Stamp: Wed, 30 Dec 2026 02:00:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Wall Street Journal",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tamUtVjNXblMtZk5SQkRvVUZVYUlnbTFCMmN5NTFGcnZjMkc4WWpScWl0WVVlYlllZlY1YTVKMGE4d2tBb2NwcWlMRWlPLWpJblZmVUJsZTl5M3Jmb2tNeXZwV1N4VS1uSU00Sm5wZkY?oc=5",
+        "bias": "RIGHT"
+      }
+    ],
+    "id": "story-130"
   },
   {
     "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading - WSJ",
@@ -2417,7 +2617,87 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-121"
+    "id": "story-131"
+  },
+  {
+    "title": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes - WSJ",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "RIGHT",
+    "feelGood": false,
+    "keyFacts": [
+      "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes&nbsp;&nbsp;WSJ",
+      "Reporting Desk: Wall Street Journal",
+      "Source Stamp: Wed, 30 Dec 2026 06:09:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Wall Street Journal",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQzRVLXp4b0QzR3hfUHlKR2ZDZGFBV1BhbF9vblRjbDF3NHhSZl9TY1oyWUYtQVFLZUlPN3ZCOXRfN0dXX3AtWkkzV0lSWjVRTXFHU1pUQzB2Q3ZmNy1tNm9wOFhlNFU5bi1IcG1VOXJLWm5hMmJHVEo0aS02d3BZSmJ6cl9jZUcySWNQX2xfU1g0WU9sZ2xtU1dZMDhjdHhJX1otdQ?oc=5",
+        "bias": "RIGHT"
+      }
+    ],
+    "id": "story-132"
+  },
+  {
+    "title": "Oil Markets Shift Focus to Supply Disruptions - WSJ",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "RIGHT",
+    "feelGood": false,
+    "keyFacts": [
+      "Oil Markets Shift Focus to Supply Disruptions&nbsp;&nbsp;WSJ",
+      "Reporting Desk: Wall Street Journal",
+      "Source Stamp: Wed, 30 Dec 2026 03:56:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Wall Street Journal",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeWdQdjUtdmpzMlpIZGlPbTlDNzlKN0h0aUlEYVJGRU1uYW8tZVVOTzh1RUxuYXBsSEpBXzZONDZZLVFTem1jTGpfQVpodXlvblNzX19PZ2lSSW9UWHFKOTdvZk9sdG5Gc3paWlM4N01BWW5JcXBTSF85dkFaQ09tcjZpWG5KUGRFU3Jqb2F1ZUk4VWNodW51SjJ5bXJEaExEd1h0RHl5SW94VU5XNVQ1V1h3?oc=5",
+        "bias": "RIGHT"
+      }
+    ],
+    "id": "story-133"
+  },
+  {
+    "title": "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next. - WSJ",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "RIGHT",
+    "feelGood": false,
+    "keyFacts": [
+      "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next.&nbsp;&nbsp;WSJ",
+      "Reporting Desk: Wall Street Journal",
+      "Source Stamp: Wed, 30 Dec 2026 03:00:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Wall Street Journal",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb0Q4dkFoSFNYemtJN1lBYjNPMGtBVHl2dFpVNk83aVgzTjY3akFkdGMtb1F4YnNIcHhLbWJWV0lwYlY1NlFBMTFGU2NZUy1NYV9ZWFdkTk5sRjd5VlVHdmN6V21LRUo2cEc4VVVFWURqay16d3VQLWFxYXdUeVVJWERpM242b2k1Qm8yVlRHcURaNlZZXzVvT3gyNFV6VkplamhfS1BxYXJVejFxRW1CVWNJU1NhMEt1VGp0a0EwNXpoUFdm?oc=5",
+        "bias": "RIGHT"
+      }
+    ],
+    "id": "story-134"
+  },
+  {
+    "title": "Democrats Turn Up Heat on AI’s Top Executives - WSJ",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "RIGHT",
+    "feelGood": false,
+    "keyFacts": [
+      "Democrats Turn Up Heat on AI’s Top Executives&nbsp;&nbsp;WSJ",
+      "Reporting Desk: Wall Street Journal",
+      "Source Stamp: Tue, 29 Dec 2026 19:00:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Wall Street Journal",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc0w0UmxZd2d4OThreUswNDY3Z1V1TTYxR2xrR01xOUhneDlFVVlhSkJVMXk5LWloay1lU1lORVBfNV9FdTl4QUVBaGVBV1diQTZ2UzdaaElqblRGTXNFU2FYNFBOdW9XT0RTYXFudS1yaE1PZ2JfWDFMWEpTNkVKWTIyT0RVdWNM?oc=5",
+        "bias": "RIGHT"
+      }
+    ],
+    "id": "story-135"
   },
   {
     "title": "Years of U.S. Sanctions Didn’t Stop This Man From Helping Iran - WSJ",
@@ -2437,147 +2717,27 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-122"
+    "id": "story-136"
   },
   {
-    "title": "Moderna Wins Appeal in Arbutus, Genevant Patent Case - WSJ",
+    "title": "Democrats Rework Their Congressional Agenda After Attack on Cuba - WSJ",
     "category": "Economy",
     "country": "United States",
     "leaning": "RIGHT",
     "feelGood": false,
     "keyFacts": [
-      "Moderna Wins Appeal in Arbutus, Genevant Patent Case&nbsp;&nbsp;WSJ",
+      "Democrats Rework Their Congressional Agenda After Attack on Cuba&nbsp;&nbsp;WSJ",
       "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Tue, 29 Dec 2026 22:43:00 GMT"
+      "Source Stamp: Tue, 29 Dec 2026 22:49:00 GMT"
     ],
     "sources": [
       {
         "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeHZibGw4TTF3WUlZdzdDREtQUkw3aVhpVFFVeHQ2ZlEwMVdKd2ZXOUZRb1NZN3poazE0bG1sUFMxYXpWZlNzUlE2TUpsa3pKSC1xSVEzRlBDeTY2YkVxczVsNWg2R3BfM0s2ZjdaZC11ZlZHXzA2YmpGYjdXd2Nxa2tCa1M5bUtySml0SmxRWmZoZUk?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNGJublZWQ0JmbGVHNVNrVjlPMUxjNjBpXzBFOF9VTE0tQ2I1ZEFkMW1oRlBqZUwtMnhNVTN3RDZxRzlwXzJIQWFBYzJOVjN1ZnlieTB1X0w5UUF4bGNnMFhfRlF4aFZfdGNReGEtektWTDRmOVJTY0NMb2RJNVB1TVE0TU4wNTFLY0syYlpDSDl3VWhrYkpxX2JfcEpyS2trQVBv?oc=5",
         "bias": "RIGHT"
       }
     ],
-    "id": "story-123"
-  },
-  {
-    "title": "SpaceX Applies to Launch Moon Connectivity Service Lunarlink - WSJ",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "RIGHT",
-    "feelGood": false,
-    "keyFacts": [
-      "SpaceX Applies to Launch Moon Connectivity Service Lunarlink&nbsp;&nbsp;WSJ",
-      "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Tue, 29 Dec 2026 17:44:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ3E1ODI4UTdCSWtNYUdrSDN1OUdPQ290bElSa2hYTUFqVVBSbnplMnFJS1FiSk9EVHZlemJQYWtuU25aUXptbkpaMVIySkxVQThpblgyQWhvdVdtVjZRSW5jbmFMdHM2UFoxNFZWRHdwUUxLY2MwVFZSYmY3MTRTVEdOZlplY2k0cGdRRmJnclRvWWdRaTRsQTln?oc=5",
-        "bias": "RIGHT"
-      }
-    ],
-    "id": "story-124"
-  },
-  {
-    "title": "Opinion | What Will 2027 Bring? Students Make Their Predictions - WSJ",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "RIGHT",
-    "feelGood": false,
-    "keyFacts": [
-      "Opinion | What Will 2027 Bring? Students Make Their Predictions&nbsp;&nbsp;WSJ",
-      "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Tue, 29 Dec 2026 22:53:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRFd5YVpCREJIUUR3czdzSWEtc2dUcEhLcENKWFNVLVZXazJRcUJCMTVjUmdELTJVT2NINmtjck9lR2xDX3JzRkp0MHIxdlhNTFEtTzV6NmplMkhmdXR4OFJVakFKdHVGTF82b19FR1lGemF1cVJkVXhHeUVxMllnMmR2bDdEdFZWSTBINXpnTk92OG8?oc=5",
-        "bias": "RIGHT"
-      }
-    ],
-    "id": "story-125"
-  },
-  {
-    "title": "Opinion | Free Ex Q&A: Harmeet Dhillon - WSJ",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "RIGHT",
-    "feelGood": false,
-    "keyFacts": [
-      "Opinion | Free Ex Q&amp;A: Harmeet Dhillon&nbsp;&nbsp;WSJ",
-      "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Tue, 29 Dec 2026 11:15:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWGs0ak9WamxLZ0hsZTRKbVE3Q0FKTExHN1ktU3lQaFA1RHlFM091QnZNRHY1YllnZkV0UlFkazZON181WDllOWJfQ09lVjNlRkc2d1ZidWlaZXBDY01JMHJycWNDRE1JMlVZQjBDWEdMcGRWMUY1akRVZHdMWFlYVEI0RThLVVE?oc=5",
-        "bias": "RIGHT"
-      }
-    ],
-    "id": "story-126"
-  },
-  {
-    "title": "J&J Moves Forward With $5.5 Billion Settlement Over Talc Lawsuits - WSJ",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "RIGHT",
-    "feelGood": false,
-    "keyFacts": [
-      "J&amp;J Moves Forward With $5.5 Billion Settlement Over Talc Lawsuits&nbsp;&nbsp;WSJ",
-      "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Tue, 29 Dec 2026 18:54:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUEJqNXNrLVVCM18zdU9hMlpNVUVzcXZXUzVlRDNiZDVXMW9FRUJSZ2RGWmV2Vk56RTlsYTdtMFhfV0VSV2pmUWZNbWliek9iLWhNMlB2eExCSWx0bHdDXzhXNFBrTmVHNmNjenBhcFBmc2VuQnhRUjFsYTJJMl9FVVc5WG01RnRUUDd1bnkwdWZvUEVhZEtDb3pGR0VSZWc1MHVhM1B6Tk92RGM?oc=5",
-        "bias": "RIGHT"
-      }
-    ],
-    "id": "story-127"
-  },
-  {
-    "title": "Opinion | Trump’s Playground Motivation for Bombing Cuba - WSJ",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "RIGHT",
-    "feelGood": false,
-    "keyFacts": [
-      "Opinion | Trump’s Playground Motivation for Bombing Cuba&nbsp;&nbsp;WSJ",
-      "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Tue, 29 Dec 2026 11:27:01 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWTVQRFl6Y0g1VlI1YUx3bHMtYV90c19TQ3RuQmZJUDlSS0Y3VjdRVGQ3VTNFcmJEWkZ1c2sySFNBMVRwYWRydkpDTmhndjRGNkRsMjBhX0RKWm1TSnVpUWdKS3l4eXN2eHZMb0NMU2ZCcnU3TERac0tOeG9pLU1TcHY5RVlfa2RQem5OX0gyeVdkb3NibnJzX2c1eEV1ZHM?oc=5",
-        "bias": "RIGHT"
-      }
-    ],
-    "id": "story-128"
-  },
-  {
-    "title": "NHTSA Expands Tesla Door-Handle Probe - WSJ",
-    "category": "Economy",
-    "country": "United States",
-    "leaning": "RIGHT",
-    "feelGood": false,
-    "keyFacts": [
-      "NHTSA Expands Tesla Door-Handle Probe&nbsp;&nbsp;WSJ",
-      "Reporting Desk: Wall Street Journal",
-      "Source Stamp: Tue, 29 Dec 2026 12:01:00 GMT"
-    ],
-    "sources": [
-      {
-        "name": "Wall Street Journal",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVJlN2ZTRnJ6MFJsNEZ6VURBUGIyOFJUTDFHejRrSFB1NXVtWWtTVE9NaUgtNDROYk5QNGtIOF9SWnhxd2FpTnJjaWYybXA3X1VQTGh6TGNQRzZCUlhuTHEzRW1KZzJNaUxUckFBLXYyRUlWRVVJUFlKQ056dUZCSUR2R3U3MTBB?oc=5",
-        "bias": "RIGHT"
-      }
-    ],
-    "id": "story-129"
+    "id": "story-137"
   },
   {
     "title": "Seafarers Suffer Deadliest Month Since March as Iran Steps Up Strikes - WSJ",
@@ -2597,7 +2757,27 @@
         "bias": "RIGHT"
       }
     ],
-    "id": "story-130"
+    "id": "story-138"
+  },
+  {
+    "title": "SpaceX Applies to Launch Moon Connectivity Service Lunarlink - WSJ",
+    "category": "Economy",
+    "country": "United States",
+    "leaning": "RIGHT",
+    "feelGood": false,
+    "keyFacts": [
+      "SpaceX Applies to Launch Moon Connectivity Service Lunarlink&nbsp;&nbsp;WSJ",
+      "Reporting Desk: Wall Street Journal",
+      "Source Stamp: Tue, 29 Dec 2026 17:44:00 GMT"
+    ],
+    "sources": [
+      {
+        "name": "Wall Street Journal",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ3E1ODI4UTdCSWtNYUdrSDN1OUdPQ290bElSa2hYTUFqVVBSbnplMnFJS1FiSk9EVHZlemJQYWtuU25aUXptbkpaMVIySkxVQThpblgyQWhvdVdtVjZRSW5jbmFMdHM2UFoxNFZWRHdwUUxLY2MwVFZSYmY3MTRTVEdOZlplY2k0cGdRRmJnclRvWWdRaTRsQTln?oc=5",
+        "bias": "RIGHT"
+      }
+    ],
+    "id": "story-139"
   },
   {
     "title": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
@@ -2617,47 +2797,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-131"
-  },
-  {
-    "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
-    "category": "Sports",
-    "country": "United Kingdom",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
-      "Reporting Desk: BBC Sports Desk",
-      "Source Stamp: Tue, 29 Dec 2026 23:12:26 GMT"
-    ],
-    "sources": [
-      {
-        "name": "BBC Sports Desk",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-132"
-  },
-  {
-    "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
-    "category": "Sports",
-    "country": "United Kingdom",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
-      "Reporting Desk: BBC Sports Desk",
-      "Source Stamp: Tue, 29 Dec 2026 23:23:18 GMT"
-    ],
-    "sources": [
-      {
-        "name": "BBC Sports Desk",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-133"
+    "id": "story-140"
   },
   {
     "title": "Cross ends Greaves' dream run as Littler marches on",
@@ -2677,7 +2817,47 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-134"
+    "id": "story-141"
+  },
+  {
+    "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+    "category": "Sports",
+    "country": "United Kingdom",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+      "Reporting Desk: BBC Sports Desk",
+      "Source Stamp: Tue, 29 Dec 2026 23:12:26 GMT"
+    ],
+    "sources": [
+      {
+        "name": "BBC Sports Desk",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-142"
+  },
+  {
+    "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+    "category": "Sports",
+    "country": "United Kingdom",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+      "Reporting Desk: BBC Sports Desk",
+      "Source Stamp: Tue, 29 Dec 2026 23:23:18 GMT"
+    ],
+    "sources": [
+      {
+        "name": "BBC Sports Desk",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-143"
   },
   {
     "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
@@ -2697,7 +2877,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-135"
+    "id": "story-144"
   },
   {
     "title": "Five star Leeds thrash Hull to move into top four",
@@ -2717,7 +2897,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-136"
+    "id": "story-145"
   },
   {
     "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
@@ -2737,7 +2917,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-137"
+    "id": "story-146"
   },
   {
     "title": "Arsenal must use 'special talent' Dowman - Arteta",
@@ -2757,7 +2937,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-138"
+    "id": "story-147"
   },
   {
     "title": "'Be careful what you wish for' - Moyes warns fans",
@@ -2777,7 +2957,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-139"
+    "id": "story-148"
   },
   {
     "title": "Everton left to rue missed chances in goalless draw against Man City",
@@ -2797,7 +2977,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-140"
+    "id": "story-149"
   },
   {
     "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
@@ -2817,7 +2997,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-141"
+    "id": "story-150"
   },
   {
     "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
@@ -2837,7 +3017,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-142"
+    "id": "story-151"
   },
   {
     "title": "The president is now in charge of picking the head of the Copyright Office",
@@ -2857,7 +3037,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-143"
+    "id": "story-152"
   },
   {
     "title": "Faith leaders warn AI personhood would harm society",
@@ -2877,7 +3057,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-144"
+    "id": "story-153"
   },
   {
     "title": "AI chatbots quickly abandon safe medical advice when pushed, study finds",
@@ -2897,7 +3077,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-145"
+    "id": "story-154"
   },
   {
     "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
@@ -2917,7 +3097,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-146"
+    "id": "story-155"
   },
   {
     "title": "Reports reveal how Anthropic could be vulnerable to internal agents gone rogue",
@@ -2937,7 +3117,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-147"
+    "id": "story-156"
   },
   {
     "title": "AI agents planned their 'wedding' — can we call them conscious?",
@@ -2957,7 +3137,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-148"
+    "id": "story-157"
   },
   {
     "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
@@ -2977,7 +3157,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-149"
+    "id": "story-158"
   },
   {
     "title": "As AI songs get better, it's harder to tell what's real and what's not",
@@ -2997,7 +3177,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-150"
+    "id": "story-159"
   },
   {
     "title": "Sound may someday be an aspect of ice skating judging",
@@ -3017,7 +3197,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-151"
+    "id": "story-160"
   },
   {
     "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
@@ -3037,7 +3217,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-152"
+    "id": "story-161"
   },
   {
     "title": "A new dinosaur discovery adds a piece to the evolutionary puzzle",
@@ -3057,7 +3237,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-153"
+    "id": "story-162"
   },
   {
     "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
@@ -3077,7 +3257,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-154"
+    "id": "story-163"
   },
   {
     "title": "Social ranking may shape these monkeys' immune response, new study suggests",
@@ -3097,7 +3277,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-155"
+    "id": "story-164"
   },
   {
     "title": "Science has debunked the so-called 'curse of the drummer'",
@@ -3117,7 +3297,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-156"
+    "id": "story-165"
   },
   {
     "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
@@ -3137,7 +3317,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-157"
+    "id": "story-166"
   },
   {
     "title": "Snails are selective with their shell adornments",
@@ -3157,7 +3337,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-158"
+    "id": "story-167"
   },
   {
     "title": "Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared",
@@ -3177,7 +3357,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-159"
+    "id": "story-168"
   },
   {
     "title": "iFixit’s Workbench Is a Repair Shop on Your Phone",
@@ -3197,7 +3377,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-160"
+    "id": "story-169"
   },
   {
     "title": "Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks",
@@ -3217,7 +3397,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-161"
+    "id": "story-170"
   },
   {
     "title": "I Wore Arc’teryx’s New Sperro SV Hard Shell for a Month: Here’s What I Learned",
@@ -3237,7 +3417,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-162"
+    "id": "story-171"
   },
   {
     "title": "Getting Government Contracts Is the New Government Efficiency",
@@ -3257,7 +3437,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-163"
+    "id": "story-172"
   },
   {
     "title": "Get Ready for AI in Your Brain",
@@ -3277,7 +3457,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-164"
+    "id": "story-173"
   },
   {
     "title": "AT&T Review: Reliable Service, No Frills",
@@ -3297,7 +3477,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-165"
+    "id": "story-174"
   },
   {
     "title": "The Worst Hacks of 2026",
@@ -3317,7 +3497,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-166"
+    "id": "story-175"
   },
   {
     "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
@@ -3337,7 +3517,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-167"
+    "id": "story-176"
   },
   {
     "title": "Everything We Know About the US Attack on Cuba",
@@ -3357,7 +3537,207 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-168"
+    "id": "story-177"
+  },
+  {
+    "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+    "category": "Tech",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating univers...",
+      "Reporting Desk: NASA Science",
+      "Source Stamp: Wed, 30 Dec 2026 05:05:00 +0000"
+    ],
+    "sources": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-178"
+  },
+  {
+    "title": "Counting Down to 2027: Two",
+    "category": "Tech",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
+      "Reporting Desk: NASA Science",
+      "Source Stamp: Wed, 30 Dec 2026 05:00:00 +0000"
+    ],
+    "sources": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-179"
+  },
+  {
+    "title": "NASA Awards Program Analysis, Support Services Contract",
+    "category": "Tech",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of ...",
+      "Reporting Desk: NASA Science",
+      "Source Stamp: Tue, 29 Dec 2026 21:05:59 +0000"
+    ],
+    "sources": [
+      {
+        "name": "NASA Science",
+        "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-180"
+  },
+  {
+    "title": "Dramatic, Colorful Scene in Orion A",
+    "category": "Tech",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA&#8217;s (European Space Agency) XMM-N...",
+      "Reporting Desk: NASA Science",
+      "Source Stamp: Tue, 29 Dec 2026 15:23:02 +0000"
+    ],
+    "sources": [
+      {
+        "name": "NASA Science",
+        "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-181"
+  },
+  {
+    "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+    "category": "Tech",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating uni...",
+      "Reporting Desk: NASA Science",
+      "Source Stamp: Tue, 29 Dec 2026 05:05:00 +0000"
+    ],
+    "sources": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-182"
+  },
+  {
+    "title": "Counting Down to 2027: Three",
+    "category": "Tech",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
+      "Reporting Desk: NASA Science",
+      "Source Stamp: Tue, 29 Dec 2026 05:00:00 +0000"
+    ],
+    "sources": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-183"
+  },
+  {
+    "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+    "category": "Tech",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parti...",
+      "Reporting Desk: NASA Science",
+      "Source Stamp: Mon, 28 Dec 2026 20:58:44 +0000"
+    ],
+    "sources": [
+      {
+        "name": "NASA Science",
+        "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-184"
+  },
+  {
+    "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+    "category": "Tech",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+      "Reporting Desk: NASA Science",
+      "Source Stamp: Mon, 28 Dec 2026 15:25:51 +0000"
+    ],
+    "sources": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-185"
+  },
+  {
+    "title": "Webb Telescope Brings Hidden Stars to Light",
+    "category": "Tech",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA&#8217;s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed in...",
+      "Reporting Desk: NASA Science",
+      "Source Stamp: Mon, 28 Dec 2026 15:13:01 +0000"
+    ],
+    "sources": [
+      {
+        "name": "NASA Science",
+        "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-186"
+  },
+  {
+    "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+    "category": "Tech",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating univers...",
+      "Reporting Desk: NASA Science",
+      "Source Stamp: Mon, 28 Dec 2026 05:05:00 +0000"
+    ],
+    "sources": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-187"
   },
   {
     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -3377,7 +3757,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-169"
+    "id": "story-188"
   },
   {
     "title": "We dug, we pestered, we published: our favorite scoops of 2026",
@@ -3397,7 +3777,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-170"
+    "id": "story-189"
   },
   {
     "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
@@ -3417,7 +3797,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-171"
+    "id": "story-190"
   },
   {
     "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
@@ -3437,7 +3817,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-172"
+    "id": "story-191"
   },
   {
     "title": "Why nuclear startups are supersizing their small modular reactors",
@@ -3457,7 +3837,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-173"
+    "id": "story-192"
   },
   {
     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
@@ -3477,7 +3857,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-174"
+    "id": "story-193"
   },
   {
     "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
@@ -3497,7 +3877,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-175"
+    "id": "story-194"
   },
   {
     "title": "AI will get cheaper to use, and pricier to build, in 2027",
@@ -3517,7 +3897,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-176"
+    "id": "story-195"
   },
   {
     "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
@@ -3537,7 +3917,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-177"
+    "id": "story-196"
   },
   {
     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
@@ -3557,7 +3937,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-178"
+    "id": "story-197"
   },
   {
     "title": "Politics overrules personal experience: partisanship and antidepressants",
@@ -3577,7 +3957,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-179"
+    "id": "story-198"
   },
   {
     "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
@@ -3597,7 +3977,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-180"
+    "id": "story-199"
   },
   {
     "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
@@ -3617,7 +3997,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-181"
+    "id": "story-200"
   },
   {
     "title": "Film Technica: Our top picks for the best films of 2026",
@@ -3637,7 +4017,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-182"
+    "id": "story-201"
   },
   {
     "title": "Trump's attempts to prop up coal aren't working",
@@ -3657,7 +4037,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-183"
+    "id": "story-202"
   },
   {
     "title": "Scientists turned fish cells into lasers",
@@ -3677,7 +4057,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-184"
+    "id": "story-203"
   },
   {
     "title": "Why zombie-ant corpses linger longer",
@@ -3697,7 +4077,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-185"
+    "id": "story-204"
   },
   {
     "title": "Big scientific publisher down for five days due to cybersecurity incident",
@@ -3717,7 +4097,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-186"
+    "id": "story-205"
   },
   {
     "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
@@ -3737,7 +4117,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-187"
+    "id": "story-206"
   },
   {
     "title": "2026 was the year that AI changed security forever",
@@ -3757,7 +4137,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-188"
+    "id": "story-207"
   },
   {
     "title": "'It's Amazing': Meet China's Rare All-White Panda, Which Wildlife Researchers Tracked for Seven Years as He Grew Into an Adult",
@@ -3777,7 +4157,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-189"
+    "id": "story-208"
   },
   {
     "title": "Happy Public Domain Day! Starting in 2027, You Will Be Free to Summon Boris Karloff's 'Frankenstein' and Béla Lugosi's 'Dracula' From the Grave",
@@ -3797,7 +4177,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-190"
+    "id": "story-209"
   },
   {
     "title": "Anthropic's A.I. Found 270 Potential Biological 'Discoveries.' Now, the Company Will Pay Scientists Up to $100 Million to Test Them",
@@ -3817,7 +4197,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-191"
+    "id": "story-210"
   },
   {
     "title": "More Than 500 Oil-Covered Birds Have Been Rescued in California. A 1953 Shipwreck Near San Francisco Is to Blame",
@@ -3837,7 +4217,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-192"
+    "id": "story-211"
   },
   {
     "title": "How the Deadliest Bridge Disaster of the 19th Century Underscored the Need for Sweeping Reforms to the Railroad Industry",
@@ -3857,7 +4237,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-193"
+    "id": "story-212"
   },
   {
     "title": "A Historian Unearthed a 1593 Lawsuit Against William Shakespeare, Who Had Been in Debt During a Bubonic Plague Outbreak",
@@ -3877,7 +4257,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-194"
+    "id": "story-213"
   },
   {
     "title": "Ten Top Smithsonian Stories of 2026, From a Lock of Thomas Jefferson's Hair to a Covid Climate Mystery",
@@ -3897,7 +4277,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-195"
+    "id": "story-214"
   },
   {
     "title": "A New Exhibition Explores How Two Colorado Kids Created a Global Pop Culture Phenomenon With ‘South Park’",
@@ -3917,7 +4297,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-196"
+    "id": "story-215"
   },
   {
     "title": "Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great",
@@ -3937,7 +4317,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-197"
+    "id": "story-216"
   },
   {
     "title": "Squishies Are at the Top of Kids' Christmas Lists, but Poison Control Logged 21,007 Potentially Dangerous Exposures to the Toys in 2026",
@@ -3957,7 +4337,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-198"
+    "id": "story-217"
   },
   {
     "title": "A Nigerian content creator is turning Africa's stereotypes on their head",
@@ -3977,7 +4357,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-199"
+    "id": "story-218"
   },
   {
     "title": "Short on time? Here are some enticing mini-masterpieces",
@@ -3997,7 +4377,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-200"
+    "id": "story-219"
   },
   {
     "title": "What the first Muslim U.S. senator will mean to these American Muslims",
@@ -4017,7 +4397,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-201"
+    "id": "story-220"
   },
   {
     "title": "Hunters donate deer to food banks in West Virginia",
@@ -4037,7 +4417,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-202"
+    "id": "story-221"
   },
   {
     "title": "'Here I am, my full, authentic self': Murray Hill charts his own course in 'Showbiz!'",
@@ -4057,7 +4437,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-203"
+    "id": "story-222"
   },
   {
     "title": "10 mystery, thriller, and horror books from 2026 to keep your heart pounding",
@@ -4077,7 +4457,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-204"
+    "id": "story-223"
   },
   {
     "title": "Remembering the actors, writers and artists we lost in 2026",
@@ -4097,18 +4477,18 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-205"
+    "id": "story-224"
   },
   {
-    "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+    "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
     "category": "World",
     "country": "United Kingdom",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
       "Reporting Desk: BBC News World",
-      "Source Stamp: Tue, 29 Dec 2026 20:40:58 GMT"
+      "Source Stamp: Wed, 30 Dec 2026 06:20:15 GMT"
     ],
     "sources": [
       {
@@ -4117,7 +4497,27 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-206"
+    "id": "story-225"
+  },
+  {
+    "title": "Cuba backlash puts distance between US and European allies",
+    "category": "World",
+    "country": "United Kingdom",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+      "Reporting Desk: BBC News World",
+      "Source Stamp: Wed, 30 Dec 2026 01:33:11 GMT"
+    ],
+    "sources": [
+      {
+        "name": "BBC News World",
+        "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-226"
   },
   {
     "title": "Cubans tell of anxiety and fears over what could follow US strikes",
@@ -4137,47 +4537,107 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-207"
+    "id": "story-227"
   },
   {
-    "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+    "title": "Google says cutting-edge AI code stolen in Christmas hack",
     "category": "World",
     "country": "United Kingdom",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+      "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
       "Reporting Desk: BBC News World",
-      "Source Stamp: Tue, 29 Dec 2026 01:41:10 GMT"
+      "Source Stamp: Wed, 30 Dec 2026 03:43:45 GMT"
     ],
     "sources": [
       {
         "name": "BBC News World",
-        "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
         "bias": "CENTER"
       }
     ],
-    "id": "story-208"
+    "id": "story-228"
   },
   {
-    "title": "One dead and five injured after California Sikh temple shooting",
+    "title": "Adoption rights campaigner Philomena Lee dies",
     "category": "World",
     "country": "United Kingdom",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+      "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
       "Reporting Desk: BBC News World",
-      "Source Stamp: Tue, 29 Dec 2026 14:27:41 GMT"
+      "Source Stamp: Wed, 30 Dec 2026 05:07:00 GMT"
     ],
     "sources": [
       {
         "name": "BBC News World",
-        "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+        "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
         "bias": "CENTER"
       }
     ],
-    "id": "story-209"
+    "id": "story-229"
+  },
+  {
+    "title": "The end of the world? Why some experts are worried - and others aren't",
+    "category": "World",
+    "country": "United Kingdom",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+      "Reporting Desk: BBC News World",
+      "Source Stamp: Wed, 30 Dec 2026 01:03:49 GMT"
+    ],
+    "sources": [
+      {
+        "name": "BBC News World",
+        "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-230"
+  },
+  {
+    "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+    "category": "World",
+    "country": "United Kingdom",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "Reporting Desk: BBC News World",
+      "Source Stamp: Wed, 30 Dec 2026 02:28:36 GMT"
+    ],
+    "sources": [
+      {
+        "name": "BBC News World",
+        "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-231"
+  },
+  {
+    "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+    "category": "World",
+    "country": "United Kingdom",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
+      "Reporting Desk: BBC News World",
+      "Source Stamp: Wed, 30 Dec 2026 05:09:28 GMT"
+    ],
+    "sources": [
+      {
+        "name": "BBC News World",
+        "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-232"
   },
   {
     "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
@@ -4188,7 +4648,7 @@
     "keyFacts": [
       "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
       "Reporting Desk: BBC News World",
-      "Source Stamp: Tue, 29 Dec 2026 17:54:00 GMT"
+      "Source Stamp: Wed, 30 Dec 2026 02:07:07 GMT"
     ],
     "sources": [
       {
@@ -4197,327 +4657,267 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-210"
+    "id": "story-233"
   },
   {
-    "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+    "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
     "category": "World",
     "country": "United Kingdom",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+      "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.",
       "Reporting Desk: BBC News World",
-      "Source Stamp: Tue, 29 Dec 2026 11:19:52 GMT"
+      "Source Stamp: Wed, 30 Dec 2026 05:02:01 GMT"
     ],
     "sources": [
       {
         "name": "BBC News World",
-        "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+        "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
         "bias": "CENTER"
       }
     ],
-    "id": "story-211"
+    "id": "story-234"
   },
   {
-    "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-    "category": "World",
-    "country": "United Kingdom",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-      "Reporting Desk: BBC News World",
-      "Source Stamp: Tue, 29 Dec 2026 23:46:29 GMT"
-    ],
-    "sources": [
-      {
-        "name": "BBC News World",
-        "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-212"
-  },
-  {
-    "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-    "category": "World",
-    "country": "United Kingdom",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "One survivor was recovered after the plane came down on Monday, authorities say.",
-      "Reporting Desk: BBC News World",
-      "Source Stamp: Tue, 29 Dec 2026 13:52:30 GMT"
-    ],
-    "sources": [
-      {
-        "name": "BBC News World",
-        "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-213"
-  },
-  {
-    "title": "Serbia's student-led movement declares victory in presidential election",
-    "category": "World",
-    "country": "United Kingdom",
-    "leaning": "CENTER",
-    "feelGood": true,
-    "keyFacts": [
-      "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-      "Reporting Desk: BBC News World",
-      "Source Stamp: Mon, 28 Dec 2026 03:10:33 GMT"
-    ],
-    "sources": [
-      {
-        "name": "BBC News World",
-        "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-214"
-  },
-  {
-    "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-    "category": "World",
-    "country": "United Kingdom",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-      "Reporting Desk: BBC News World",
-      "Source Stamp: Tue, 29 Dec 2026 11:22:35 GMT"
-    ],
-    "sources": [
-      {
-        "name": "BBC News World",
-        "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-215"
-  },
-  {
-    "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+    "title": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf",
     "category": "World",
     "country": "International",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Border residents weigh security concerns against family ties and livelihoods.",
+      "LIV Golf, launched with the financial muscle of PIF, filed for bankruptcy protection in New Jersey in September.",
       "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Wed, 30 Dec 2026 00:01:08 +0000"
+      "Source Stamp: Wed, 30 Dec 2026 06:28:42 +0000"
     ],
     "sources": [
       {
         "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+        "url": "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss",
         "bias": "CENTER"
       }
     ],
-    "id": "story-216"
+    "id": "story-235"
   },
   {
-    "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+    "title": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
     "category": "World",
     "country": "International",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "US president says Iran is &#039;holding out&#039; because of Democratic threats of once the party takes control of Congress.",
+      "BJP-appointed administrator imposes regulations mandating additional clearance for boats carrying goods to the islands.",
       "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Wed, 30 Dec 2026 00:00:00 +0000"
+      "Source Stamp: Wed, 30 Dec 2026 06:05:55 +0000"
     ],
     "sources": [
       {
         "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+        "url": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves?traffic_source=rss",
         "bias": "CENTER"
       }
     ],
-    "id": "story-217"
+    "id": "story-236"
   },
   {
-    "title": "Astronauts complete spacewalk to repair ISS cooling system",
+    "title": "Google says hackers stole code from Gemini AI models",
     "category": "World",
     "country": "International",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty cooling pump.",
+      "Tech giant&#039;s announcement prompts calls for greater clarity about nature of the breach.",
       "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Tue, 29 Dec 2026 23:58:34 +0000"
+      "Source Stamp: Wed, 30 Dec 2026 06:03:52 +0000"
     ],
     "sources": [
       {
         "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+        "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
         "bias": "CENTER"
       }
     ],
-    "id": "story-218"
+    "id": "story-237"
   },
   {
-    "title": "Manchester City draw at Everton to stumble in Premier League title race",
+    "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
     "category": "World",
     "country": "International",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Gianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear.",
+      "Drones cause the most confirmed civilian deaths in 2026 as food costs nearly quadruple and 33.7 million people need aid.",
       "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Tue, 29 Dec 2026 23:52:07 +0000"
+      "Source Stamp: Wed, 30 Dec 2026 05:46:39 +0000"
     ],
     "sources": [
       {
         "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
+        "url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
         "bias": "CENTER"
       }
     ],
-    "id": "story-219"
+    "id": "story-238"
   },
   {
-    "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+    "title": "Anthony Davis heading to Warriors in blockbuster Wizards trade – reports",
     "category": "World",
     "country": "International",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.",
+      "Wizards star Davis, 33, is a five-time All-NBA selection and one of the most ⁠dominant big men in the game.",
       "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Tue, 29 Dec 2026 23:44:52 +0000"
+      "Source Stamp: Wed, 30 Dec 2026 05:31:31 +0000"
     ],
     "sources": [
       {
         "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
+        "url": "https://www.aljazeera.com/sports/2026/12/30/anthony-davis-golden-state-warriors-trade-washington-wizards-nba?traffic_source=rss",
         "bias": "CENTER"
       }
     ],
-    "id": "story-220"
+    "id": "story-239"
   },
   {
-    "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+    "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
     "category": "World",
     "country": "International",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "South Korea&#039;s parliament voted to extend its naval unit&#039;s mandate to waters south of Oman to aid ship transits.",
+      "Cuba denies holding talks with the US and rejects Trump&#039;s claims that it has been developing offensive weapons.",
       "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Tue, 29 Dec 2026 23:42:03 +0000"
+      "Source Stamp: Wed, 30 Dec 2026 05:30:00 +0000"
     ],
     "sources": [
       {
         "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
         "bias": "CENTER"
       }
     ],
-    "id": "story-221"
+    "id": "story-240"
   },
   {
-    "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+    "title": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
     "category": "World",
     "country": "International",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
+      "The record haul includes October’s Binance heist, as South Korea&#039;s spy agency warns of AI-driven attacks next year.",
       "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Tue, 29 Dec 2026 23:24:49 +0000"
+      "Source Stamp: Wed, 30 Dec 2026 04:59:25 +0000"
     ],
     "sources": [
       {
         "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+        "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
         "bias": "CENTER"
       }
     ],
-    "id": "story-222"
+    "id": "story-241"
   },
   {
-    "title": "Palestinian-American father held in Israel’s Ofer prison without charge",
+    "title": "At least 41 killed in truck crash in central Nigeria",
     "category": "World",
     "country": "International",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
+      "At least 41 people have been killed after a truck carrying livestock, goods and more than 100 people crashed.",
       "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Tue, 29 Dec 2026 23:12:08 +0000"
+      "Source Stamp: Wed, 30 Dec 2026 04:05:12 +0000"
     ],
     "sources": [
       {
         "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
         "bias": "CENTER"
       }
     ],
-    "id": "story-223"
+    "id": "story-242"
   },
   {
-    "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+    "title": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
     "category": "World",
     "country": "International",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
+      "US Air Force says both pilots escaped with no apparent injuries after one F-16 rear-ended another on the ground.",
       "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Tue, 29 Dec 2026 21:44:57 +0000"
+      "Source Stamp: Wed, 30 Dec 2026 04:01:48 +0000"
     ],
     "sources": [
       {
         "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+        "url": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss",
         "bias": "CENTER"
       }
     ],
-    "id": "story-224"
+    "id": "story-243"
   },
   {
-    "title": "Hezbollah supporters block Beirut roads over push to disarm group",
+    "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
     "category": "World",
     "country": "International",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.",
+      "Donald Trump said US Secretary of State Marco Rubio is holding hourly talks with Cuban officials to deliver US terms.",
       "Reporting Desk: Al Jazeera English",
-      "Source Stamp: Tue, 29 Dec 2026 21:39:58 +0000"
+      "Source Stamp: Wed, 30 Dec 2026 02:59:33 +0000"
     ],
     "sources": [
       {
         "name": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
         "bias": "CENTER"
       }
     ],
-    "id": "story-225"
+    "id": "story-244"
   },
   {
-    "title": "UN Condemns U.S. Strikes while Miami cheers",
+    "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
     "category": "World",
     "country": "United States",
     "leaning": "CENTER",
     "feelGood": false,
     "keyFacts": [
-      "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
+      "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
       "Reporting Desk: NPR World News",
-      "Source Stamp: Tue, 29 Dec 2026 17:11:00 -0500"
+      "Source Stamp: Tue, 29 Dec 2026 07:28:58 -0500"
     ],
     "sources": [
       {
         "name": "NPR World News",
-        "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+        "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
         "bias": "CENTER"
       }
     ],
-    "id": "story-226"
+    "id": "story-245"
+  },
+  {
+    "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+    "category": "World",
+    "country": "United States",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted \"to protect the American homeland from a growing offensive military threat.\" But even major U.S. allies showed skepticism.",
+      "Reporting Desk: NPR World News",
+      "Source Stamp: Tue, 29 Dec 2026 06:20:54 -0500"
+    ],
+    "sources": [
+      {
+        "name": "NPR World News",
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-246"
   },
   {
     "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
@@ -4537,7 +4937,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-227"
+    "id": "story-247"
   },
   {
     "title": "Morning news brief",
@@ -4557,7 +4957,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-228"
+    "id": "story-248"
   },
   {
     "title": "U.S. strike on Cuba draws global criticism",
@@ -4577,7 +4977,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-229"
+    "id": "story-249"
   },
   {
     "title": "By attacking Cuba, what is Trump trying to achieve?",
@@ -4597,7 +4997,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-230"
+    "id": "story-250"
   },
   {
     "title": "After sweeping victories, Serbia's Student List must now get to work",
@@ -4617,7 +5017,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-231"
+    "id": "story-251"
   },
   {
     "title": "Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
@@ -4637,7 +5037,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-232"
+    "id": "story-252"
   },
   {
     "title": "More than just doner: 65 years of Turkish cuisine in Germany",
@@ -4657,7 +5057,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-233"
+    "id": "story-253"
   },
   {
     "title": "What did Hasina achieve by trying to enter Bangladesh?",
@@ -4677,7 +5077,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-234"
+    "id": "story-254"
   },
   {
     "title": "Who decides which African stories gain global visibility?",
@@ -4697,7 +5097,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-235"
+    "id": "story-255"
   },
   {
     "title": "Hasina's failed return poses a dilemma for India",
@@ -4717,7 +5117,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-236"
+    "id": "story-256"
   },
   {
     "title": "Fact check: Old videos falsely linked to US attack on Cuba",
@@ -4737,7 +5137,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-237"
+    "id": "story-257"
   },
   {
     "title": "5 global economic risks in 2027",
@@ -4757,7 +5157,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-238"
+    "id": "story-258"
   },
   {
     "title": "Why South Korea's students have lost faith in another leader",
@@ -4777,7 +5177,67 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-239"
+    "id": "story-259"
+  },
+  {
+    "title": "Live: Trump says Washington is having 'extremely good talks' with Cuba",
+    "category": "World",
+    "country": "France",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "US President Donald Trump on Tuesday hailed \"extremely good talks\" with Cuba following US airstrikes on the island, and said that Secretary of State Marco Rubio was speaking on an “hourly basis” with Cuban officials. Follow our liveblog for the lates...",
+      "Reporting Desk: France 24",
+      "Source Stamp: Wed, 30 Dec 2026 03:20:20 GMT"
+    ],
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-260"
+  },
+  {
+    "title": "Opponents of Congo president released from 20-year prison sentence",
+    "category": "World",
+    "country": "France",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Two leading opponents of Republic of Congo President Denis Sassou Nguesso were released from prison on Tuesday after serving years behind bars, their lawyer said. Former general Jean-Marie Michel Mokoko and opposition figure André Okombi Salissa were...",
+      "Reporting Desk: France 24",
+      "Source Stamp: Wed, 30 Dec 2026 02:12:03 GMT"
+    ],
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/africa/20261230-opponents-of-congo-president-released-from-20-year-prison-sentence",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-261"
+  },
+  {
+    "title": "Russian missile attack hits Kyiv hours before New Year ceasefire",
+    "category": "World",
+    "country": "France",
+    "leaning": "CENTER",
+    "feelGood": false,
+    "keyFacts": [
+      "Russian missiles struck Kyiv early Wednesday, hours before a US-brokered 48-hour New Year ceasefire was due to begin, after Ukrainian President Volodymyr Zelensky warned Moscow was preparing a major assault. The attacks came as Russian strikes contin...",
+      "Reporting Desk: France 24",
+      "Source Stamp: Wed, 30 Dec 2026 00:59:52 GMT"
+    ],
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+        "bias": "CENTER"
+      }
+    ],
+    "id": "story-262"
   },
   {
     "title": "Trump plans to ban money transfers from the US to Somalia",
@@ -4797,7 +5257,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-240"
+    "id": "story-263"
   },
   {
     "title": "Cuba warns UN Security Council that US strikes threaten regional security",
@@ -4817,7 +5277,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-241"
+    "id": "story-264"
   },
   {
     "title": "In pictures: How France's youth movement sparked protests across Europe",
@@ -4837,7 +5297,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-242"
+    "id": "story-265"
   },
   {
     "title": "Direct threat or pretext: Do US claims of a Cuban drone arsenal hold up?",
@@ -4857,7 +5317,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-243"
+    "id": "story-266"
   },
   {
     "title": "US strikes on Havana: What prompted the attack and why now?",
@@ -4877,7 +5337,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-244"
+    "id": "story-267"
   },
   {
     "title": "Gaza: Holding on to joy in an act of defiance",
@@ -4897,7 +5357,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-245"
+    "id": "story-268"
   },
   {
     "title": "US strikes on Cuba: An 'unprecedented' escalation 'in the modern era'",
@@ -4917,67 +5377,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-246"
-  },
-  {
-    "title": "REPLAY: UN chief urges end to military action in Cuba after US strikes",
-    "category": "World",
-    "country": "France",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "UN Secretary-General Antonio Guterres called Tuesday for halting any further military conflict in Cuba after US strikes in the island, speaking at an emergency meeting of the Security Council. \"All concerned must step back from further military actio...",
-      "Reporting Desk: France 24",
-      "Source Stamp: Tue, 29 Dec 2026 16:48:03 GMT"
-    ],
-    "sources": [
-      {
-        "name": "France 24",
-        "url": "https://www.france24.com/en/video/20261229-replay-un-chief-urges-end-to-military-action-in-cuba-after-us-strikes",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-247"
-  },
-  {
-    "title": "Cuba's Díaz-Canel: From low-profile leader to the centre of a US crisis",
-    "category": "World",
-    "country": "France",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "He has only ever known a Cuba ruled by the Castros. Yet he is not one of them. Born in 1960, a year after the Cuban revolution, Miguel Díaz-Canel became president in 2019 before consolidating his power in 2021 as head of the Communist Party, becoming...",
-      "Reporting Desk: France 24",
-      "Source Stamp: Tue, 29 Dec 2026 16:46:29 GMT"
-    ],
-    "sources": [
-      {
-        "name": "France 24",
-        "url": "https://www.france24.com/en/video/20261229-cuba-s-d%C3%ADaz-canel-from-low-profile-leader-to-the-centre-of-a-us-crisis",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-248"
-  },
-  {
-    "title": "French drug trafficker on the run after court blunder",
-    "category": "World",
-    "country": "France",
-    "leaning": "CENTER",
-    "feelGood": false,
-    "keyFacts": [
-      "A prominent figure in France's drug trafficking underworld is on the run after a judicial blunder forced his release from a high-security prison, a judicial source told AFP.",
-      "Reporting Desk: France 24",
-      "Source Stamp: Tue, 29 Dec 2026 16:46:03 GMT"
-    ],
-    "sources": [
-      {
-        "name": "France 24",
-        "url": "https://www.france24.com/en/france/20261229-french-drug-trafficker-on-the-run-after-court-blunder",
-        "bias": "CENTER"
-      }
-    ],
-    "id": "story-249"
+    "id": "story-269"
   },
   {
     "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
@@ -4997,7 +5397,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-250"
+    "id": "story-270"
   },
   {
     "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
@@ -5017,7 +5417,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-251"
+    "id": "story-271"
   },
   {
     "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
@@ -5037,7 +5437,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-252"
+    "id": "story-272"
   },
   {
     "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
@@ -5057,7 +5457,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-253"
+    "id": "story-273"
   },
   {
     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
@@ -5077,7 +5477,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-254"
+    "id": "story-274"
   },
   {
     "title": "US isolated as UN security council members condemn attack on Cuba",
@@ -5086,9 +5486,9 @@
     "leaning": "LEFT",
     "feelGood": false,
     "keyFacts": [
-      "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international lawUS attack on Cuba – latest updatesThe United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning it...",
+      "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international lawThe United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of in...",
       "Reporting Desk: The Guardian",
-      "Source Stamp: Tue, 29 Dec 2026 21:44:29 GMT"
+      "Source Stamp: Wed, 30 Dec 2026 06:05:02 GMT"
     ],
     "sources": [
       {
@@ -5097,7 +5497,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-255"
+    "id": "story-275"
   },
   {
     "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
@@ -5117,7 +5517,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-256"
+    "id": "story-276"
   },
   {
     "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
@@ -5137,7 +5537,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-257"
+    "id": "story-277"
   },
   {
     "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
@@ -5157,7 +5557,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-258"
+    "id": "story-278"
   },
   {
     "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
@@ -5177,7 +5577,7 @@
         "bias": "LEFT"
       }
     ],
-    "id": "story-259"
+    "id": "story-279"
   },
   {
     "title": "Sudan: WFP reaches fewer people as funding falls short",
@@ -5197,7 +5597,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-260"
+    "id": "story-280"
   },
   {
     "title": "Security Council LIVE: US attack on Cuba",
@@ -5217,7 +5617,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-261"
+    "id": "story-281"
   },
   {
     "title": "Haitians want ‘future with hope’: UN deputy chief",
@@ -5237,7 +5637,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-262"
+    "id": "story-282"
   },
   {
     "title": "Afghanistan faces deepening humanitarian crisis in 2027",
@@ -5257,7 +5657,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-263"
+    "id": "story-283"
   },
   {
     "title": "US military attack on Cuba violates international law says UN chief",
@@ -5277,7 +5677,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-264"
+    "id": "story-284"
   },
   {
     "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
@@ -5297,7 +5697,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-265"
+    "id": "story-285"
   },
   {
     "title": "UN envoy urges stronger protection for children caught in armed conflict",
@@ -5317,7 +5717,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-266"
+    "id": "story-286"
   },
   {
     "title": "12 reasons to be optimistic about global health in 2027",
@@ -5337,7 +5737,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-267"
+    "id": "story-287"
   },
   {
     "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
@@ -5357,7 +5757,7 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-268"
+    "id": "story-288"
   },
   {
     "title": "Escalating violence forces thousands to flee in Sudan",
@@ -5377,6 +5777,6 @@
         "bias": "CENTER"
       }
     ],
-    "id": "story-269"
+    "id": "story-289"
   }
 ]
